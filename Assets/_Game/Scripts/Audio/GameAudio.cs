@@ -1,4 +1,6 @@
 using System.Collections.Generic;
+using FMOD.Studio;
+using FMODUnity;
 using MineDemo.Hunting;
 using MineDemo.Player;
 using UnityEngine;
@@ -10,23 +12,21 @@ namespace MineDemo.Audio
     public sealed class GameAudio : MonoBehaviour
     {
         public const int Grass = 0, Dirt = 1, Stone = 2, Wood = 3;
-        const int PoolSize = 20;
         const float AmbienceFade = 1.6f;
 
         static GameAudio instance;
         static readonly Dictionary<string, int> counts = new Dictionary<string, int>();
+        static readonly Dictionary<string, EventDescription> events = new Dictionary<string, EventDescription>();
         GameAudioLibrary library;
-        readonly List<AudioSource> pool = new List<AudioSource>();
-        readonly Dictionary<AudioSource, float> started = new Dictionary<AudioSource, float>();
-        readonly Dictionary<string, int> lastTake = new Dictionary<string, int>();
-        readonly List<(AudioSource source, float target)> ambience = new List<(AudioSource, float)>();
-        readonly List<AudioSource> fadingOut = new List<AudioSource>();
-        float ambienceStarted, nextScan;
+        EventInstance ambience;
+        readonly List<EventInstance> fadingOut = new List<EventInstance>();
+        readonly List<float> fadingVolume = new List<float>();
+        float ambienceStarted, nextScan, masterVolume = -1;
         AudioListener listener;
 
         public static GameAudioLibrary Library => Ensure() != null ? instance.library : null;
         public static string Ambience { get; private set; }
-        public static bool AmbiencePlaying => instance != null && instance.ambience.Exists(a => a.source != null && a.source.isPlaying);
+        public static bool AmbiencePlaying => instance != null && IsPlaying(instance.ambience);
         public static int PlayCount(string path) => counts.TryGetValue(path, out int n) ? n : 0;
         public static string LastPlayed { get; private set; }
         public static int LastSurface { get; private set; } = -1;
@@ -49,20 +49,19 @@ namespace MineDemo.Audio
             if (instance != null && instance != this) { Destroy(gameObject); return; }
             instance = this;
             library = Resources.Load<GameAudioLibrary>("GameAudioLibrary");
-            if (library == null) Debug.LogWarning("[Audio] Resources/GameAudioLibrary missing: run GameAudioSetup.Run.");
-            for (int i = 0; i < PoolSize; i++)
-            {
-                var s = new GameObject("Voice " + i).AddComponent<AudioSource>();
-                s.transform.SetParent(transform, false);
-                s.playOnAwake = false; s.dopplerLevel = 0; s.rolloffMode = AudioRolloffMode.Linear; s.minDistance = 1;
-                pool.Add(s);
-            }
             SceneManager.sceneLoaded += OnSceneLoaded;
             OnSceneLoaded(SceneManager.GetActiveScene(), LoadSceneMode.Single);
             gameObject.AddComponent<WaterSound>();
         }
 
-        void OnDestroy() { if (instance == this) { SceneManager.sceneLoaded -= OnSceneLoaded; instance = null; } }
+        void OnDestroy()
+        {
+            if (instance != this) return;
+            SceneManager.sceneLoaded -= OnSceneLoaded;
+            Stop(ambience);
+            foreach (var e in fadingOut) Stop(e);
+            instance = null;
+        }
 
         void OnSceneLoaded(Scene scene, LoadSceneMode mode)
         {
@@ -85,96 +84,98 @@ namespace MineDemo.Audio
             }
         }
 
-        public static bool Has(string path) { var self = Ensure(); return self != null && self.library != null && self.library.Find(path) != null; }
+        public static bool Find(string path, out EventDescription description)
+        {
+            description = default;
+            if (string.IsNullOrEmpty(path) || !Application.isPlaying) return false;
+            if (events.TryGetValue(path, out description) && description.isValid()) return true;
+            if (RuntimeManager.StudioSystem.getEvent("event:/" + path, out description) != FMOD.RESULT.OK) return false;
+            events[path] = description;
+            return true;
+        }
+
+        public static bool Has(string path) => Ensure() != null && Find(path, out _);
+
+        public static bool IsPlaying(EventInstance e)
+        {
+            if (!e.isValid()) return false;
+            e.getPlaybackState(out PLAYBACK_STATE state);
+            return state == PLAYBACK_STATE.PLAYING || state == PLAYBACK_STATE.STARTING;
+        }
+
+        public static void Stop(EventInstance e)
+        {
+            if (!e.isValid()) return;
+            e.stop(FMOD.Studio.STOP_MODE.IMMEDIATE);
+            e.release();
+        }
+
+        public static void PlaceAt(EventInstance e, Vector3 position)
+        {
+            position.z = ListenerPosition.z;
+            e.set3DAttributes(position.To3DAttributes());
+        }
 
         public static bool Play(string path, Vector3? at = null, int surface = -1, float volumeScale = 1)
         {
-            var self = Ensure();
-            if (self == null || self.library == null) return false;
-            var e = self.library.Find(path);
-            if (e == null) { Debug.LogWarning("[Audio] no event " + path); return false; }
-            bool any = false;
-            for (int i = 0; i < e.layers.Length; i++)
-            {
-                var layer = e.layers[i];
-                if (layer.clips == null || layer.clips.Length == 0) continue;
-                if (layer.surface >= 0 && layer.surface != surface) continue;
-                var source = self.Voice();
-                source.clip = self.Pick(path + "#" + i, layer.clips);
-                source.volume = Mathf.Clamp01(DbToLinear(e.volumeDb + layer.volumeDb) * volumeScale);
-                source.pitch = Mathf.Pow(2, Random.Range(-e.pitchSemitones, e.pitchSemitones) / 12f);
-                source.loop = false;
-                if (e.spatial && at.HasValue)
-                {
-                    var p = at.Value; p.z = ListenerPosition.z;
-                    source.transform.position = p; source.spatialBlend = 1; source.maxDistance = Mathf.Max(2, e.maxDistance);
-                }
-                else { source.transform.localPosition = Vector3.zero; source.spatialBlend = 0; }
-                source.Play();
-                self.started[source] = Time.unscaledTime;
-                any = true;
-            }
-            if (any) { counts[path] = PlayCount(path) + 1; LastPlayed = path; if (surface >= 0) LastSurface = surface; }
-            return any;
+            if (Ensure() == null) return false;
+            if (!Find(path, out var description)) { Debug.LogWarning("[Audio] no event " + path); return false; }
+            description.createInstance(out EventInstance e);
+            if (surface >= 0) e.setParameterByName("Surface", surface);
+            if (volumeScale != 1) e.setVolume(Mathf.Clamp01(volumeScale));
+            description.is3D(out bool spatial);
+            if (spatial) PlaceAt(e, at ?? ListenerPosition);
+            e.start();
+            e.release();
+            counts[path] = PlayCount(path) + 1; LastPlayed = path; if (surface >= 0) LastSurface = surface;
+            return true;
         }
-
-        AudioClip Pick(string key, AudioClip[] clips)
-        {
-            int n = clips.Length, last = lastTake.TryGetValue(key, out int l) ? l : -1;
-            int i = Random.Range(0, n);
-            if (n > 1 && i == last) i = (i + 1 + Random.Range(0, n - 1)) % n;
-            lastTake[key] = i;
-            return clips[i];
-        }
-
-        AudioSource Voice()
-        {
-            AudioSource oldest = pool[0];
-            foreach (var s in pool)
-            {
-                if (!s.isPlaying) return s;
-                if (started.TryGetValue(s, out float t) && (!started.TryGetValue(oldest, out float o) || t < o)) oldest = s;
-            }
-            oldest.Stop();
-            return oldest;
-        }
-
-        static float DbToLinear(float db) => Mathf.Pow(10, db / 20);
 
         public static void SetAmbience(string path, bool fromStart = false)
         {
             var self = Ensure();
             if (self == null || path == Ambience) return;
             Ambience = path;
-            foreach (var a in self.ambience) if (a.source != null) self.fadingOut.Add(a.source);
-            self.ambience.Clear();
-            var e = path != null && self.library != null ? self.library.Find(path) : null;
-            if (e == null) return;
-            foreach (var layer in e.layers)
-            {
-                if (layer.clips == null || layer.clips.Length == 0 || layer.clips[0] == null) continue;
-                var s = self.gameObject.AddComponent<AudioSource>();
-                s.clip = layer.clips[0]; s.loop = true; s.playOnAwake = false; s.spatialBlend = 0; s.volume = 0; s.priority = 32;
-                s.time = fromStart ? 0 : Random.Range(0, layer.clips[0].length * .8f);
-                s.Play();
-                self.ambience.Add((s, Mathf.Clamp01(DbToLinear(e.volumeDb + layer.volumeDb))));
-            }
+            if (self.ambience.isValid()) { self.fadingOut.Add(self.ambience); self.fadingVolume.Add(1); }
+            self.ambience = default;
+            if (!Find(path, out var description)) return;
+            description.createInstance(out self.ambience);
+            self.ambience.setVolume(0);
+            if (!fromStart && description.getLength(out int length) == FMOD.RESULT.OK && length > 0)
+                self.ambience.setTimelinePosition(Random.Range(0, (int)(length * .8f)));
+            self.ambience.start();
             self.ambienceStarted = Time.unscaledTime;
         }
 
         void Update()
         {
-            float k = Mathf.Clamp01((Time.unscaledTime - ambienceStarted) / AmbienceFade);
-            foreach (var a in ambience) if (a.source != null) a.source.volume = a.target * k;
+            if (ambience.isValid()) ambience.setVolume(Mathf.Clamp01((Time.unscaledTime - ambienceStarted) / AmbienceFade));
             for (int i = fadingOut.Count - 1; i >= 0; i--)
             {
-                var s = fadingOut[i];
-                if (s == null) { fadingOut.RemoveAt(i); continue; }
-                s.volume -= Time.unscaledDeltaTime / AmbienceFade * .5f;
-                if (s.volume <= 0) { Destroy(s); fadingOut.RemoveAt(i); }
+                fadingVolume[i] -= Time.unscaledDeltaTime / AmbienceFade * .5f;
+                if (fadingVolume[i] <= 0 || !fadingOut[i].isValid()) { Stop(fadingOut[i]); fadingOut.RemoveAt(i); fadingVolume.RemoveAt(i); }
+                else fadingOut[i].setVolume(fadingVolume[i]);
             }
-            if (Time.unscaledTime >= nextScan) { nextScan = Time.unscaledTime + 1; AttachObservers(); if (huntReport == null) huntReport = FindAnyObjectByType<MineDemo.UI.HuntReturnReport>(FindObjectsInactive.Include); if (restaurantHud == null) restaurantHud = FindAnyObjectByType<MineDemo.Restaurant.RestaurantHUD>(); }
+            if (!Mathf.Approximately(masterVolume, AudioListener.volume))
+            {
+                masterVolume = AudioListener.volume;
+                RuntimeManager.GetBus("bus:/").setVolume(masterVolume);
+            }
+            if (Time.unscaledTime >= nextScan)
+            {
+                nextScan = Time.unscaledTime + 1;
+                AttachListener();
+                AttachObservers();
+                if (huntReport == null) huntReport = FindAnyObjectByType<MineDemo.UI.HuntReturnReport>(FindObjectsInactive.Include);
+                if (restaurantHud == null) restaurantHud = FindAnyObjectByType<MineDemo.Restaurant.RestaurantHUD>();
+            }
             Celebrations();
+        }
+
+        void AttachListener()
+        {
+            if (listener == null) listener = FindAnyObjectByType<AudioListener>();
+            if (listener != null && !listener.TryGetComponent<StudioListener>(out _)) listener.gameObject.AddComponent<StudioListener>();
         }
 
         const float CoinsQuiet = 2.5f;

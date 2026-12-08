@@ -11,8 +11,8 @@ using UnityEngine.Tilemaps;
 public static class GameAudioSetup
 {
     const string AudioRoot = "Assets/_Game/Audio/";
-    const string LibraryPath = "Assets/Resources/GameAudioLibrary.asset";
-    static readonly string[] Scenes = { "HubScene", "HuntScene", "HomeScene", "RestaurantScene", "ShopScene", "MineScene" };
+    const string LibraryPath = "Assets/_Game/Resources/GameAudioLibrary.asset";
+    static readonly string[] Scenes = { "HubScene", "HuntScene", "HomeScene", "RestaurantScene" };
 
     [Serializable] class Manifest { public ManifestEvent[] events; }
     [Serializable] class ManifestEvent { public string path, bus; public float volume, pitch, maxDistance = 15; public bool spatial, loop; public ManifestLayer[] layers; }
@@ -28,24 +28,20 @@ public static class GameAudioSetup
         var library = AssetDatabase.LoadAssetAtPath<GameAudioLibrary>(LibraryPath);
         if (library == null)
         {
-            Directory.CreateDirectory("Assets/Resources");
             library = ScriptableObject.CreateInstance<GameAudioLibrary>();
             AssetDatabase.CreateAsset(library, LibraryPath);
         }
 
         var events = new List<GameAudioLibrary.Event>();
-        int clipsTotal = 0, surfaced = 0;
+        int surfaced = 0;
         foreach (var e in manifest.events)
         {
             var layers = new List<GameAudioLibrary.Layer>();
             foreach (var l in e.layers)
             {
-                var clips = l.clips.SelectMany(Expand).Select(p => Import(p, e.loop)).ToArray();
-                if (clips.Length == 0) throw new Exception("No clips for " + e.path + ": " + string.Join(",", l.clips));
                 bool hasSurface = Regex.IsMatch(json, "\"surface\"\\s*:\\s*" + l.surface + "\\s*,\\s*\"clips\"\\s*:\\s*\\[\\s*\"" + Regex.Escape(l.clips[0]));
                 if (hasSurface) surfaced++;
-                layers.Add(new GameAudioLibrary.Layer { clips = clips, surface = hasSurface ? l.surface : -1, volumeDb = l.volume });
-                clipsTotal += clips.Length;
+                layers.Add(new GameAudioLibrary.Layer { clips = new AudioClip[0], surface = hasSurface ? l.surface : -1, volumeDb = l.volume });
             }
             events.Add(new GameAudioLibrary.Event
             {
@@ -58,39 +54,11 @@ public static class GameAudioSetup
         library.tileSurfaces = MeasureTiles();
         EditorUtility.SetDirty(library);
         AssetDatabase.SaveAssets();
-        Debug.Log($"[Audio] GameAudioLibrary: {library.events.Length} events, {clipsTotal} takes, {library.tileSurfaces.Length} ground tiles " +
+        Debug.Log($"[Audio] GameAudioLibrary: {library.events.Length} events, {library.tileSurfaces.Length} ground tiles " +
                   string.Join(", ", library.tileSurfaces.GroupBy(t => t.surface).OrderBy(g => g.Key).Select(g => $"{SurfaceName(g.Key)} {g.Count()}")));
-        foreach (var e in library.events)
-            Debug.Log($"[Audio]   {e.path}: " + string.Join(" + ", e.layers.Select(l => (l.surface >= 0 ? SurfaceName(l.surface) + ":" : "") + l.clips.Length)));
     }
 
     static string SurfaceName(int s) => s switch { 0 => "grass", 1 => "dirt", 2 => "stone", 3 => "wood", _ => "?" };
-
-    static IEnumerable<string> Expand(string pattern)
-    {
-        string dir = AudioRoot + Path.GetDirectoryName(pattern).Replace('\\', '/');
-        var re = new Regex("^" + Regex.Escape(Path.GetFileName(pattern)).Replace("\\*", "\\d+") + "\\.(wav|ogg)$");
-        return Directory.GetFiles(dir).Select(f => f.Replace('\\', '/')).Where(f => re.IsMatch(Path.GetFileName(f)))
-            .OrderBy(f => int.TryParse(Regex.Match(Path.GetFileNameWithoutExtension(f), "\\d+$").Value, out int n) ? n : 0);
-    }
-
-    static AudioClip Import(string path, bool loop)
-    {
-        var importer = (AudioImporter)AssetImporter.GetAtPath(path) ?? throw new Exception("Not imported: " + path);
-        var s = importer.defaultSampleSettings;
-        bool change = !importer.forceToMono || importer.loadInBackground != loop;
-        var load = loop ? AudioClipLoadType.Streaming : AudioClipLoadType.DecompressOnLoad;
-        float quality = loop ? .55f : .7f;
-        if (s.loadType != load || s.compressionFormat != AudioCompressionFormat.Vorbis || Mathf.Abs(s.quality - quality) > .01f) change = true;
-        if (change)
-        {
-            importer.forceToMono = true; importer.loadInBackground = loop;
-            s.loadType = load; s.compressionFormat = AudioCompressionFormat.Vorbis; s.quality = quality; s.preloadAudioData = !loop;
-            importer.defaultSampleSettings = s;
-            importer.SaveAndReimport();
-        }
-        return AssetDatabase.LoadAssetAtPath<AudioClip>(path) ?? throw new Exception("No clip at " + path);
-    }
 
     static readonly (string word, int surface)[] Forced =
     {

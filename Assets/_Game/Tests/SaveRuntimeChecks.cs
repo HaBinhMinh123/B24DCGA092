@@ -160,7 +160,7 @@ public sealed class SaveRuntimeChecks : MonoBehaviour
         view.play.onClick.Invoke(); yield return new WaitForSecondsRealtime(.6f);
         var ask = ConfirmWindow.Current;
         Check(ask != null && ConfirmWindow.IsOpen && ask.Title == "CHƠI MỚI" && SceneManager.GetActiveScene().name == "MainMenuScene",
-              "Chơi mới with a save opens Codex's confirm window: the old save will be deleted");
+              "Chơi mới with a save opens the confirm window: the old save will be deleted");
         Capture("Save_NewGameConfirm.png");
         ask.Cancel.onClick.Invoke(); yield return new WaitForSecondsRealtime(.6f);
         Check(!ConfirmWindow.IsOpen && File.Exists(SaveGame.FilePath) && SceneManager.GetActiveScene().name == "MainMenuScene", "Quay lại keeps the save and stays on the menu");

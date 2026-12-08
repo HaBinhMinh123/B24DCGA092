@@ -94,7 +94,7 @@ public sealed class LoopRuntimeChecks : MonoBehaviour
         int day = clock.Day;
         Check(SceneManager.GetActiveScene().name == "HubScene" && day == 1 && c.Stamina == c.MaxStamina, $"New game: the village on day {day} with full energy ({c.Stamina:0}/{c.MaxStamina:0})");
         Check(game.Inventory.HeldTool == MineDemo.Mining.HandTool.Bow, "The bow is in hand");
-        yield return null; Check(FindAnyObjectByType<HudController>()?.WeaponBanShown == true, "In the village the bow in hand shows Codex's prohibited icon (no weapons outside the Hunting Map)");
+        yield return null; Check(FindAnyObjectByType<HudController>()?.WeaponBanShown == true, "In the village the bow in hand shows the prohibited icon (no weapons outside the Hunting Map)");
         {
             var energy = Move.GetComponent<PlayerStamina>(); float full = c.Stamina;
             bool free = PlayerStamina.TrySpend(PlayerStamina.Action.Dash) && PlayerStamina.TrySpend(PlayerStamina.Action.Shoot) && c.Stamina == full;
@@ -156,7 +156,7 @@ public sealed class LoopRuntimeChecks : MonoBehaviour
             Check(book != null && book.Showing && SceneManager.GetActiveScene().name == "HuntScene" && !SceneTransition.IsLoading && trip != null && trip.kills >= 1 && trip.seconds > 1 &&
                   trip.loot.Any(l => l.item.Id == "rabbit_meat") && trip.kg > 0 && book.Report.values[2].text == trip.kills.ToString() && FindAnyObjectByType<PlayerInputController>().GameplayBlocked,
                   $"Leaving the forest the hunt report opens first, still in the forest ({trip?.region}, {trip?.metres} m, {trip?.kills} kills, {trip?.kg:0.#} kg, {trip?.loot.Count} items, best {trip?.trophy})");
-            Check(book != null && book.Report.TryGetComponent<MineDemo.VFX.FieldReportReveal>(out _), "The report book plays Codex's opening animation");
+            Check(book != null && book.Report.TryGetComponent<MineDemo.VFX.FieldReportReveal>(out _), "The report book plays the opening animation");
             yield return new WaitForSecondsRealtime(1.2f);
             Check(SceneManager.GetActiveScene().name == "HuntScene" && !SceneTransition.IsLoading && book.Showing, "The scene waits while the report is open");
             Capture("Loop3b_HuntReport.png");

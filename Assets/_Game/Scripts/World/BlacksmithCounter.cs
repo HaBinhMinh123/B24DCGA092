@@ -17,9 +17,9 @@ namespace MineDemo.World
 
         public string InteractionPrompt => "[F] Nói chuyện với thợ rèn";
 
-        [Tooltip("Codex Visual_BlacksmithChoice: the services window (0 weapons and backpack workshop, 2 buy weapons; 1 hidden).")]
+        [Tooltip("Visual_BlacksmithChoice: the services window (0 weapons and backpack workshop, 2 buy weapons; 1 hidden).")]
         public GameObject choicePrefab;
-        [Tooltip("Codex Visual_WeaponWorkshop: repair and upgrade the owned weapons in one window.")]
+        [Tooltip("Visual_WeaponWorkshop: repair and upgrade the owned weapons in one window.")]
         public GameObject workshopPrefab;
 
         public void Interact(GameObject interactor)
@@ -37,11 +37,11 @@ namespace MineDemo.World
             {
                 trade.ShowBlacksmith(choicePrefab, "THỢ RÈN", "Rèn thêm sức mạnh, sửa vũ khí hay sắm vũ khí mới?",
                     ("Nâng cấp trang bị", "Cung, dao, kiếm và balo mạnh hơn", (System.Action)OpenWorkshop, true),
-                    ("Sửa vũ khí", "Khôi phục độ bền vũ khí", (System.Action)OpenRepair, trade.CodexRepairAvailable),
+                    ("Sửa vũ khí", "Khôi phục độ bền vũ khí", (System.Action)OpenRepair, trade.StyledRepairAvailable),
                     ("Mua vũ khí", "Vũ khí mới đầy độ bền", (System.Action)OpenWeaponShop, true));
                 return;
             }
-            if (trade.CodexRepairAvailable)
+            if (trade.StyledRepairAvailable)
                 trade.ShowChoice("THỢ RÈN", "Rèn thêm sức mạnh, sửa vũ khí hay sắm vũ khí mới?",
                     ("NÂNG CẤP TRANG BỊ", OpenWorkshop), ("SỬA VŨ KHÍ", OpenRepair), ("MUA VŨ KHÍ", OpenWeaponShop));
             else
@@ -55,7 +55,7 @@ namespace MineDemo.World
         public void OpenWorkshop()
         {
             if (workshop == null || !workshop.TryOpen()) return;
-            if (!trade.CodexRepairAvailable) trade.ShowRepair(workshop);
+            if (!trade.StyledRepairAvailable) trade.ShowRepair(workshop);
         }
 
         public void OpenRepair() => trade.ShowRepairWindow();

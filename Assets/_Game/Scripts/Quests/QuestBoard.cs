@@ -15,7 +15,7 @@ namespace MineDemo.Quests
         public const int MaxActive = 3;
         [SerializeField] private QuestDefinition[] quests = Array.Empty<QuestDefinition>();
         [SerializeField] private TMP_FontAsset font;
-        [Tooltip("Codex Visual_QuestBoard: the paper board and the quest sheet.")]
+        [Tooltip("Visual_QuestBoard: the paper board and the quest sheet.")]
         [SerializeField] private GameObject boardPrefab;
         public GameObject Prefab => boardPrefab;
 

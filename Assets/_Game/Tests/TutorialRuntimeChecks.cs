@@ -190,7 +190,7 @@ public sealed class TutorialRuntimeChecks : MonoBehaviour
         var menuView = FindAnyObjectByType<MineDemo.VFX.HunterMainMenuDisplay>();
         Check(menuView != null && menuView.play.isActiveAndEnabled && !menuView.continueButton.gameObject.activeInHierarchy && menuView.GetComponent<MainMenuUI>() != null &&
               FindObjectsByType<MainMenuUI>(FindObjectsSortMode.None).Length == 1,
-              "The game opens on Codex's hunter main menu (Chơi mới, Cài đặt, Thoát; no Tiếp tục without a save)");
+              "The game opens on the hunter main menu (Chơi mới, Cài đặt, Thoát; no Tiếp tục without a save)");
         Capture("Tutorial00_Menu.png");
         menuView.play.onClick.Invoke();
         GameObject loadingShown = null;
@@ -201,7 +201,7 @@ public sealed class TutorialRuntimeChecks : MonoBehaviour
             yield return null;
         }
         Check(loadingShown != null && loadingShown.name.Contains("Homecoming") && SceneManager.GetActiveScene().name == "HubScene",
-              "Chơi mới goes through Codex's loading screen into the village (" + (loadingShown != null ? loadingShown.name : "none") + ")");
+              "Chơi mới goes through the loading screen into the village (" + (loadingShown != null ? loadingShown.name : "none") + ")");
         yield return new WaitForSecondsRealtime(1.5f);
         {
             var film = OpeningFilm.Current;
@@ -258,7 +258,7 @@ public sealed class TutorialRuntimeChecks : MonoBehaviour
             Capture("Tutorial01c_Reunion.png");
             Check(hug != null && tu.ReunionPlaying && tu.Grandmother != null && tu.Grandmother.GetComponentsInChildren<SpriteRenderer>().All(r => !r.enabled) &&
                   Vector2.Distance(hug.transform.position, Move.transform.position) < 3.5f,
-                  "Ashore the grandfather and the grandmother hug (Codex's reunion), near the Player");
+                  "Ashore the grandfather and the grandmother hug (the reunion), near the Player");
         }
         Time.timeScale = 4;
         yield return Until(() => Now == Step.Movement, 20);
@@ -333,7 +333,7 @@ public sealed class TutorialRuntimeChecks : MonoBehaviour
         Body.position = (Vector2)t.guide.position + new Vector2(-1, -.3f); yield return new WaitForSeconds(1.2f);
         Check(Vector2.Distance(t.guide.position, startElder) > .5f, "The elder walks on ahead when the Player is near");
         Check(t.ElderLook != null && t.ElderLook.gameObject.activeInHierarchy && t.ElderLook.CurrentPose == MineDemo.VFX.GrandfatherChefVisualDisplay.Pose.Walk && !t.guide.GetComponent<SpriteRenderer>().enabled,
-              "The elder is Codex's grandfather, walking with his own walk cycle (" + t.ElderLook?.CurrentPose + " " + t.ElderLook?.Facing + ")");
+              "The elder is the grandfather, walking with his own walk cycle (" + t.ElderLook?.CurrentPose + " " + t.ElderLook?.Facing + ")");
         Capture("Tutorial02c_ElderWalk.png");
         Check(t.Grandmother != null && (!t.Grandmother.activeSelf || Vector2.Distance(t.Grandmother.transform.position, grandmaAfterHug) < .1f) && Vector2.Distance(t.guide.position, grandmaAfterHug) > 1f,
               $"In the village the grandmother does not follow the grandfather ({(t.Grandmother != null && t.Grandmother.activeSelf ? Vector2.Distance(t.Grandmother.transform.position, grandmaAfterHug).ToString("0.0") + " m from where the hug ended" : "gone from view")})");
@@ -384,7 +384,7 @@ public sealed class TutorialRuntimeChecks : MonoBehaviour
         {
             var c = new Vector3[4]; if (t.HintRect != null) t.HintRect.GetWorldCorners(c);
             Check(t.HintShown && !t.Panel.gameObject.activeSelf && c[0].y >= 0 && c[2].y < Screen.height * .14f && c[0].x >= 0 && c[2].x <= Screen.width,
-                  $"With a window open the big panel gives way to Codex's slim hint bar along the bottom edge (y {c[0].y:0}–{c[2].y:0})");
+                  $"With a window open the big panel gives way to the slim hint bar along the bottom edge (y {c[0].y:0}–{c[2].y:0})");
         }
         Capture("Tutorial04_Chest.png");
         var bowItem = game.Configuration.FindResource("hunting_bow"); var knife = game.Configuration.FindResource("hunting_knife"); var sword = game.Configuration.FindResource("hunting_sword");
@@ -460,7 +460,7 @@ public sealed class TutorialRuntimeChecks : MonoBehaviour
             yield return new WaitForSeconds(bow.CooldownSeconds + .05f);
         }
         yield return new WaitForSeconds(.4f);
-        Check(Now == Step.Butcher && t.CardShown == "Visual_FirstButcher", "A rabbit down: the butcher lesson with Codex's first-butcher card");
+        Check(Now == Step.Butcher && t.CardShown == "Visual_FirstButcher", "A rabbit down: the butcher lesson with the first-butcher card");
         inv.SelectHand(1); yield return Face(rabbit, rabbit.transform.position);
         Capture("Tutorial08_Butcher.png");
         interaction.TryInteract(); yield return null;
@@ -482,7 +482,7 @@ public sealed class TutorialRuntimeChecks : MonoBehaviour
             statsUI.Spend(CharacterLevel.Attribute.Strength); yield return null; yield return null;
             yield return new WaitForSecondsRealtime(1f);
             Check(game.LevelLessonDone && !t.LevelLessonRunning && game.Level.UnspentPoints == 0 && !statsUI.ShowingStats && t.Objective.StartsWith("Hái quả") && t.CardShown == "Visual_FirstPickup",
-                  "The point spent: the stats page closes and the berry lesson goes on with Codex's pickup card (" + t.Objective.Split('\n')[0] + ")");
+                  "The point spent: the stats page closes and the berry lesson goes on with the pickup card (" + t.Objective.Split('\n')[0] + ")");
         }
         var plant = FindObjectsByType<HarvestablePlant>(FindObjectsSortMode.None).Where(p => p.Ready && !p.name.Contains("Highland")).OrderBy(p => Vector2.Distance(p.transform.position, Body.position)).First();
         yield return Face(plant, plant.transform.position);
@@ -490,7 +490,7 @@ public sealed class TutorialRuntimeChecks : MonoBehaviour
         interaction.TryInteract(); yield return new WaitForSeconds(plant.HarvestSeconds + .5f);
         heard.Clear();
         yield return Until(() => t.Talking, 4);
-        Check(Now == Step.WeightAndTime && t.CardShown == "Visual_FirstStamina", "Something picked: the elder's advice with Codex's stamina card");
+        Check(Now == Step.WeightAndTime && t.CardShown == "Visual_FirstStamina", "Something picked: the elder's advice with the stamina card");
         Capture("Tutorial10_Weight.png");
         yield return Listen();
         yield return Until(() => t.Talking, 3);
@@ -537,7 +537,7 @@ public sealed class TutorialRuntimeChecks : MonoBehaviour
         yield return Until(() => t.Talking, 6);
         Capture("Tutorial13_RestaurantTalk.png");
         Check(service.KitchenCook != null && service.KitchenCook.gameObject.activeInHierarchy && !service.transform.Find("Cook").GetComponentsInChildren<SpriteRenderer>().Any(r => r.enabled && !r.transform.IsChildOf(service.KitchenCook.transform)),
-              "The restaurant's cook is the grandmother (Codex's look), the old chef sprite is gone");
+              "The restaurant's cook is the grandmother (the look), the old chef sprite is gone");
         {
             var cookParts = service.KitchenCook != null ? service.KitchenCook.GetComponentsInChildren<SpriteRenderer>().Where(r => r.enabled && r.sprite != null).ToArray() : new SpriteRenderer[0];
             int depth = service.KitchenCook != null ? 1000 - Mathf.RoundToInt(service.transform.Find("Cook").position.y * 100f) : 0;
@@ -704,7 +704,7 @@ public sealed class TutorialRuntimeChecks : MonoBehaviour
             yield return new WaitForSecondsRealtime(1.2f);
             var notes = paper != null ? paper.notices.Where(n => n.button.gameObject.activeSelf && n.questId != null).ToArray() : new MineDemo.VFX.QuestBoardDisplay.Notice[0];
             Check(MineDemo.UI.QuestBoardUI.IsOpen && notes.Length >= 2 && notes.All(n => n.button.GetComponentsInChildren<TMPro.TMP_Text>(true).Count(x => x.gameObject.activeInHierarchy) == 1) && !paper.IsDetailOpen && game.QuestLessonStep == GameSession.QuestLesson.Accept,
-                  $"Codex's paper quest board pins the requests, each note with only its name ({string.Join(", ", notes.Select(n => n.title.text))})");
+                  $"The paper quest board pins the requests, each note with only its name ({string.Join(", ", notes.Select(n => n.title.text))})");
             Capture("Tutorial20b_QuestBoard.png");
             var note = notes.FirstOrDefault(n => n.questId == "q_ba_lan_rabbit") ?? notes.First();
             var firstQuest = MineDemo.Quests.QuestBoard.Find(note.questId);
@@ -796,7 +796,7 @@ public sealed class TutorialRuntimeChecks : MonoBehaviour
             var tradeUI = FindAnyObjectByType<TradeUI>();
             game.CreditCoins(2000); game.Inventory.Add(game.Configuration.FindResource("rabbit_meat"), 3);
             merchant.Interact(Move.gameObject); yield return new WaitForSecondsRealtime(.7f);
-            var shop = tradeUI.CodexView; int c0 = game.CurrentCoins;
+            var shop = tradeUI.StyledView; int c0 = game.CurrentCoins;
             int card = shop != null ? Array.FindIndex(shop.items, i => i.available) : -1;
             bool clickA = card >= 0 && PointerClick(shop.itemButtons[card], out string top1); yield return null; yield return null;
             string top2 = ""; bool clickB = shop != null && PointerClick(shop.confirm, out top2); yield return new WaitForSecondsRealtime(.3f);
@@ -940,7 +940,7 @@ public sealed class TutorialRuntimeChecks : MonoBehaviour
             yield return Until(() => dog.Current == WhiteDog.Mode.Following, 8);
             Check(reachedDog && pairShown && game.HasStoryFlag(ChapterOne.DogHealed) && dog.Current == WhiteDog.Mode.Following && !Move.GetComponent<PlayerInputController>().GameplayBlocked &&
                   Move.GetComponentsInChildren<Renderer>().All(r => !r.forceRenderingOff),
-                  "[F] bandages its paw (Codex's heal pair), it gets up and follows; the Player is back");
+                  "[F] bandages its paw (the heal pair), it gets up and follows; the Player is back");
             Body.position = (Vector2)Body.position + new Vector2(-3f, 0); Body.linearVelocity = Vector2.zero;
             yield return new WaitForSecondsRealtime(1.5f);
             Check(dog.Gap < 2.2f, $"The dog keeps up with the Player ({dog.Gap:0.0})");

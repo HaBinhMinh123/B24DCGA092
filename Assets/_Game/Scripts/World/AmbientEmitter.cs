@@ -15,7 +15,7 @@ namespace MineDemo.World
         private float nextCheck;
         public bool Running { get; private set; }
 
-        [Header("Codex defaults read faint in the game view: bigger, more opaque, a little denser")]
+        [Header("defaults read faint in the game view: bigger, more opaque, a little denser")]
         [Min(.1f)] public float sizeBoost = 1.6f;
         [Min(.1f)] public float alphaBoost = 1.8f;
         [Min(.1f)] public float rateBoost = 1.4f;

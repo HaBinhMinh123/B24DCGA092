@@ -20,7 +20,7 @@ namespace MineDemo.UI
         private Image fade;
         private PlayerInputController input;
         private MineDemo.VFX.TimeSkipConfirmationDisplay view;
-        public bool UsesCodexWindow => view != null;
+        public bool UsesStyledWindow => view != null;
         public bool IsOpen => panel != null && panel.activeSelf;
         public bool Skipping { get; private set; }
         public float TargetHour { get; private set; } = -1;
@@ -128,10 +128,10 @@ namespace MineDemo.UI
             black.SetParent(canvasGo.transform, false); black.anchorMin = Vector2.zero; black.anchorMax = Vector2.one; black.offsetMin = black.offsetMax = Vector2.zero;
             fade = black.GetComponent<Image>(); fade.color = Color.clear; fade.raycastTarget = false;
 
-            var codex = FeedbackUILibrary.Instance != null ? FeedbackUILibrary.Instance.timeSkip : null;
-            if (codex != null)
+            var styled = FeedbackUILibrary.Instance != null ? FeedbackUILibrary.Instance.timeSkip : null;
+            if (styled != null)
             {
-                var go = Instantiate(codex, canvasGo.transform, false);
+                var go = Instantiate(styled, canvasGo.transform, false);
                 view = go.GetComponent<MineDemo.VFX.TimeSkipConfirmationDisplay>();
                 view.ConfirmRequested += _ => Confirm();
                 view.CancelRequested += Cancel;

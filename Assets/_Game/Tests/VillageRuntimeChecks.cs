@@ -17,7 +17,7 @@ public sealed class VillageRuntimeChecks : MonoBehaviour
     static void Boot(){if(Environment.GetCommandLineArgs().Any(a=>a=="--village-check"||a=="--equipment-check")){var g=new GameObject("Village Runtime Checks");DontDestroyOnLoad(g);g.AddComponent<VillageRuntimeChecks>();}}
     void Check(bool success,string label){report.Add((success?"PASS: ":"FAIL: ")+label);Debug.Log(report[report.Count-1]);if(!success)failed++;}
     void CheckBareHanded(string where){var p=FindObjectsByType<MineDemo.Player.HunterCharacterAnimator>(FindObjectsSortMode.None).FirstOrDefault(a=>a.GetComponent<PlayerMovement>()!=null);var bare=p!=null?p.GetComponent<MineDemo.Player.HunterUnarmedScene>():null;var pose=p!=null?p.GetComponent<MineDemo.Player.HunterEquipmentPose>():null;var held=p!=null?p.GetComponent<MineDemo.Player.PlayerHeldItem>():null;
-        Check(bare!=null&&bare.Active&&p.animator.runtimeAnimatorController!=null&&p.animator.runtimeAnimatorController.name.StartsWith("HunterUnarmed")&&(pose==null||(!pose.enabled&&pose.State==null))&&(held==null||held.Shown==null),$"{where}: the hunter is bare-handed (Codex HunterUnarmed8, state {p?.State}, no weapon pose or held item)");}
+        Check(bare!=null&&bare.Active&&p.animator.runtimeAnimatorController!=null&&p.animator.runtimeAnimatorController.name.StartsWith("HunterUnarmed")&&(pose==null||(!pose.enabled&&pose.State==null))&&(held==null||held.Shown==null),$"{where}: the hunter is bare-handed (HunterUnarmed8, state {p?.State}, no weapon pose or held item)");}
     IEnumerator Start()
     {
         output=Environment.GetCommandLineArgs().First(a=>a.StartsWith("--village-output=")).Substring(17);Directory.CreateDirectory(output);Application.runInBackground=true;Time.timeScale=1;
@@ -160,12 +160,12 @@ public sealed class VillageRuntimeChecks : MonoBehaviour
         Check(!homeChestUI.IsOpen&&!homeChest.LidOpen&&!FindAnyObjectByType<PlayerInputController>().GameplayBlocked,"Closing the chest window closes the lid and gives control back");
         var bed=FindAnyObjectByType<HomeBed>();int today=bed.Day;
         var homeInput=FindAnyObjectByType<PlayerInputController>();bed.Interact(homeInput.gameObject);yield return null;
-        Check(bed.ConfirmOpen&&homeInput.GameplayBlocked&&bed.UsesCodexConfirm,"[F] at the bed first asks whether to sleep (Codex sleep window)");yield return new WaitForSecondsRealtime(.5f);CaptureWithUI("SleepConfirm.png");
+        Check(bed.ConfirmOpen&&homeInput.GameplayBlocked&&bed.UsesStyledConfirm,"[F] at the bed first asks whether to sleep (sleep window)");yield return new WaitForSecondsRealtime(.5f);CaptureWithUI("SleepConfirm.png");
         bed.CancelSleep();yield return new WaitForSecondsRealtime(.4f);Check(!bed.ConfirmOpen&&!GameObject.Find("Sleep Confirm")&&!homeInput.GameplayBlocked&&bed.Day==today,"ĐỂ SAU closes the question and nothing changes");
         Check(bed.InteractionPrompt=="[F] Ngủ · sang ngày "+(today+1),"The bed offers to sleep until the next day ("+bed.InteractionPrompt+")");
         yield return bed.Sleep(FindAnyObjectByType<PlayerInputController>());
         Check(bed.Day==today+1&&game.Character.Health==game.Character.MaxHealth&&game.Character.Stamina==game.Character.MaxStamina&&game.HasSlept,"Sleeping wakes on the next morning with full health and stamina");
-        Check(bed.PlayedNewDayCard&&!bed.Sleeping&&!homeInput.GameplayBlocked&&bed.NewDayShown!=null&&bed.NewDayShown.EndsWith((today+1).ToString("00")),"Sleeping plays the new-day card (Codex) up to the new date and gives control back ("+bed.NewDayShown+")");
+        Check(bed.PlayedNewDayCard&&!bed.Sleeping&&!homeInput.GameplayBlocked&&bed.NewDayShown!=null&&bed.NewDayShown.EndsWith((today+1).ToString("00")),"Sleeping plays the new-day card up to the new date and gives control back ("+bed.NewDayShown+")");
         var homeExit=FindObjectsByType<ScenePortal>(FindObjectsSortMode.None).Single(p=>p.Target==ScenePortal.Destination.Hub);
         move=FindAnyObjectByType<PlayerMovement>();body=move.GetComponent<Rigidbody2D>();move.GetComponent<PlayerInputController>().enabled=false;
         body.position=(Vector2)homeExit.transform.position+Vector2.up*1.1f;body.linearVelocity=Vector2.zero;yield return new WaitForFixedUpdate();
@@ -199,7 +199,7 @@ public sealed class VillageRuntimeChecks : MonoBehaviour
         Check(profile.Name==MineDemo.Progression.GameSession.Instance.Configuration.CharacterName&&profile.Health==profile.MaxHealth&&profile.Stamina==profile.MaxStamina,"New session initializes one named character with full Health and Stamina");
         profile.SetHealth(-5);Check(profile.Health==0,"Health cannot become negative");profile.SetHealth(99999);Check(profile.Health==profile.MaxHealth&&!profile.SetStamina(float.NaN),"Status values clamp to maxima and reject NaN");profile.SetHealth(72);profile.SetStamina(61);Canvas.ForceUpdateCanvases();
         yield return new WaitForSecondsRealtime(.6f);var huntingHud=FindAnyObjectByType<MineDemo.UI.HudController>().Hunting;var session=MineDemo.Progression.GameSession.Instance;
-        Check(huntingHud!=null&&huntingHud.isActiveAndEnabled&&FindAnyObjectByType<MineDemo.UI.HudController>().GetComponent<CanvasGroup>().alpha==0,"The Codex hunting HUD replaces the Woodland visual (hidden, click-through)");
+        Check(huntingHud!=null&&huntingHud.isActiveAndEnabled&&FindAnyObjectByType<MineDemo.UI.HudController>().GetComponent<CanvasGroup>().alpha==0,"The hunting HUD replaces the Woodland visual (hidden, click-through)");
         Check(characterHUD.transform.Find("Village Name")==null&&Mathf.Abs(huntingHud.healthFill.fillAmount-.72f)<.01f&&Mathf.Abs(huntingHud.energyFill.fillAmount-.61f)<.01f&&huntingHud.healthValue.text.StartsWith("72 /")&&huntingHud.energyValue.text.StartsWith("61 /"),
               $"HUD meters update from session status events ({huntingHud.healthValue.text}, {huntingHud.energyValue.text})");
         Check(huntingHud.goldValue.text==session.CurrentCoins.ToString("N0",System.Globalization.CultureInfo.GetCultureInfo("vi-VN"))&&FindAnyObjectByType<MineDemo.UI.HudController>().LoadLabel!=null&&FindAnyObjectByType<MineDemo.UI.HudController>().LoadLabel.Contains("kg")&&huntingHud.xpCaption.text.Contains("CẤP"),
@@ -233,7 +233,7 @@ public sealed class VillageRuntimeChecks : MonoBehaviour
         FindObjectsByType<UnityEngine.UI.Button>(FindObjectsSortMode.None).Single(b=>b.name=="Hub Map Button").onClick.Invoke();yield return new WaitForSecondsRealtime(.3f);
         Check(map.IsExpanded&&input.GameplayBlocked&&Time.timeScale==0,"Map toolbar opens the large atlas even when minimap is hidden");
         var atlasUI=map.Atlas;Canvas.ForceUpdateCanvases();
-        Check(atlasUI!=null&&atlasUI.View.window.activeInHierarchy&&!atlasUI.huntMap&&atlasUI.View.title.text=="BẢN ĐỒ LÀNG"&&atlasUI.View.terrain.texture!=null&&!atlasUI.View.fog.gameObject.activeSelf,"The map opens Codex's round village atlas (village terrain, no fog)");
+        Check(atlasUI!=null&&atlasUI.View.window.activeInHierarchy&&!atlasUI.huntMap&&atlasUI.View.title.text=="BẢN ĐỒ LÀNG"&&atlasUI.View.terrain.texture!=null&&!atlasUI.View.fog.gameObject.activeSelf,"The map opens the round village atlas (village terrain, no fog)");
         var atlasMarker=map.LargeMarkerPosition;Check(atlasUI!=null&&atlasUI.View.marker.gameObject.activeSelf&&atlasMarker.magnitude<MineDemo.VFX.WorldAtlasDisplay.MapDiameter*.5f,$"The atlas arrow marks the Player inside the round map ({atlasMarker})");
         if(atlasUI!=null){var zoomedMarker=atlasMarker;atlasUI.View.zoom.onClick.Invoke();Check(atlasUI.View.IsOverview&&atlasUI.View.marker.anchoredPosition!=zoomedMarker,"The atlas zoom button switches to the whole village");CaptureWithUI("LargeAtlasOverview.png");yield return null;atlasUI.View.zoom.onClick.Invoke();}
         double atlasClock=MineDemo.Progression.GameSession.Instance.HubElapsedSeconds;yield return new WaitForSecondsRealtime(.4f);Check(atlasClock==MineDemo.Progression.GameSession.Instance.HubElapsedSeconds,"Large map pauses Hub time while being read");CaptureWithUI("LargeAtlas.png");yield return null;
@@ -253,7 +253,7 @@ public sealed class VillageRuntimeChecks : MonoBehaviour
         body.position=new Vector2(1,-1);yield return new WaitForFixedUpdate();Camera.main.GetComponent<CameraFollow>().Snap();CaptureWithUI("HubHUD.png");
         settings.openButton.onClick.Invoke();yield return new WaitForSecondsRealtime(.06f);CaptureWithUI("SettingsOpening.png");yield return new WaitForSecondsRealtime(.45f);
         var woodSettings=settings.panel.GetComponentInChildren<MineDemo.VFX.SettingsDisplay>(true);
-        Check(settings.UsesCodexSettings&&woodSettings!=null&&woodSettings.gameObject.activeInHierarchy,"Settings opens Codex's woodland Settings window");
+        Check(settings.UsesStyledSettings&&woodSettings!=null&&woodSettings.gameObject.activeInHierarchy,"Settings opens the woodland Settings window");
         Check(settings.IsOpen&&input.GameplayBlocked&&Time.timeScale==0,"Settings button opens animated pause window and blocks gameplay");
         double time=MineDemo.Progression.GameSession.Instance.HubElapsedSeconds;var position=body.position;yield return new WaitForSecondsRealtime(.2f);
         Check(time==MineDemo.Progression.GameSession.Instance.HubElapsedSeconds&&body.position==position,"Settings pauses Hub clock and movement");
@@ -281,7 +281,7 @@ public sealed class VillageRuntimeChecks : MonoBehaviour
         yield return PressEscape();yield return new WaitForSecondsRealtime(.45f);Check(!settings.IsOpen&&!input.GameplayBlocked,"Escape closes Settings without reopening it");
         int coinsBefore=MineDemo.Progression.GameSession.Instance.CurrentCoins;
         var upgrade=FindAnyObjectByType<MineDemo.UI.UpgradeUI>();Check(upgrade.TryOpen(),"Existing Upgrade panel still opens");yield return new WaitForSecondsRealtime(.3f);
-        var upgradeX=upgrade.CloseXButton;Check(upgrade.UsesCodexWindow,"The workshop opens Codex's woodland upgrade window");
+        var upgradeX=upgrade.CloseXButton;Check(upgrade.UsesStyledWindow,"The workshop opens the woodland upgrade window");
         Check(IsPointerTarget(upgradeX),"Upgrade X is reachable above its panel");CaptureWithUI("HubUpgrade.png");upgradeX.onClick.Invoke();Check(input.GameplayBlocked,"Upgrade close animation retains input lock");yield return new WaitForSecondsRealtime(.35f);
         Check(!upgrade.IsOpen&&!input.GameplayBlocked&&MineDemo.Progression.GameSession.Instance.CurrentCoins==coinsBefore,"Upgrade X closes existing UI without spending Coins");
         yield return CheckTimeControl(input);

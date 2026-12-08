@@ -14,7 +14,7 @@ namespace MineDemo.World
         [SerializeField] private CanvasGroup curtain;
         [SerializeField, Min(0)] private float fadeOutDuration = .28f;
         [SerializeField, Min(0)] private float fadeInDuration = .38f;
-        [Header("Codex hunter loading screens (shown under the curtain by destination)")]
+        [Header("hunter loading screens (shown under the curtain by destination)")]
         [SerializeField] private GameObject intoWoods;
         [SerializeField] private GameObject campfire;
         [SerializeField] private GameObject homecoming;

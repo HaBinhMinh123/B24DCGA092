@@ -64,7 +64,7 @@ namespace MineDemo.UI
             smithView.Show(title, text);
             Block(true);
         }
-        public bool ShopOpen => (shopPanel != null && shopPanel.gameObject.activeSelf) || CodexShopOpen;
+        public bool ShopOpen => (shopPanel != null && shopPanel.gameObject.activeSelf) || StyledShopOpen;
         public bool RepairOpen => repairDock != null && repairDock.gameObject.activeSelf;
         public string ShopTitle => shopTitle != null ? shopTitle.text : null;
         public string LastMessage { get; private set; }
@@ -168,7 +168,7 @@ namespace MineDemo.UI
         {
             Build(); CloseAll();
             shopTitle.text = title; shopText.text = text; offers = items; shopMessage.text = "";
-            if (OpenCodexShop(title)) { Block(true); return; }
+            if (OpenStyledShop(title)) { Block(true); return; }
             shopPanel.gameObject.SetActive(true);
             Block(true);
             RefreshShop();
@@ -214,7 +214,7 @@ namespace MineDemo.UI
         private bool Say(string text)
         {
             LastMessage = text;
-            if (CodexShopOpen) codexView.statusText.text = text;
+            if (StyledShopOpen) styledView.statusText.text = text;
             if (shopMessage != null) shopMessage.text = text;
             if (repairMessage != null && RepairOpen) repairMessage.text = text;
             if (RepairWindowOpen) { var price = RepairChild<TMP_Text>("Price"); if (price != null && text.StartsWith("Không")) price.text = text; }
@@ -223,7 +223,7 @@ namespace MineDemo.UI
 
         private void RefreshShop()
         {
-            if (CodexShopOpen) { RefreshCodex(); return; }
+            if (StyledShopOpen) { RefreshStyled(); return; }
             if (!ShopOpen) return;
             shopCoins.text = Game.CurrentCoins.ToString("N0");
             for (int i = shopRows.childCount - 1; i >= 0; i--) Destroy(shopRows.GetChild(i).gameObject);
@@ -252,58 +252,58 @@ namespace MineDemo.UI
             }
         }
 
-        private CommercePanelDisplay codexBuy, codexSell, codexView;
-        private readonly List<ResourceDefinition> codexItems = new List<ResourceDefinition>();
-        public bool CodexShopOpen => codexView != null && codexView.gameObject.activeInHierarchy;
-        public bool Selling => CodexShopOpen && codexView.selling;
-        public CommercePanelDisplay CodexView => CodexShopOpen ? codexView : null;
-        private string codexTitle;
+        private CommercePanelDisplay styledBuy, styledSell, styledView;
+        private readonly List<ResourceDefinition> styledItems = new List<ResourceDefinition>();
+        public bool StyledShopOpen => styledView != null && styledView.gameObject.activeInHierarchy;
+        public bool Selling => StyledShopOpen && styledView.selling;
+        public CommercePanelDisplay StyledView => StyledShopOpen ? styledView : null;
+        private string styledTitle;
 
-        private CommercePanelDisplay CodexPanel(bool sell)
+        private CommercePanelDisplay StyledPanel(bool sell)
         {
-            if (sell ? codexSell != null : codexBuy != null) return sell ? codexSell : codexBuy;
+            if (sell ? styledSell != null : styledBuy != null) return sell ? styledSell : styledBuy;
             var lib = FeedbackUILibrary.Instance; var prefab = lib == null ? null : sell ? lib.sellShop : lib.buyShop;
             if (prefab == null) return null;
             var go = Instantiate(prefab, root, false); go.name = sell ? "Woodland Sell Shop" : "Woodland Buy Shop";
             var view = go.GetComponentInChildren<CommercePanelDisplay>(true);
-            view.TransactionRequested += (index, quantity) => CodexTransaction(index, quantity);
-            view.ModeRequested += selling => SwitchCodex(selling);
+            view.TransactionRequested += (index, quantity) => StyledTransaction(index, quantity);
+            view.ModeRequested += selling => SwitchStyled(selling);
             view.CloseRequested += CloseAll;
             view.gameObject.SetActive(false);
-            if (sell) codexSell = view; else codexBuy = view;
+            if (sell) styledSell = view; else styledBuy = view;
             return view;
         }
 
-        private bool OpenCodexShop(string title)
+        private bool OpenStyledShop(string title)
         {
-            codexTitle = title;
-            var view = CodexPanel(false);
+            styledTitle = title;
+            var view = StyledPanel(false);
             if (view == null) return false;
             shopPanel.gameObject.SetActive(false);
-            ShowCodex(view);
+            ShowStyled(view);
             return true;
         }
 
-        private void SwitchCodex(bool sell)
+        private void SwitchStyled(bool sell)
         {
-            var next = CodexPanel(sell); if (next == null || next == codexView) return;
-            if (codexView != null) codexView.gameObject.SetActive(false);
-            ShowCodex(next);
+            var next = StyledPanel(sell); if (next == null || next == styledView) return;
+            if (styledView != null) styledView.gameObject.SetActive(false);
+            ShowStyled(next);
         }
 
-        private void ShowCodex(CommercePanelDisplay view)
+        private void ShowStyled(CommercePanelDisplay view)
         {
             view.gameObject.SetActive(false);
-            codexView = view;
-            ShopMenu.Bind(view, CodexItems(view.selling));
-            foreach (var t in view.GetComponentsInChildren<TMP_Text>(true)) if (t.name == "Title" && codexTitle != null) t.text = codexTitle;
+            styledView = view;
+            ShopMenu.Bind(view, StyledItems(view.selling));
+            foreach (var t in view.GetComponentsInChildren<TMP_Text>(true)) if (t.name == "Title" && styledTitle != null) t.text = styledTitle;
             view.gameObject.SetActive(true);
             view.coinsText.text = Game.CurrentCoins.ToString("N0");
         }
 
-        private CommercePanelDisplay.Item[] CodexItems(bool sell)
+        private CommercePanelDisplay.Item[] StyledItems(bool sell)
         {
-            var list = new List<CommercePanelDisplay.Item>(); codexItems.Clear();
+            var list = new List<CommercePanelDisplay.Item>(); styledItems.Clear();
             var theme = UiTheme.Instance; var game = Game;
             Sprite IconOf(ResourceDefinition r) => theme != null ? theme.IconFor(r) : r.Sprite;
             if (!sell)
@@ -311,12 +311,12 @@ namespace MineDemo.UI
                 {
                     if (offer.item == null)
                     {
-                        codexItems.Add(null);
+                        styledItems.Add(null);
                         list.Add(new CommercePanelDisplay.Item { name = offer.comingSoon, description = "Đang được chuẩn bị.", status = "Sắp có", available = false, quantityLimit = 0 });
                         continue;
                     }
                     var r = offer.item; bool owned = Owns(r) && (r.IsTool || r.IsWearable); bool afford = game.CurrentCoins >= r.BuyPrice;
-                    codexItems.Add(r);
+                    styledItems.Add(r);
                     list.Add(new CommercePanelDisplay.Item
                     {
                         name = r.DisplayName, description = Describe(r), icon = IconOf(r), unitPrice = r.BuyPrice,
@@ -333,7 +333,7 @@ namespace MineDemo.UI
                     var r = game.Inventory.GetSlot(i)?.Resource;
                     if (r == null || r.SellingPrice <= 0 || r.IsTool || !seen.Add(r)) continue;
                     int have = game.Inventory.GetQuantity(r.Id);
-                    codexItems.Add(r);
+                    styledItems.Add(r);
                     list.Add(new CommercePanelDisplay.Item
                     {
                         name = r.DisplayName, description = Describe(r).Length > 0 ? Describe(r) : "Lái buôn mua lại món này.", icon = IconOf(r), unitPrice = r.SellingPrice,
@@ -344,13 +344,13 @@ namespace MineDemo.UI
             return list.ToArray();
         }
 
-        private void CodexTransaction(int index, int quantity)
+        private void StyledTransaction(int index, int quantity)
         {
-            if (codexView == null || index < 0 || index >= codexItems.Count || codexItems[index] == null) return;
-            var r = codexItems[index];
-            if (!codexView.selling) { for (int i = 0; i < Mathf.Max(1, quantity); i++) if (!Buy(r)) break; }
+            if (styledView == null || index < 0 || index >= styledItems.Count || styledItems[index] == null) return;
+            var r = styledItems[index];
+            if (!styledView.selling) { for (int i = 0; i < Mathf.Max(1, quantity); i++) if (!Buy(r)) break; }
             else Sell(r, quantity);
-            RefreshCodex();
+            RefreshStyled();
         }
 
         public bool Sell(ResourceDefinition r, int quantity)
@@ -366,31 +366,31 @@ namespace MineDemo.UI
             return true;
         }
 
-        private void RefreshCodex()
+        private void RefreshStyled()
         {
-            if (!CodexShopOpen) return;
-            string message = LastMessage; int keep = codexView.SelectedIndex;
-            var items = CodexItems(codexView.selling);
-            bool grows = items.Length > codexView.itemButtons.Length;
-            if (grows) codexView.gameObject.SetActive(false);
-            ShopMenu.Bind(codexView, items);
-            if (grows) codexView.gameObject.SetActive(true);
-            codexView.Select(Mathf.Clamp(keep, 0, Mathf.Max(0, codexView.items.Length - 1)));
-            codexView.coinsText.text = Game.CurrentCoins.ToString("N0");
-            if (!string.IsNullOrEmpty(message)) codexView.statusText.text = message;
+            if (!StyledShopOpen) return;
+            string message = LastMessage; int keep = styledView.SelectedIndex;
+            var items = StyledItems(styledView.selling);
+            bool grows = items.Length > styledView.itemButtons.Length;
+            if (grows) styledView.gameObject.SetActive(false);
+            ShopMenu.Bind(styledView, items);
+            if (grows) styledView.gameObject.SetActive(true);
+            styledView.Select(Mathf.Clamp(keep, 0, Mathf.Max(0, styledView.items.Length - 1)));
+            styledView.coinsText.text = Game.CurrentCoins.ToString("N0");
+            if (!string.IsNullOrEmpty(message)) styledView.statusText.text = message;
         }
 
-        private void CloseCodex()
+        private void CloseStyled()
         {
-            if (codexBuy != null) codexBuy.gameObject.SetActive(false);
-            if (codexSell != null) codexSell.gameObject.SetActive(false);
-            codexView = null;
+            if (styledBuy != null) styledBuy.gameObject.SetActive(false);
+            if (styledSell != null) styledSell.gameObject.SetActive(false);
+            styledView = null;
         }
 
         private GameObject repairWindow;
         private ResourceDefinition repairing;
         private float durabilityWidth;
-        public bool CodexRepairAvailable => FeedbackUILibrary.Instance != null && FeedbackUILibrary.Instance.bowRepair != null;
+        public bool StyledRepairAvailable => FeedbackUILibrary.Instance != null && FeedbackUILibrary.Instance.bowRepair != null;
         public bool RepairWindowOpen => repairWindow != null && repairWindow.activeInHierarchy;
         public ResourceDefinition RepairingWeapon => RepairWindowOpen ? repairing : null;
 
@@ -402,7 +402,7 @@ namespace MineDemo.UI
 
         public bool ShowRepairWindow()
         {
-            if (!CodexRepairAvailable) return false;
+            if (!StyledRepairAvailable) return false;
             Build(); CloseAll();
             if (repairWindow == null)
             {
@@ -645,7 +645,7 @@ namespace MineDemo.UI
             if (root == null) return;
             if (workshopRoot != null) workshopRoot.SetActive(false);
             if (repairWindow != null) repairWindow.SetActive(false);
-            CloseCodex();
+            CloseStyled();
             choicePanel.gameObject.SetActive(false);
             if (smithView != null && smithView.gameObject.activeSelf) smithView.gameObject.SetActive(false);
             shopPanel.gameObject.SetActive(false);
@@ -661,7 +661,7 @@ namespace MineDemo.UI
             if (SmithChoiceOpen) return;
             if (WorkshopOpen) return;
             if ((ChoiceOpen || ShopOpen) && Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame)
-            { if (CodexShopOpen) WindowMotion.CloseView(codexView.gameObject, CloseAll); else CloseAll(); }
+            { if (StyledShopOpen) WindowMotion.CloseView(styledView.gameObject, CloseAll); else CloseAll(); }
             if (RepairOpen && (dockedTo == null || !dockedTo.IsOpen)) { repairDock.gameObject.SetActive(false); dockedTo = null; }
         }
     }

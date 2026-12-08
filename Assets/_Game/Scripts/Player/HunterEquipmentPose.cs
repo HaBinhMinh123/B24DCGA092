@@ -10,10 +10,10 @@ namespace MineDemo.Player
         public HunterCharacterAnimator driver;
         public Animator animator;
         public SpriteRenderer pose;
-        [Tooltip("Codex BowCrouch (Animations/Player/BowCrouch): crouching with the bow in hand. Crouched still: BowCrouchIdle, crouch-walking: BowSneak, getting down / up: BowCrouchDown / BowCrouchUp. Optional; without it the bow kneel (BowKneelShoot) stays.")]
+        [Tooltip("BowCrouch (Animations/Player/BowCrouch): crouching with the bow in hand. Crouched still: BowCrouchIdle, crouch-walking: BowSneak, getting down / up: BowCrouchDown / BowCrouchUp. Optional; without it the bow kneel (BowKneelShoot) stays.")]
         public Animator crouchAnimator;
         public SpriteRenderer crouchPose;
-        [Tooltip("Codex HunterKnife (Animations/Player/HunterKnife): the knife in hand standing, walking and running (KnifeHeld / KnifeWalk / KnifeRun, 8 directions). Optional.")]
+        [Tooltip("HunterKnife (Animations/Player/HunterKnife): the knife in hand standing, walking and running (KnifeHeld / KnifeWalk / KnifeRun, 8 directions). Optional.")]
         public Animator knifeAnimator;
         public SpriteRenderer knifePose;
         [SerializeField, Min(.1f)] private float transitionSeconds = .6f;

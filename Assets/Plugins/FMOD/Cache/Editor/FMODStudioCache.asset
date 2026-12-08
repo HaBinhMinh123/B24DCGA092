@@ -1,0 +1,2005 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-9143295687378497764
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Animals/Rabbit/Death
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Animals/Rabbit/Death
+  Guid:
+    Data1: -556047234
+    Data2: 1230098004
+    Data3: 2048381059
+    Data4: -12204104
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 16
+  Length: 753
+--- !u!114 &-9085313200975346704
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Animals/Bear/Death
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Animals/Bear/Death
+  Guid:
+    Data1: 429703070
+    Data2: 1295977722
+    Data3: -578451812
+    Data4: 1410152000
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 18
+  Length: 3240
+--- !u!114 &-8850716893507875538
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Player/PickBerry
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Player/PickBerry
+  Guid:
+    Data1: 611382326
+    Data2: 1128484813
+    Data3: -384831849
+    Data4: 890801304
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 334
+--- !u!114 &-8219757124226813954
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Animals/Stag/Idle
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Animals/Stag/Idle
+  Guid:
+    Data1: -1439333867
+    Data2: 1249486712
+    Data3: 1557189037
+    Data4: 1731873939
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 18
+  Length: 2950
+--- !u!114 &-8199099275044087599
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Animals/Wolf/Idle
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Animals/Wolf/Idle
+  Guid:
+    Data1: -95915589
+    Data2: 1206070313
+    Data3: -1934647366
+    Data4: 1681494966
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 22
+  Length: 1069
+--- !u!114 &-6834219322788029959
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Ambience.bank
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorBankRef
+  Path: FMOD/MineDemoAudio/Build/Desktop/Ambience.bank
+  Name: Ambience
+  StudioPath: bank:/Ambience
+  lastModified: 639323417805282832
+  FileSizes:
+  - Name: Desktop
+    Value: 2529504
+  - Name: HTML5
+    Value: 2529504
+  Exists: 1
+--- !u!114 &-6119984371485743891
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Ambience/Restaurant
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Ambience/Restaurant
+  Guid:
+    Data1: -151705140
+    Data2: 1106401447
+    Data3: 1033345462
+    Data4: 1292303723
+  Banks:
+  - {fileID: -6834219322788029959}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 33982
+--- !u!114 &-5953099294986507844
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Animals/Wolf/Death
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Animals/Wolf/Death
+  Guid:
+    Data1: 1345828482
+    Data2: 1301916153
+    Data3: 1692124302
+    Data4: 461222087
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 16
+  Length: 1710
+--- !u!114 &-5685588725620903148
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Animals/Bear/Idle
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Animals/Bear/Idle
+  Guid:
+    Data1: -1819201828
+    Data2: 1231635814
+    Data3: 873410204
+    Data4: -1590789771
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 16
+  Length: 1059
+--- !u!114 &-4955495087512765937
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Ambience/Hunt
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Ambience/Hunt
+  Guid:
+    Data1: 1739076461
+    Data2: 1280211073
+    Data3: 1325755014
+    Data4: 748599692
+  Banks:
+  - {fileID: -6834219322788029959}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 61000
+--- !u!114 &-4117882272453347434
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Animals/Deer/Death
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Animals/Deer/Death
+  Guid:
+    Data1: -1690197437
+    Data2: 1074160752
+    Data3: -1449737803
+    Data4: -1035049396
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 16
+  Length: 489
+--- !u!114 &-3326789340943256827
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Animals/Skeleton/Death
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Animals/Skeleton/Death
+  Guid:
+    Data1: 1079499208
+    Data2: 1234245644
+    Data3: -537175418
+    Data4: 2030334398
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 16
+  Length: 639
+--- !u!114 &-3247774708730088341
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Npc/ElderTalk
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Npc/ElderTalk
+  Guid:
+    Data1: 684936537
+    Data2: 1232712841
+    Data3: -1584420420
+    Data4: 715854638
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 698
+--- !u!114 &-3114924880118942530
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Animals/Boar/Alert
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Animals/Boar/Alert
+  Guid:
+    Data1: 854959906
+    Data2: 1147669587
+    Data3: 660599459
+    Data4: 14013950
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 16
+  Length: 761
+--- !u!114 &-3029851289203717924
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Animals/Skeleton/Hurt
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Animals/Skeleton/Hurt
+  Guid:
+    Data1: -677090263
+    Data2: 1247055196
+    Data3: 1776862877
+    Data4: 896183053
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 16
+  Length: 270
+--- !u!114 &-2768485585153385135
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Animals/Deer/Idle
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Animals/Deer/Idle
+  Guid:
+    Data1: 929378599
+    Data2: 1235571253
+    Data3: -1751376502
+    Data4: 910537449
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 9
+  Length: 516
+--- !u!114 &-2744649645117138109
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Animals/Skeleton/Cast
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Animals/Skeleton/Cast
+  Guid:
+    Data1: -1043107862
+    Data2: 1192652044
+    Data3: -1383490662
+    Data4: -1363490421
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 18
+  Length: 1865
+--- !u!114 &-2476942155236703978
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Player/ArrowMiss
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Player/ArrowMiss
+  Guid:
+    Data1: 66700066
+    Data2: 1272149517
+    Data3: 1402537865
+    Data4: 1876020648
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 16
+  Length: 150
+--- !u!114 &-2446535398304791996
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Animals/Wolf/Hurt
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Animals/Wolf/Hurt
+  Guid:
+    Data1: -1474283567
+    Data2: 1285655623
+    Data3: -1386388559
+    Data4: 962408366
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 16
+  Length: 374
+--- !u!114 &-2308147795804331194
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Player/Slash
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Player/Slash
+  Guid:
+    Data1: 1093963771
+    Data2: 1281477086
+    Data3: 1636045705
+    Data4: -23508660
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 425
+--- !u!114 &-2273794417472698815
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Animals/Bear/Attack
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Animals/Bear/Attack
+  Guid:
+    Data1: -471957971
+    Data2: 1081746141
+    Data3: -462539092
+    Data4: -1053176110
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 18
+  Length: 898
+--- !u!114 &-1612682738045459168
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Player/BowDraw
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Player/BowDraw
+  Guid:
+    Data1: 1579541234
+    Data2: 1229407893
+    Data3: -2109754226
+    Data4: -311486427
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1000
+--- !u!114 &-1392075617862374951
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Footstep/Surface
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorParamRef
+  Name: Surface
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 0
+  ID:
+    data1: 2132002598
+    data2: 957376677
+  Type: 2
+  IsGlobal: 0
+  Labels:
+  - Grass
+  - Dirt
+  - Stone
+  - Wood
+  Exists: 1
+--- !u!114 &-1314715751958701042
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Animals/Deer/Hurt
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Animals/Deer/Hurt
+  Guid:
+    Data1: 1810562917
+    Data2: 1209762278
+    Data3: 450753931
+    Data4: 1039949054
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 16
+  Length: 344
+--- !u!114 &-1183854018925628621
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Animals/Boar/Attack
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Animals/Boar/Attack
+  Guid:
+    Data1: -1368865246
+    Data2: 1258103749
+    Data3: -82008448
+    Data4: 1120762401
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 16
+  Length: 857
+--- !u!114 &-1134839024974076117
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Animals/Bear/Alert
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Animals/Bear/Alert
+  Guid:
+    Data1: -55541410
+    Data2: 1318284969
+    Data3: 208071063
+    Data4: -1831892745
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1123
+--- !u!114 &-292076462448947428
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Player/Unequip
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Player/Unequip
+  Guid:
+    Data1: -1973209420
+    Data2: 1312468242
+    Data3: 1049472697
+    Data4: -1381069353
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 715
+--- !u!114 &-86992911526187566
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Player/BowShoot
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Player/BowShoot
+  Guid:
+    Data1: -1378840184
+    Data2: 1111710738
+    Data3: 1683587759
+    Data4: 348473780
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 492
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d32cf7c32a3ed8347bac48ef5ed56d82, type: 3}
+  m_Name: FMODStudioCache
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EventCache
+  EditorBanks:
+  - {fileID: 8869499148707608706}
+  - {fileID: -6834219322788029959}
+  - {fileID: 4537727799672941937}
+  - {fileID: 3445771692765714037}
+  EditorEvents:
+  - {fileID: -6119984371485743891}
+  - {fileID: 5692178413355866882}
+  - {fileID: 666910925286531299}
+  - {fileID: 6531481862762764440}
+  - {fileID: -4955495087512765937}
+  - {fileID: -2744649645117138109}
+  - {fileID: -86992911526187566}
+  - {fileID: -3326789340943256827}
+  - {fileID: -9085313200975346704}
+  - {fileID: 4434930454553322672}
+  - {fileID: 8854212736108375526}
+  - {fileID: -292076462448947428}
+  - {fileID: 484995985378721341}
+  - {fileID: 5151052444911562714}
+  - {fileID: 5698588966683503741}
+  - {fileID: -4117882272453347434}
+  - {fileID: 7317016361536125103}
+  - {fileID: -2446535398304791996}
+  - {fileID: -2273794417472698815}
+  - {fileID: -2476942155236703978}
+  - {fileID: 7298344281632698936}
+  - {fileID: 7422668299551600753}
+  - {fileID: 1269175506252715862}
+  - {fileID: 1182830082590472501}
+  - {fileID: 3281684072229143352}
+  - {fileID: 8975335848521150565}
+  - {fileID: 1514775372550132430}
+  - {fileID: 4846331313426471666}
+  - {fileID: 4703529126317685763}
+  - {fileID: 7942063010434193440}
+  - {fileID: 1266283435233685224}
+  - {fileID: 737650868847314200}
+  - {fileID: -5685588725620903148}
+  - {fileID: -3029851289203717924}
+  - {fileID: -8199099275044087599}
+  - {fileID: -2308147795804331194}
+  - {fileID: 6577635720629974380}
+  - {fileID: -8850716893507875538}
+  - {fileID: -1183854018925628621}
+  - {fileID: -5953099294986507844}
+  - {fileID: 2179847508984375085}
+  - {fileID: 8090786979800140400}
+  - {fileID: -9143295687378497764}
+  - {fileID: -8219757124226813954}
+  - {fileID: -3114924880118942530}
+  - {fileID: -2768485585153385135}
+  - {fileID: -1134839024974076117}
+  - {fileID: -1314715751958701042}
+  - {fileID: -1612682738045459168}
+  - {fileID: 740843322843486795}
+  - {fileID: 8838671830490719714}
+  - {fileID: 2260391636804598882}
+  - {fileID: 8851820847478881933}
+  - {fileID: 320535529642879666}
+  - {fileID: 1553396173025342359}
+  - {fileID: 751690131819229256}
+  - {fileID: 6217102692173430203}
+  - {fileID: 2103457667675232086}
+  - {fileID: 1640722964058330599}
+  - {fileID: 3114789758965468406}
+  - {fileID: 2551819984664618590}
+  - {fileID: -3247774708730088341}
+  EditorParameters: []
+  MasterBanks:
+  - {fileID: 4537727799672941937}
+  StringsBanks:
+  - {fileID: 8869499148707608706}
+  cacheVersion: 131861
+  cacheTime: 639323417816498525
+  SerializableEventsDict:
+  - key: event:/Ambience/Restaurant
+    index: 0
+  - key: event:/Ambience/WaterFlow
+    index: 1
+  - key: event:/Ambience/WaterStill
+    index: 2
+  - key: event:/Ambience/Hub
+    index: 3
+  - key: event:/Ambience/Hunt
+    index: 4
+  - key: event:/Animals/Skeleton/Cast
+    index: 5
+  - key: event:/Player/BowShoot
+    index: 6
+  - key: event:/Animals/Skeleton/Death
+    index: 7
+  - key: event:/Animals/Bear/Death
+    index: 8
+  - key: event:/Animals/Skeleton/Alert
+    index: 9
+  - key: event:/Animals/Wolf/Alert
+    index: 10
+  - key: event:/Player/Unequip
+    index: 11
+  - key: event:/Animals/Chicken/Idle
+    index: 12
+  - key: event:/Animals/Bird/Idle
+    index: 13
+  - key: event:/Animals/Boar/Hurt
+    index: 14
+  - key: event:/Animals/Deer/Death
+    index: 15
+  - key: event:/Animals/Chicken/Death
+    index: 16
+  - key: event:/Animals/Wolf/Hurt
+    index: 17
+  - key: event:/Animals/Bear/Attack
+    index: 18
+  - key: event:/Player/ArrowMiss
+    index: 19
+  - key: event:/Animals/Chicken/Hurt
+    index: 20
+  - key: event:/Animals/Boar/Idle
+    index: 21
+  - key: event:/Player/HitFlesh
+    index: 22
+  - key: event:/Animals/Bird/Hurt
+    index: 23
+  - key: event:/Animals/Stag/Alert
+    index: 24
+  - key: event:/Animals/Rabbit/Idle
+    index: 25
+  - key: event:/Animals/Skeleton/Idle
+    index: 26
+  - key: event:/Player/GatherRustle
+    index: 27
+  - key: event:/Animals/Rabbit/Hurt
+    index: 28
+  - key: event:/Npc/Talk
+    index: 29
+  - key: event:/Animals/Bird/Death
+    index: 30
+  - key: event:/Animals/Stag/Hurt
+    index: 31
+  - key: event:/Animals/Bear/Idle
+    index: 32
+  - key: event:/Animals/Skeleton/Hurt
+    index: 33
+  - key: event:/Animals/Wolf/Idle
+    index: 34
+  - key: event:/Player/Slash
+    index: 35
+  - key: event:/Animals/Bear/Hurt
+    index: 36
+  - key: event:/Player/PickBerry
+    index: 37
+  - key: event:/Animals/Boar/Attack
+    index: 38
+  - key: event:/Animals/Wolf/Death
+    index: 39
+  - key: event:/Animals/Skeleton/Attack
+    index: 40
+  - key: event:/Animals/Stag/Death
+    index: 41
+  - key: event:/Animals/Rabbit/Death
+    index: 42
+  - key: event:/Animals/Stag/Idle
+    index: 43
+  - key: event:/Animals/Boar/Alert
+    index: 44
+  - key: event:/Animals/Deer/Idle
+    index: 45
+  - key: event:/Animals/Bear/Alert
+    index: 46
+  - key: event:/Animals/Deer/Hurt
+    index: 47
+  - key: event:/Player/BowDraw
+    index: 48
+  - key: event:/Ui/Celebrate
+    index: 49
+  - key: event:/Player/EquipBlade
+    index: 50
+  - key: event:/Animals/Deer/Alert
+    index: 51
+  - key: event:/Ui/RestaurantOpen
+    index: 52
+  - key: event:/Animals/Boar/Death
+    index: 53
+  - key: event:/Animals/Wolf/Attack
+    index: 54
+  - key: event:/Ui/Coins
+    index: 55
+  - key: event:/Player/EquipBow
+    index: 56
+  - key: event:/Player/Butcher
+    index: 57
+  - key: event:/Player/Footstep
+    index: 58
+  - key: event:/Ambience/Opening
+    index: 59
+  - key: event:/Ambience/Home
+    index: 60
+  - key: event:/Npc/ElderTalk
+    index: 61
+--- !u!114 &320535529642879666
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Animals/Boar/Death
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Animals/Boar/Death
+  Guid:
+    Data1: 1196660525
+    Data2: 1316745820
+    Data3: -858856037
+    Data4: 2040470989
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 16
+  Length: 613
+--- !u!114 &484995985378721341
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Animals/Chicken/Idle
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Animals/Chicken/Idle
+  Guid:
+    Data1: 1360583102
+    Data2: 1143835445
+    Data3: -1781571421
+    Data4: -792877015
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 11
+  Length: 890
+--- !u!114 &666910925286531299
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Ambience/WaterStill
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Ambience/WaterStill
+  Guid:
+    Data1: -3623843
+    Data2: 1188442362
+    Data3: -1248482396
+    Data4: 1920745173
+  Banks:
+  - {fileID: -6834219322788029959}
+  IsStream: 1
+  Is3D: 1
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 7
+  Length: 30000
+--- !u!114 &737650868847314200
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Animals/Stag/Hurt
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Animals/Stag/Hurt
+  Guid:
+    Data1: -669763816
+    Data2: 1235100978
+    Data3: -1519950196
+    Data4: -726363579
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 16
+  Length: 344
+--- !u!114 &740843322843486795
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Ui/Celebrate
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Ui/Celebrate
+  Guid:
+    Data1: 984574116
+    Data2: 1290101237
+    Data3: 1617994662
+    Data4: 981047121
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1052
+--- !u!114 &751690131819229256
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Ui/Coins
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Ui/Coins
+  Guid:
+    Data1: 1990981784
+    Data2: 1276929794
+    Data3: -1415222870
+    Data4: -1882946860
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1050
+--- !u!114 &1182830082590472501
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Animals/Bird/Hurt
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Animals/Bird/Hurt
+  Guid:
+    Data1: 1056076752
+    Data2: 1129953197
+    Data3: 1432529591
+    Data4: -1748706482
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 16
+  Length: 228
+--- !u!114 &1266283435233685224
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Animals/Bird/Death
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Animals/Bird/Death
+  Guid:
+    Data1: -350940686
+    Data2: 1292457903
+    Data3: 1370219171
+    Data4: 342295998
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 16
+  Length: 869
+--- !u!114 &1269175506252715862
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Player/HitFlesh
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Player/HitFlesh
+  Guid:
+    Data1: 1130687477
+    Data2: 1243454363
+    Data3: -1722608215
+    Data4: 1934685478
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 18
+  Length: 219
+--- !u!114 &1514775372550132430
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Animals/Skeleton/Idle
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Animals/Skeleton/Idle
+  Guid:
+    Data1: 1231369575
+    Data2: 1133255135
+    Data3: -1474406474
+    Data4: 1171637707
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 10
+  Length: 1020
+--- !u!114 &1553396173025342359
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Animals/Wolf/Attack
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Animals/Wolf/Attack
+  Guid:
+    Data1: -196132560
+    Data2: 1176030123
+    Data3: 1674010785
+    Data4: 2142606240
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 16
+  Length: 620
+--- !u!114 &1640722964058330599
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Player/Footstep
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Player/Footstep
+  Guid:
+    Data1: -104739711
+    Data2: 1186595446
+    Data3: 1847013815
+    Data4: 89315478
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters:
+  - {fileID: -1392075617862374951}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 317
+--- !u!114 &2103457667675232086
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Player/Butcher
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Player/Butcher
+  Guid:
+    Data1: -582615142
+    Data2: 1204416578
+    Data3: 1359008178
+    Data4: -105112469
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 482
+--- !u!114 &2179847508984375085
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Animals/Skeleton/Attack
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Animals/Skeleton/Attack
+  Guid:
+    Data1: -1719777055
+    Data2: 1154011103
+    Data3: -2082680935
+    Data4: -1024885458
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 16
+  Length: 262
+--- !u!114 &2260391636804598882
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Animals/Deer/Alert
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Animals/Deer/Alert
+  Guid:
+    Data1: -1594945518
+    Data2: 1109617714
+    Data3: -724061789
+    Data4: -107080840
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 14
+  Length: 361
+--- !u!114 &2551819984664618590
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Ambience/Home
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Ambience/Home
+  Guid:
+    Data1: -451973912
+    Data2: 1281660684
+    Data3: -538719577
+    Data4: 1449645945
+  Banks:
+  - {fileID: -6834219322788029959}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 54857
+--- !u!114 &3114789758965468406
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Ambience/Opening
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Ambience/Opening
+  Guid:
+    Data1: 1660242484
+    Data2: 1270940963
+    Data3: -769006669
+    Data4: -870030262
+  Banks:
+  - {fileID: -6834219322788029959}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 90000
+--- !u!114 &3281684072229143352
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Animals/Stag/Alert
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Animals/Stag/Alert
+  Guid:
+    Data1: 1369768777
+    Data2: 1268703193
+    Data3: 258818698
+    Data4: -242826666
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 14
+  Length: 361
+--- !u!114 &3445771692765714037
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/SFX.bank
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorBankRef
+  Path: FMOD/MineDemoAudio/Build/Desktop/SFX.bank
+  Name: SFX
+  StudioPath: bank:/SFX
+  lastModified: 639323417816498525
+  FileSizes:
+  - Name: Desktop
+    Value: 1053824
+  - Name: HTML5
+    Value: 1053824
+  Exists: 1
+--- !u!114 &4434930454553322672
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Animals/Skeleton/Alert
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Animals/Skeleton/Alert
+  Guid:
+    Data1: 2012759365
+    Data2: 1097514221
+    Data3: 1504814982
+    Data4: -786453114
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 16
+  Length: 990
+--- !u!114 &4537727799672941937
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Master.bank
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorBankRef
+  Path: FMOD/MineDemoAudio/Build/Desktop/Master.bank
+  Name: Master
+  StudioPath: bank:/Master
+  lastModified: 639323417805344018
+  FileSizes:
+  - Name: Desktop
+    Value: 1720
+  - Name: HTML5
+    Value: 1570
+  Exists: 1
+--- !u!114 &4703529126317685763
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Animals/Rabbit/Hurt
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Animals/Rabbit/Hurt
+  Guid:
+    Data1: 2768582
+    Data2: 1089744535
+    Data3: -508507717
+    Data4: 1149349811
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 16
+  Length: 268
+--- !u!114 &4846331313426471666
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Player/GatherRustle
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Player/GatherRustle
+  Guid:
+    Data1: 2037845520
+    Data2: 1270449813
+    Data3: 1322412928
+    Data4: -280104977
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 552
+--- !u!114 &5151052444911562714
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Animals/Bird/Idle
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Animals/Bird/Idle
+  Guid:
+    Data1: 1504370406
+    Data2: 1272229401
+    Data3: -980746347
+    Data4: 730340573
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 12
+  Length: 1750
+--- !u!114 &5692178413355866882
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Ambience/WaterFlow
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Ambience/WaterFlow
+  Guid:
+    Data1: -886178959
+    Data2: 1183522516
+    Data3: -1483505760
+    Data4: -1502705933
+  Banks:
+  - {fileID: -6834219322788029959}
+  IsStream: 1
+  Is3D: 1
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 9
+  Length: 30000
+--- !u!114 &5698588966683503741
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Animals/Boar/Hurt
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Animals/Boar/Hurt
+  Guid:
+    Data1: -700171024
+    Data2: 1264170873
+    Data3: 1914140336
+    Data4: 63640136
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 16
+  Length: 489
+--- !u!114 &6217102692173430203
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Player/EquipBow
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Player/EquipBow
+  Guid:
+    Data1: 1739856776
+    Data2: 1105518293
+    Data3: -1624865131
+    Data4: 1071562402
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1415
+--- !u!114 &6531481862762764440
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Ambience/Hub
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Ambience/Hub
+  Guid:
+    Data1: 1792113363
+    Data2: 1238437556
+    Data3: -346391932
+    Data4: 1349454562
+  Banks:
+  - {fileID: -6834219322788029959}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 57000
+--- !u!114 &6577635720629974380
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Animals/Bear/Hurt
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Animals/Bear/Hurt
+  Guid:
+    Data1: 73325060
+    Data2: 1245629866
+    Data3: -1516125292
+    Data4: -1821734996
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 16
+  Length: 506
+--- !u!114 &7298344281632698936
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Animals/Chicken/Hurt
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Animals/Chicken/Hurt
+  Guid:
+    Data1: 297626894
+    Data2: 1081581667
+    Data3: -44326784
+    Data4: 156017617
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 16
+  Length: 458
+--- !u!114 &7317016361536125103
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Animals/Chicken/Death
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Animals/Chicken/Death
+  Guid:
+    Data1: 446365881
+    Data2: 1294080424
+    Data3: -1818998654
+    Data4: 1493549095
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 16
+  Length: 973
+--- !u!114 &7422668299551600753
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Animals/Boar/Idle
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Animals/Boar/Idle
+  Guid:
+    Data1: 1986901973
+    Data2: 1217686621
+    Data3: 341183891
+    Data4: -1112574337
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 11
+  Length: 511
+--- !u!114 &7942063010434193440
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Npc/Talk
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Npc/Talk
+  Guid:
+    Data1: 569816814
+    Data2: 1155479374
+    Data3: -2100765052
+    Data4: -382258916
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 600
+--- !u!114 &8090786979800140400
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Animals/Stag/Death
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Animals/Stag/Death
+  Guid:
+    Data1: 592458486
+    Data2: 1253726217
+    Data3: -186701135
+    Data4: -833144621
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 16
+  Length: 489
+--- !u!114 &8838671830490719714
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Player/EquipBlade
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Player/EquipBlade
+  Guid:
+    Data1: -1071851936
+    Data2: 1303842427
+    Data3: 2073476484
+    Data4: -1768380523
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 420
+--- !u!114 &8851820847478881933
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Ui/RestaurantOpen
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Ui/RestaurantOpen
+  Guid:
+    Data1: 1056318852
+    Data2: 1192025778
+    Data3: -1171761009
+    Data4: 1507936218
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1790
+--- !u!114 &8854212736108375526
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Animals/Wolf/Alert
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Animals/Wolf/Alert
+  Guid:
+    Data1: 2100589019
+    Data2: 1120738096
+    Data3: 1031387297
+    Data4: -1768241784
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 16
+  Length: 1537
+--- !u!114 &8869499148707608706
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Master.strings.bank
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorBankRef
+  Path: FMOD/MineDemoAudio/Build/Desktop/Master.strings.bank
+  Name: Master.strings
+  StudioPath: bank:/Master.strings
+  lastModified: 639323417805379475
+  FileSizes:
+  - Name: Desktop
+    Value: 3756
+  - Name: HTML5
+    Value: 3756
+  Exists: 1
+--- !u!114 &8975335848521150565
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Animals/Rabbit/Idle
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Animals/Rabbit/Idle
+  Guid:
+    Data1: 723751704
+    Data2: 1174083497
+    Data3: 2144119469
+    Data4: -81611862
+  Banks:
+  - {fileID: 3445771692765714037}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 9
+  Length: 930

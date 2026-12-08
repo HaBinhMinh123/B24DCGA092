@@ -93,8 +93,8 @@ namespace MineDemo.UI
         private static string Title(UpgradeKind kind) => kind == UpgradeKind.Knife ? "DAO XẺ THỊT" : kind == UpgradeKind.Bow ? "CUNG SĂN" : kind == UpgradeKind.Sword ? "KIẾM THỢ SĂN" : kind == UpgradeKind.Backpack ? "BALO" : ItemName(kind).ToUpperInvariant() + " THỢ MỎ";
         private GameSession game;
         [Tooltip("Prevents a physical double-click from buying two different levels.")]
-        private UpgradePanelDisplay codexView;
-        public bool UsesCodexWindow => codexView != null;
+        private UpgradePanelDisplay styledView;
+        public bool UsesStyledWindow => styledView != null;
         public GameObject Window => panel;
         public Button PurchaseButtonView => purchaseButton;
         public Button CategoryButtonView(UpgradeKind kind) => categoryButtons[System.Array.IndexOf(CategoryKinds, kind)];
@@ -103,13 +103,13 @@ namespace MineDemo.UI
         public TMP_Text StatusView => purchaseStatusText;
         public Image CurrentIconView => selectedIcon;
         public RectTransform CostRowsView => costContent;
-        public Button CloseXButton => codexView != null ? codexView.close : null;
+        public Button CloseXButton => styledView != null ? styledView.close : null;
         protected override void Awake()
         {
-            AdoptCodexWindow();
+            AdoptStyledWindow();
             base.Awake();
         }
-        private void AdoptCodexWindow()
+        private void AdoptStyledWindow()
         {
             var prefab = FeedbackUILibrary.Instance != null ? FeedbackUILibrary.Instance.equipmentUpgrade : null;
             if (prefab == null || panel == null) return;
@@ -117,7 +117,7 @@ namespace MineDemo.UI
             view.name = "Woodland Upgrade";
             var d = view.GetComponentInChildren<UpgradePanelDisplay>(true);
             if (d == null) { Destroy(view); return; }
-            codexView = d;
+            styledView = d;
             panel.SetActive(false);
             panel = view;
             var spare = new GameObject("Unused texts", typeof(RectTransform)); spare.transform.SetParent(view.transform, false); spare.SetActive(false);
@@ -298,7 +298,7 @@ namespace MineDemo.UI
             purchaseStatusText.text=max?"Trang bị đã đạt cấp tối đa.":affordable?"Đủ vàng và nguyên liệu.":missing.Length>0?missing.ToString():"Chưa thể nâng cấp lúc này.";
             purchaseStatusText.color=max||affordable?new Color(.65f,.85f,.7f):new Color(1,.63f,.48f);
             purchaseButtonText.text=max?"ĐÃ TỐI ĐA":"NÂNG CẤP "+item.ToUpperInvariant();
-            if(codexView!=null){codexView.SetTierLevels(level,max?0:level+1);foreach(var row in costViews)if(row.root!=null&&row.root.transform==costRowTemplate)row.root.SetActive(false);}
+            if(styledView!=null){styledView.SetTierLevels(level,max?0:level+1);foreach(var row in costViews)if(row.root!=null&&row.root.transform==costRowTemplate)row.root.SetActive(false);}
         }
         private static string StatValue(UpgradeDefinition definition, int level) => definition.Kind == UpgradeKind.Pickaxe ?
             definition.MiningSpeedAtLevel(level).ToString("0.00") + "×" : definition.Kind == UpgradeKind.Backpack ?

@@ -75,7 +75,11 @@ Desktop.ini
 # Test output and local builds
 /Documentation/QA/
 
-# --- FMOD Studio project (FMOD/MineDemoAudio): built banks and per-user state are rebuilt locally ---
-/FMOD/**/Build/
+# --- FMOD Studio project (FMOD/MineDemoAudio): Desktop banks are kept so the game has sound without FMOD Studio ---
+/FMOD/**/Build/*
+!/FMOD/**/Build/Desktop/
 /FMOD/**/.cache/
 /FMOD/**/.user/
+fmod_editor.log
+/Assets/StreamingAssets/
+/Assets/StreamingAssets.meta

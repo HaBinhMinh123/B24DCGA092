@@ -13,8 +13,8 @@ namespace MineDemo.UI
         private bool wasBlocked, open, closing;
         public bool IsOpen => open;
         private float previousScale=1;
-        private SettingsDisplay codex;
-        public bool UsesCodexSettings => codex != null;
+        private SettingsDisplay styled;
+        public bool UsesStyledSettings => styled != null;
         public GameObject Panel => panel;
         public static float SettingsScale, SettingsFit;
         private void Awake()
@@ -24,9 +24,9 @@ namespace MineDemo.UI
             if (prefab == null) return;
             var view = Instantiate(prefab, panel.transform.parent, false);
             view.name = "Woodland Settings"; view.transform.SetAsLastSibling();
-            codex = view.GetComponentInChildren<SettingsDisplay>(true);
+            styled = view.GetComponentInChildren<SettingsDisplay>(true);
             view.AddComponent<SettingsMenu>();
-            codex.CloseRequested += FinishClose;
+            styled.CloseRequested += FinishClose;
             AddMainMenuButton();
             view.SetActive(false);
             panel = view;
@@ -37,16 +37,16 @@ namespace MineDemo.UI
         public bool LeavingToMenu { get; private set; }
         private void AddMainMenuButton()
         {
-            if (codex == null || codex.close == null) return;
-            var go = Instantiate(codex.close.gameObject, codex.close.transform.parent, false);
+            if (styled == null || styled.close == null) return;
+            var go = Instantiate(styled.close.gameObject, styled.close.transform.parent, false);
             go.name = "Main Menu";
-            var rt = (RectTransform)go.transform; var closeRt = (RectTransform)codex.close.transform;
+            var rt = (RectTransform)go.transform; var closeRt = (RectTransform)styled.close.transform;
             rt.anchoredPosition = closeRt.anchoredPosition - new Vector2(closeRt.sizeDelta.x + 14, 0);
             mainMenu = go.GetComponent<Button>();
             var label = go.GetComponentInChildren<TMPro.TMP_Text>(true);
             if (label != null) label.text = "Menu chính";
             mainMenu.onClick.AddListener(RequestMainMenu);
-            var footer = codex.transform.Find("Footer")?.GetComponent<TMPro.TMP_Text>();
+            var footer = styled.transform.Find("Footer")?.GetComponent<TMPro.TMP_Text>();
             if (footer != null)
             {
                 var f = footer.rectTransform; float right = rt.anchoredPosition.x - rt.sizeDelta.x * .5f - 10, left = f.anchoredPosition.x - f.sizeDelta.x * .5f;
@@ -79,12 +79,12 @@ namespace MineDemo.UI
         private bool grown;
         private void GrowOnce()
         {
-            if (grown || codex == null) return;
+            if (grown || styled == null) return;
             grown = true;
             Canvas.ForceUpdateCanvases();
-            WindowFit.Grow((RectTransform)codex.transform, 1.85f);
+            WindowFit.Grow((RectTransform)styled.transform, 1.85f);
             foreach (var m in panel.GetComponentsInChildren<MineDemo.VFX.WindowMotion>(true)) m.RefreshLayout();
-            SettingsScale = codex.transform.localScale.x; SettingsFit = WindowFit.Fit((RectTransform)codex.transform);
+            SettingsScale = styled.transform.localScale.x; SettingsFit = WindowFit.Fit((RectTransform)styled.transform);
         }
 
         public void Open()
@@ -92,13 +92,13 @@ namespace MineDemo.UI
             if(open||closing||input==null||input.GameplayBlocked||MineDemo.World.SceneTransition.IsLoading)return;
             GrowOnce();
             previousScale=Time.timeScale;open=true;input.SetGameplayBlocked(this,true);Time.timeScale=0;panel.SetActive(true);
-            if(codex!=null)codex.close.Select();else closeButton.Select();
+            if(styled!=null)styled.close.Select();else closeButton.Select();
         }
         public void Close()
         {
             if(!open||closing)return;
             closing=true;
-            if(codex!=null){WindowMotion.CloseView(panel,FinishClose);return;}
+            if(styled!=null){WindowMotion.CloseView(panel,FinishClose);return;}
             var motion=panel.GetComponent<PanelMotion>();
             if(motion!=null)motion.Hide(FinishClose);else FinishClose();
         }

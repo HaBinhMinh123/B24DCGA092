@@ -40,9 +40,9 @@ namespace MineDemo.World
         private GameObject confirm;
         private TextMeshProUGUI confirmText;
         private PlayerInputController asking;
-        private MineDemo.VFX.SleepConfirmationDisplay codexConfirm;
+        private MineDemo.VFX.SleepConfirmationDisplay styledConfirm;
         private bool answered;
-        public bool UsesCodexConfirm => codexConfirm != null;
+        public bool UsesStyledConfirm => styledConfirm != null;
         public bool ConfirmOpen => confirm != null && confirm.activeSelf && !answered;
 
         public void AskToSleep(PlayerInputController input)
@@ -51,7 +51,7 @@ namespace MineDemo.World
             asking = input;
             if (input != null) input.SetGameplayBlocked(this, true);
             answered = false;
-            if (codexConfirm != null) codexConfirm.SetWakeDay(Day + 1);
+            if (styledConfirm != null) styledConfirm.SetWakeDay(Day + 1);
             else confirmText.text = $"Đi ngủ bây giờ?\nBạn sẽ thức dậy vào sáng <b>ngày {Day + 1}</b>, máu và thể lực hồi đầy.";
             confirm.SetActive(true);
         }
@@ -60,11 +60,11 @@ namespace MineDemo.World
         public void CancelSleep() { if (!ConfirmOpen) return; answered = true; HideConfirm(); if (asking != null) asking.SetGameplayBlocked(this, false); asking = null; }
         private void HideConfirm()
         {
-            if (codexConfirm != null) MineDemo.VFX.WindowMotion.CloseView(confirm, () => confirm.SetActive(false));
+            if (styledConfirm != null) MineDemo.VFX.WindowMotion.CloseView(confirm, () => confirm.SetActive(false));
             else confirm.SetActive(false);
         }
 
-        [Tooltip("Codex new-day card (Visual_NewDayTransition): calendar roll from the old day to the new one.")]
+        [Tooltip("new-day card (Visual_NewDayTransition): calendar roll from the old day to the new one.")]
         [SerializeField] private GameObject newDayPrefab;
         private MineDemo.VFX.NewDayTransition newDay;
         public bool PlayedNewDayCard { get; private set; }
@@ -147,15 +147,15 @@ namespace MineDemo.World
 
         private void BuildConfirm(Transform canvas, TMP_FontAsset font)
         {
-            var codex = MineDemo.UI.FeedbackUILibrary.Instance != null ? MineDemo.UI.FeedbackUILibrary.Instance.sleepConfirmation : null;
-            if (codex != null)
+            var styled = MineDemo.UI.FeedbackUILibrary.Instance != null ? MineDemo.UI.FeedbackUILibrary.Instance.sleepConfirmation : null;
+            if (styled != null)
             {
-                confirm = Instantiate(codex, canvas, false);
+                confirm = Instantiate(styled, canvas, false);
                 confirm.name = "Sleep Confirm";
-                codexConfirm = confirm.GetComponentInChildren<MineDemo.VFX.SleepConfirmationDisplay>(true);
-                MineDemo.UI.ButtonOrder.ConfirmRight(codexConfirm.sleep, codexConfirm.later);
-                codexConfirm.SleepRequested += () => { confirm.SetActive(false); if (answered) return; answered = true; StartCoroutine(Sleep(asking)); };
-                codexConfirm.CancelRequested += () => { confirm.SetActive(false); if (answered) return; answered = true; if (asking != null) asking.SetGameplayBlocked(this, false); asking = null; };
+                styledConfirm = confirm.GetComponentInChildren<MineDemo.VFX.SleepConfirmationDisplay>(true);
+                MineDemo.UI.ButtonOrder.ConfirmRight(styledConfirm.sleep, styledConfirm.later);
+                styledConfirm.SleepRequested += () => { confirm.SetActive(false); if (answered) return; answered = true; StartCoroutine(Sleep(asking)); };
+                styledConfirm.CancelRequested += () => { confirm.SetActive(false); if (answered) return; answered = true; if (asking != null) asking.SetGameplayBlocked(this, false); asking = null; };
                 confirm.SetActive(false);
                 return;
             }

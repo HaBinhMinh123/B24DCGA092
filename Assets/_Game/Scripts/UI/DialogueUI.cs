@@ -25,7 +25,7 @@ namespace MineDemo.UI
         private Image portrait;
         private Sprite defaultPortrait;
         private bool speakerPortrait;
-        public bool UsesCodexWindow { get; private set; }
+        public bool UsesStyledWindow { get; private set; }
         public Sprite Portrait => portrait != null ? portrait.sprite : null;
         protected override void Awake()
         {
@@ -34,6 +34,8 @@ namespace MineDemo.UI
             {
                 var view = Instantiate(prefab, panel.transform.parent, false);
                 view.name = "Woodland Dialogue";
+                var rt = (RectTransform)view.transform;
+                rt.anchorMin = rt.anchorMax = new Vector2(.5f, 0); rt.pivot = new Vector2(.5f, .5f); rt.anchoredPosition = new Vector2(0, 150);
                 T Child<T>(string name) where T : Component { foreach (var t in view.GetComponentsInChildren<T>(true)) if (t.name == name) return t; return null; }
                 var speakerView = Child<TMP_Text>("Speaker"); var lineView = Child<TMP_Text>("Line"); var next = Child<Button>("Continue"); var close = Child<Button>("Close");
                 if (speakerView != null && lineView != null && next != null && close != null)
@@ -43,7 +45,7 @@ namespace MineDemo.UI
                     foreach (var t in next.GetComponentsInChildren<TMP_Text>(true)) { continueLabel = t; break; }
                     portrait = Child<Image>("Item icon");
                     defaultPortrait = portrait != null ? portrait.sprite : null;
-                    UsesCodexWindow = true;
+                    UsesStyledWindow = true;
                 }
                 else Destroy(view);
             }
@@ -70,7 +72,7 @@ namespace MineDemo.UI
             if (!IsOpen || dialogue == null) return;
             speakerText.text = speaker;
             lineText.text = dialogue.Lines[index];
-            if(continueLabel!=null)continueLabel.text=UsesCodexWindow?(index+1>=dialogue.LineCount?"Kết thúc  ›":"Nghe tiếp  ›"):index+1>=dialogue.LineCount?"KẾT THÚC":"NGHE TIẾP";
+            if(continueLabel!=null)continueLabel.text=UsesStyledWindow?(index+1>=dialogue.LineCount?"Kết thúc  ›":"Nghe tiếp  ›"):index+1>=dialogue.LineCount?"KẾT THÚC":"NGHE TIẾP";
         }
         private void Advance()
         {

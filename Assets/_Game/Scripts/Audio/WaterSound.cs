@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using FMOD.Studio;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -14,7 +15,8 @@ namespace MineDemo.Audio
         {
             public string path;
             public readonly List<Collider2D> shapes = new List<Collider2D>();
-            public readonly List<(AudioSource source, float volume)> voices = new List<(AudioSource, float)>();
+            public EventInstance voice;
+            public float maxDistance;
             public Vector2 at, target;
             public float distance = float.PositiveInfinity;
             public bool placed;
@@ -26,7 +28,7 @@ namespace MineDemo.Audio
 
         public static WaterSound Instance => instance;
         public int Bodies { get { int n = 0; foreach (var k in kinds) n += k.shapes.Count; return n; } }
-        public bool Playing(string path) { var k = Find(path); return k != null && k.voices.Exists(v => v.source != null && v.source.isPlaying); }
+        public bool Playing(string path) { var k = Find(path); return k != null && GameAudio.IsPlaying(k.voice); }
         public float DistanceTo(string path) { var k = Find(path); return k != null ? k.distance : float.PositiveInfinity; }
         public Vector2 SoundAt(string path) { var k = Find(path); return k != null ? k.at : Vector2.zero; }
 
@@ -46,17 +48,16 @@ namespace MineDemo.Audio
         }
 
         void Start() => Scan();
-        void OnDestroy() { if (instance == this) { SceneManager.sceneLoaded -= OnSceneLoaded; instance = null; } }
+        void OnDestroy() { if (instance == this) { SceneManager.sceneLoaded -= OnSceneLoaded; Release(); instance = null; } }
+        void Release() { foreach (var k in kinds) GameAudio.Stop(k.voice); kinds.Clear(); }
         void OnSceneLoaded(Scene scene, LoadSceneMode mode) { if (mode == LoadSceneMode.Single) Scan(); }
 
         Kind Find(string path) => kinds.Find(k => k.path == path);
 
         void Scan()
         {
-            foreach (var k in kinds) foreach (var v in k.voices) if (v.source != null) Destroy(v.source.gameObject);
-            kinds.Clear();
-            var library = GameAudio.Library;
-            if (library == null) return;
+            Release();
+            if (GameAudio.Ensure() == null) return;
             foreach (var c in FindObjectsByType<PolygonCollider2D>(FindObjectsSortMode.None))
             {
                 string path = KindOf(c.name);
@@ -64,20 +65,10 @@ namespace MineDemo.Audio
                 var k = Find(path);
                 if (k == null)
                 {
-                    var e = library.Find(path);
-                    if (e == null) continue;
-                    k = new Kind { path = path };
-                    foreach (var layer in e.layers)
-                    {
-                        if (layer.clips == null || layer.clips.Length == 0 || layer.clips[0] == null) continue;
-                        var s = new GameObject(path.Substring(path.LastIndexOf('/') + 1) + " " + layer.clips[0].name).AddComponent<AudioSource>();
-                        s.transform.SetParent(transform, false);
-                        s.clip = layer.clips[0]; s.loop = true; s.playOnAwake = false; s.volume = 0; s.priority = 40;
-                        s.spatialBlend = 1; s.dopplerLevel = 0; s.rolloffMode = AudioRolloffMode.Linear; s.minDistance = 1; s.maxDistance = Mathf.Max(2, e.maxDistance);
-                        s.time = Random.Range(0, s.clip.length * .9f);
-                        k.voices.Add((s, Mathf.Clamp01(Mathf.Pow(10, (e.volumeDb + layer.volumeDb) / 20))));
-                    }
-                    if (k.voices.Count == 0) continue;
+                    if (!GameAudio.Find(path, out var description)) continue;
+                    description.getMinMaxDistance(out _, out float max);
+                    description.createInstance(out EventInstance voice);
+                    k = new Kind { path = path, voice = voice, maxDistance = Mathf.Max(2, max) };
                     kinds.Add(k);
                 }
                 k.shapes.Add(c);
@@ -110,15 +101,13 @@ namespace MineDemo.Audio
             foreach (var k in kinds)
             {
                 k.at = Vector2.MoveTowards(k.at, k.target, Glide * Time.unscaledDeltaTime);
-                bool heard = k.placed && k.distance < k.voices[0].source.maxDistance + 2;
-                foreach (var (source, volume) in k.voices)
-                {
-                    if (source == null) continue;
-                    source.transform.position = new Vector3(k.at.x, k.at.y, listener.z);
-                    source.volume = volume * fade;
-                    if (heard && !source.isPlaying) source.Play();
-                    else if (!heard && source.isPlaying) source.Stop();
-                }
+                bool heard = k.placed && k.distance < k.maxDistance + 2;
+                if (!k.voice.isValid()) continue;
+                GameAudio.PlaceAt(k.voice, k.at);
+                k.voice.setVolume(fade);
+                bool playing = GameAudio.IsPlaying(k.voice);
+                if (heard && !playing) k.voice.start();
+                else if (!heard && playing) k.voice.stop(FMOD.Studio.STOP_MODE.ALLOWFADEOUT);
             }
         }
     }

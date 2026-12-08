@@ -48,13 +48,13 @@ public sealed class HuntRuntimeChecks : MonoBehaviour
         var rabbits = animals.Where(a => a.Meat?.Id == "rabbit_meat").ToArray(); var chickens = animals.Where(a => a.Meat?.Id == "chicken_meat").ToArray();
         var fawns = animals.Where(a => a.DisplayName == "Hươu non").ToArray(); var stags = animals.Where(a => a.DisplayName == "Hươu đực").ToArray(); var boars = animals.Where(a => a.Meat?.Id == "boar_meat").ToArray();
         Check(bow != null && butcher != null && rabbits.Length == 18 && chickens.Length == 16 && fawns.Length == 7 && boars.Length == 6 && stags.Length == 4,
-            $"0-1000 m forest (Codex population budget) has the bow, butcher dial and 18 rabbits, 16 chickens, 7 fawns, 6 boars, 4 stags (+20 %, 2026-12-08) ({rabbits.Length}/{chickens.Length}/{fawns.Length}/{boars.Length}/{stags.Length})");
+            $"0-1000 m forest (population budget) has the bow, butcher dial and 18 rabbits, 16 chickens, 7 fawns, 6 boars, 4 stags (+20 %, 2026-12-08) ({rabbits.Length}/{chickens.Length}/{fawns.Length}/{boars.Length}/{stags.Length})");
         int Depth(Component c) => Mathf.RoundToInt(-c.transform.position.x / .28f);
         Check(rabbits.All(a => Depth(a) < 400) && chickens.All(a => Depth(a) >= 200 && Depth(a) < 600) && fawns.All(a => Depth(a) >= 400) && boars.All(a => Depth(a) >= 500) && stags.All(a => Depth(a) >= 800),
             "Animals live in their budget bands (rabbit 0-400, chicken 200-600, fawn 400+, boar 500+, stag 800+)");
         Check(boars.All(b => b.Aggressive) && !fawns.Concat(stags).Concat(rabbits).Any(a => a.Aggressive), "Only the wild boar fights back");
         Check(animals.Except(rabbits).Except(chickens).All(a => a.GetComponentInChildren<Animator>().runtimeAnimatorController != null && a.GetComponentInChildren<Animator>().HasState(0, Animator.StringToHash("Die_Left"))),
-            "Fawn, boar and stag use Codex's Animators with Die clips");
+            "Fawn, boar and stag use the Animators with Die clips");
         var pockets = new Vector2[] { new(-20, 34), new(-40, -34), new(-75, 34), new(-95, -34), new(-156, 34), new(-136, -35), new(-205, 35), new(-201, -37), new(-281, 29), new(-236, -36.5f) };
         var allFinds = FindObjectsByType<ResourcePickup>(FindObjectsSortMode.None);
         var pocketAnimals = FindObjectsByType<HuntableAnimal>(FindObjectsInactive.Include, FindObjectsSortMode.None);
@@ -70,7 +70,7 @@ public sealed class HuntRuntimeChecks : MonoBehaviour
         Check(animalBands.SequenceEqual(animalBudget), $"Animals follow the per-band budget ({string.Join(" ", animalBands)})");
         Check(nodeBands.SequenceEqual(nodeBudget), $"Plants and finds follow the per-band budget ({string.Join(" ", nodeBands)})");
         Check(!input.GameplayBlocked && WalkableSurface2D.FindAt(body.position) != null, "Player arrives on walkable ground with input unlocked");
-        Check(rabbits.All(r => r.GetComponentInChildren<Animator>().runtimeAnimatorController != null), "Every rabbit uses Codex's rabbit Animator");
+        Check(rabbits.All(r => r.GetComponentInChildren<Animator>().runtimeAnimatorController != null), "Every rabbit uses the rabbit Animator");
         var depth = FindAnyObjectByType<HuntDepthMeter>(); yield return null;
 
         var inv = game.Inventory;
@@ -102,15 +102,15 @@ public sealed class HuntRuntimeChecks : MonoBehaviour
         Check(window != null && slotsView != null && slotsView.weaponCells != null && slotsView.weaponCells.Length == 4 && slotsView.weaponCells[0].Item?.Resource?.Tool == HandTool.Bow &&
             slotsView.weaponCells[3].Item?.Equipment == UpgradeKind.Backpack && slotsView.equipmentCells.Length == 5 && slotsView.bagCells.Count(c => c.gameObject.activeSelf) == inv.Capacity,
             "I opens the equipment window: bow / knife / sword / backpack slots, 5 armour slots and the bag");
-        Check(slotsView != null && slotsView.UsesCodexBackpack, "The equipment window is Codex's woodland backpack");
+        Check(slotsView != null && slotsView.UsesStyledBackpack, "The equipment window is the woodland backpack");
         Capture("EquipmentWindow.png");
         input.enabled = true; yield return Press(Key.I); input.enabled = false; yield return new WaitForSecondsRealtime(.6f);
         Check(window == null || !window.IsOpen, "I closes the equipment window");
         yield return new WaitForSeconds(.3f);
         var pose = move.GetComponent<HunterEquipmentPose>();
-        Check(pose != null && pose.State != null && pose.State.StartsWith("BowHeld_"), "Standing with the bow in hand shows Codex's BowHeld pose (" + pose?.State + ")");
+        Check(pose != null && pose.State != null && pose.State.StartsWith("BowHeld_"), "Standing with the bow in hand shows the BowHeld pose (" + pose?.State + ")");
         input.enabled = true; yield return Press(Key.Digit2); input.enabled = false; yield return new WaitForSeconds(.9f);
-        Check(pose != null && pose.State != null && pose.State.StartsWith("KnifeHeld_"), "With the knife in hand the Player shows Codex's knife-held pose (" + pose?.State + ")");
+        Check(pose != null && pose.State != null && pose.State.StartsWith("KnifeHeld_"), "With the knife in hand the Player shows the knife-held pose (" + pose?.State + ")");
         Capture("KnifeHeld.png");
         input.enabled = true; yield return Press(Key.Digit3); input.enabled = false; yield return new WaitForSeconds(.9f);
         Check(pose != null && pose.State != null && pose.State.StartsWith("SwordHeld_"), "Taking the sword shows SwordHeld after its draw (" + pose?.State + ")");
@@ -180,7 +180,7 @@ public sealed class HuntRuntimeChecks : MonoBehaviour
         yield return null;
         var knifePose = move.GetComponent<HunterEquipmentPose>();
         Check(knifePose != null && knifePose.State != null && knifePose.State.StartsWith("KnifeHeld_") && move.GetComponent<PlayerHeldItem>().Shown == null,
-            "Knife in hand the Player shows Codex's knife-held pose without the placeholder knife (" + knifePose?.State + ")");
+            "Knife in hand the Player shows the knife-held pose without the placeholder knife (" + knifePose?.State + ")");
         Check(bow.LastRange > 13.5f, "A left click does not shoot an arrow");
         var target2 = rabbits.Where(r => r != target && !r.IsDead).OrderBy(r => Vector2.Distance(r.transform.position, new Vector2(-20, 34))).First();
         input.enabled = true; yield return Press(Key.Digit3); input.enabled = false;
@@ -272,7 +272,7 @@ public sealed class HuntRuntimeChecks : MonoBehaviour
                 yield return new WaitForSeconds(1.5f);
                 Check(butcher.CuttingBarVisible && butcher.CuttingFill > .2f && butcher.CuttingFill < .4f && !GameObject.Find("Butcher Timing UI").GetComponentsInChildren<UnityEngine.UI.Image>().Any(i => i.isActiveAndEnabled && i.rectTransform.rect.width > 100),
                     "While cutting, a filling bar shows above the carcass and the dial stays closed (fill " + butcher.CuttingFill.ToString("0.00") + ")");
-                Check(MineDemo.UI.ScreenFeedback.ProgressLabel == "Đang xẻ thịt…", "The cutting shows Codex's green progress bar (Đang xẻ thịt…)");
+                Check(MineDemo.UI.ScreenFeedback.ProgressLabel == "Đang xẻ thịt…", "The cutting shows the green progress bar (Đang xẻ thịt…)");
                 {
                     var barRt = (RectTransform)GameObject.Find("Task Progress Canvas").transform.GetChild(0);
                     Vector2 headScreen = Camera.main.WorldToScreenPoint(move.transform.position);
@@ -286,8 +286,8 @@ public sealed class HuntRuntimeChecks : MonoBehaviour
             Check(move.GetComponent<PlayerHeldItem>()?.Shown == null, "Cutting: no old knife icon beside the hand (the clip draws the knife)");
             yield return new WaitForSeconds(.6f);
             Check(butcher.State == ButcherTiming.PlayState.Timing && !butcher.CuttingBarVisible, "When the bar is full, the Normal/Good/Perfect timing dial opens");
-            if (amount == 3) Check(butcher.UsesCodexDial && butcher.DialVisible && FindAnyObjectByType<MineDemo.UI.HudController>()?.WeaponBanShown != true,
-                "The Codex wooden butcher dial opens (and weapons are not banned on the Hunting Map)");
+            if (amount == 3) Check(butcher.UsesStyledDial && butcher.DialVisible && FindAnyObjectByType<MineDemo.UI.HudController>()?.WeaponBanShown != true,
+                "The wooden butcher dial opens (and weapons are not banned on the Hunting Map)");
             int popups = MineDemo.UI.ScreenFeedback.ItemsShown;
             if (amount == 3) Capture("ButcherDial.png");
             rolled.Add((butcher.GoodCenter, butcher.PerfectCenter));
@@ -320,7 +320,7 @@ public sealed class HuntRuntimeChecks : MonoBehaviour
         }
         Check(hen.IsDead && hen.Health == 0, "Wild chicken (20 HP) dies (shots fired: " + henShots + ", HP left " + hen.Health + ")");
         var henState = hen.GetComponentInChildren<Animator>().GetCurrentAnimatorStateInfo(0);
-        Check((henState.IsName("Die_Left") || henState.IsName("Die_Right")) && Mathf.Abs(hen.transform.Find("Visual").localEulerAngles.z) < 1, "Dead chicken plays Codex's Die clip (no tipped-over fallback)");
+        Check((henState.IsName("Die_Left") || henState.IsName("Die_Right")) && Mathf.Abs(hen.transform.Find("Visual").localEulerAngles.z) < 1, "Dead chicken plays the Die clip (no tipped-over fallback)");
         yield return Reach(hen.transform.position, move, body, hen);
         game.Inventory.SelectHand(CarriedInventory.WeaponIndex(HandTool.Knife));
         interaction.TryInteract(); yield return null;
@@ -373,7 +373,7 @@ public sealed class HuntRuntimeChecks : MonoBehaviour
         interaction.TryInteract(); yield return new WaitForSeconds(.6f);
         Check(bushPlant.Harvesting && input.GameplayBlocked && bushPlant.BarVisible && bushPlant.Progress > .2f && bushPlant.Progress < .6f,
             "[F] on a ripe plant starts harvesting with a filling bar above it (" + bushPlant.Progress.ToString("0.00") + ")");
-        Check(MineDemo.UI.ScreenFeedback.ProgressVisible && MineDemo.UI.ScreenFeedback.ProgressLabel.StartsWith("Đang "), "Harvesting shows Codex's green progress bar (" + MineDemo.UI.ScreenFeedback.ProgressLabel + ")");
+        Check(MineDemo.UI.ScreenFeedback.ProgressVisible && MineDemo.UI.ScreenFeedback.ProgressLabel.StartsWith("Đang "), "Harvesting shows the green progress bar (" + MineDemo.UI.ScreenFeedback.ProgressLabel + ")");
         Capture("Harvesting.png");
         Check(move.GetComponent<HunterCharacterAnimator>()?.State?.StartsWith("Gather_") == true, "Harvesting plays the Hunter Gather clip (" + move.GetComponent<HunterCharacterAnimator>()?.State + ")");
         yield return Press(Key.F);
@@ -382,7 +382,7 @@ public sealed class HuntRuntimeChecks : MonoBehaviour
         interaction.TryInteract(); yield return new WaitForSeconds(bushPlant.HarvestSeconds + .3f);
         Check(!bushPlant.Harvesting && !bushPlant.Ready && !input.GameplayBlocked && inv.GetQuantity("wild_strawberry") == berriesBefore + bushPlant.Amount,
             "When the bar is full the berries (" + bushPlant.Amount + ") go to the backpack");
-        Check(plantSprite.sprite != null && plantSprite.sprite.name.Contains("Harvested") && string.IsNullOrEmpty(bushPlant.InteractionPrompt), "The plant shows Codex's harvested sprite and cannot be picked again");
+        Check(plantSprite.sprite != null && plantSprite.sprite.name.Contains("Harvested") && string.IsNullOrEmpty(bushPlant.InteractionPrompt), "The plant shows the harvested sprite and cannot be picked again");
         Capture("Harvested.png");
         interaction.TryInteract(); yield return null;
         Check(!bushPlant.Harvesting && inv.GetQuantity("wild_strawberry") == berriesBefore + bushPlant.Amount, "[F] on a harvested plant does nothing");
@@ -394,7 +394,7 @@ public sealed class HuntRuntimeChecks : MonoBehaviour
         yield return Kill(fawn, move, body, bow, 8);
         Check(fawn.IsDead, "Fawn (25 HP) dies to arrows");
         var fawnDie = fawn.GetComponentInChildren<Animator>().GetCurrentAnimatorStateInfo(0);
-        Check(fawnDie.IsName("Die_Left") || fawnDie.IsName("Die_Right"), "Dead fawn holds Codex Die_<Dir>");
+        Check(fawnDie.IsName("Die_Left") || fawnDie.IsName("Die_Right"), "Dead fawn holds Die_<Dir>");
         yield return Butcher(fawn, move, body, interaction, butcher, 0f);
         Check(game.Inventory.GetQuantity("venison") == 1, "Normal cut of a fawn gives 1 Venison");
         ClearBag(game);
@@ -530,10 +530,10 @@ public sealed class HuntRuntimeChecks : MonoBehaviour
         {
             var bag = game.Inventory; int was = bag.HeldSlot; var poseDrv = move.GetComponent<HunterEquipmentPose>();
             bag.SelectHand(CarriedInventory.WeaponIndex(HandTool.Bow)); yield return new WaitForSeconds(.9f);
-            Check(poseDrv != null && poseDrv.State != null && poseDrv.State.StartsWith("BowCrouchIdle_"), "Crouched still with the bow in hand: Codex's BowCrouchIdle (" + poseDrv?.State + ")");
+            Check(poseDrv != null && poseDrv.State != null && poseDrv.State.StartsWith("BowCrouchIdle_"), "Crouched still with the bow in hand: the BowCrouchIdle (" + poseDrv?.State + ")");
             Capture("BowCrouch.png");
             move.SetMoveInput(Vector2.right); yield return new WaitForSeconds(.4f);
-            Check(poseDrv.State != null && poseDrv.State.StartsWith("BowSneak_"), "Crouch-walking with the bow in hand: Codex's BowSneak (" + poseDrv.State + ")");
+            Check(poseDrv.State != null && poseDrv.State.StartsWith("BowSneak_"), "Crouch-walking with the bow in hand: the BowSneak (" + poseDrv.State + ")");
             Capture("BowSneak.png");
             move.ClearInput(); bag.SelectHand(was); yield return null;
         }
@@ -828,26 +828,26 @@ public sealed class HuntRuntimeChecks : MonoBehaviour
         Check(sparrows.Length == 11 && jays.Length == 7, $"Two bird kinds live in the forest ({sparrows.Length} sparrows, {jays.Length} blue jays)");
         Check(sparrows.Concat(jays).All(b => b.GetComponentInChildren<Animator>().HasState(0, Animator.StringToHash("Fly_Left"))) &&
               game.Configuration.FindResource("bird_meat") != null && game.Configuration.FindResource("blue_jay_meat") != null,
-            "Birds use Codex's bird Animators (Fly) and their meats are game resources");
+            "Birds use the bird Animators (Fly) and their meats are game resources");
         Check(sparrows.All(b => b.transform.position.x > -112) && jays.All(b => b.transform.position.x < -84), "Sparrows live in the first 400 m, blue jays from 300 m on");
         int playedBefore = HuntingVfx.Played;
         var target = sparrows.Where(b => !b.IsDead).OrderBy(b => Vector2.Distance(b.transform.position, move.transform.position)).First();
         int meatBefore = game.Inventory.GetQuantity("bird_meat");
         yield return Kill(target, move, body, bow, 8);
         Check(target.IsDead, $"A sparrow ({target.MaxHealth} HP) falls to arrows");
-        Check(HuntingVfx.Instance != null && HuntingVfx.Instance.arrow != null && HuntingVfx.Played >= playedBefore + 3, $"Codex arrow, bow release, hit and death effects play ({HuntingVfx.Played - playedBefore}, last {HuntingVfx.LastPlayed})");
+        Check(HuntingVfx.Instance != null && HuntingVfx.Instance.arrow != null && HuntingVfx.Played >= playedBefore + 3, $"arrow, bow release, hit and death effects play ({HuntingVfx.Played - playedBefore}, last {HuntingVfx.LastPlayed})");
         if (target.IsDead)
         {
             yield return Butcher(target, move, body, interaction, butcher, .5f);
             Check(game.Inventory.GetQuantity("bird_meat") > meatBefore, $"Butchering the sparrow gives Thịt chim sẻ ({game.Inventory.GetQuantity("bird_meat")})");
         }
-        var nature = GameObject.Find("Hunting Map/Codex Nature");
+        var nature = GameObject.Find("Hunting Map/Forest Nature");
         int grass = nature != null ? nature.transform.Find("Grass Patches").childCount : 0, plants = nature != null ? nature.transform.Find("River Plants").childCount : 0;
         var emitters = FindObjectsByType<AmbientEmitter>(FindObjectsSortMode.None);
         int tall = FindObjectsByType<SpriteRenderer>(FindObjectsSortMode.None).Count(s => s.sprite != null && s.sprite.name.StartsWith("TallGrass"));
         Check(grass == 0 && tall == 0, $"No smeared grass drawn over the trees and paths ({grass} patches, {tall} tall-grass clumps)");
-        var kit = GameObject.Find("Hunting Map/Nature/Codex Trees"); var oldTrees = FindObjectsByType<SpriteRenderer>(FindObjectsSortMode.None).Count(s => s.name == "Visual" && s.sprite != null && (s.sprite.name.StartsWith("Oak") || s.sprite.name.StartsWith("Sapling") || s.sprite.name == "DeadTree" || s.sprite.name.StartsWith("Pine_") || s.sprite.name.StartsWith("AutumnTree")));
-        Check(kit != null && kit.transform.childCount >= 60 && oldTrees == 0, $"Codex tree kit: old mismatched trees swapped ({oldTrees} left), birch / willow / red maple planted ({(kit != null ? kit.transform.childCount : 0)})");
+        var kit = GameObject.Find("Hunting Map/Nature/Forest Trees"); var oldTrees = FindObjectsByType<SpriteRenderer>(FindObjectsSortMode.None).Count(s => s.name == "Visual" && s.sprite != null && (s.sprite.name.StartsWith("Oak") || s.sprite.name.StartsWith("Sapling") || s.sprite.name == "DeadTree" || s.sprite.name.StartsWith("Pine_") || s.sprite.name.StartsWith("AutumnTree")));
+        Check(kit != null && kit.transform.childCount >= 60 && oldTrees == 0, $"tree kit: old mismatched trees swapped ({oldTrees} left), birch / willow / red maple planted ({(kit != null ? kit.transform.childCount : 0)})");
         Check(plants >= 12, $"Water lilies and duckweed float on the ponds and streams ({plants})");
         Check(emitters.Length >= 15 && emitters.Any(e => e.hours == AmbientEmitter.Hours.Night) && emitters.All(e => !e.name.Contains("WindLeaves")),
             $"Ambient effects (dust, night fireflies, ripples; no drifting leaves) are placed ({emitters.Length}, {emitters.Count(e => e.Running)} running near the camera)");
@@ -856,7 +856,7 @@ public sealed class HuntRuntimeChecks : MonoBehaviour
               highlands.GetComponentsInChildren<UnityEngine.Tilemaps.Tilemap>().Length >= 6,
             $"Three broad terraced highlands (2 rock, 1 earth, 3-4 cell terraces) replace the small rises ({(highlands != null ? highlands.transform.childCount : 0)})");
         var berryV2 = FindObjectsByType<MineDemo.VFX.BerryPlantVisual>(FindObjectsSortMode.None).Select(b => b.GetComponentInChildren<SpriteRenderer>()).Where(s => s != null && s.sprite != null).ToArray();
-        Check(berryV2.Length > 0 && berryV2.All(s => s.sprite.texture.name == s.sprite.name || s.sprite.texture.width <= 128), $"Berry bushes use Codex V2 sprites ({berryV2.Length})");
+        Check(berryV2.Length > 0 && berryV2.All(s => s.sprite.texture.name == s.sprite.name || s.sprite.texture.width <= 128), $"Berry bushes use V2 sprites ({berryV2.Length})");
         IEnumerator Walk(Vector2 from, Vector2 dir, float seconds)
         {
             body.position = from; body.linearVelocity = Vector2.zero; yield return new WaitForFixedUpdate();
@@ -881,7 +881,7 @@ public sealed class HuntRuntimeChecks : MonoBehaviour
         string seen = null;
         for (int i = 0; i < 20 && (seen == null || !seen.StartsWith("BowWalk_")); i++) { move.SetMoveInput(i % 10 < 5 ? Vector2.right : Vector2.left); yield return new WaitForFixedUpdate(); yield return null; seen = pose.State; }
         move.ClearInput();
-        Check(seen != null && seen.StartsWith("BowWalk_"), $"Walking with the bow in hand plays Codex's BowWalk ({seen})");
+        Check(seen != null && seen.StartsWith("BowWalk_"), $"Walking with the bow in hand plays the BowWalk ({seen})");
         yield return new WaitForSeconds(.3f);
     }
 
@@ -889,8 +889,8 @@ public sealed class HuntRuntimeChecks : MonoBehaviour
     {
         int N(string path) => MineDemo.Audio.GameAudio.PlayCount(path);
         var library = MineDemo.Audio.GameAudio.Library;
-        Check(library != null && library.events.Length >= 24 && library.events.All(e => e.layers.All(l => l.clips.Length > 0 && l.clips.All(c => c != null))),
-            $"GameAudioLibrary holds every sound event with its takes ({(library != null ? library.events.Length : 0)})");
+        Check(library != null && library.events.Length >= 24 && library.events.All(e => MineDemo.Audio.GameAudio.Has(e.path)),
+            $"Every sound event in the library is in the FMOD banks ({(library != null ? library.events.Length : 0)})");
         Check(MineDemo.Audio.GameAudio.Ambience == "Ambience/Hunt" && MineDemo.Audio.GameAudio.AmbiencePlaying, "The forest ambience loops in HuntScene (" + MineDemo.Audio.GameAudio.Ambience + ")");
         var sounds = move.GetComponent<MineDemo.Audio.PlayerSounds>();
         Check(sounds != null && sounds.Steps > 0 && N("Player/Footstep") > 0, $"Footsteps play while walking ({N("Player/Footstep")}, {(sounds != null ? sounds.EventSteps : 0)} from AE_Footstep)");
@@ -1088,7 +1088,7 @@ public sealed class HuntRuntimeChecks : MonoBehaviour
         var burst = FindAnyObjectByType<MineDemo.VFX.HuntingHUDRewardFeedback>();
         var burstFx = burst != null ? burst.ActiveLevelEffect : null;
         Check(burstFx != null && burstFx.IsPlaying && burst.levelTarget != null && burst.levelTarget.GetComponent<PlayerMovement>() != null && burstFx.transform.IsChildOf(burst.levelTarget.transform),
-            "Level up plays Codex's burst on the Player (glow, rings, LÊN CẤP over the head)");
+            "Level up plays the burst on the Player (glow, rings, LÊN CẤP over the head)");
         Check(stats.BannerText == null && stats.BadgeText != null && stats.BadgeText.StartsWith("Lv " + lv.Level), $"The old level-up banner stays off and the portrait badge shows ({stats.BadgeText})");
         Capture("LevelUpBurst.png");
         hud.HuntingButton(MineDemo.VFX.HuntingHUDDisplay.Action.Character).onClick.Invoke(); yield return null; yield return null;
@@ -1096,7 +1096,7 @@ public sealed class HuntRuntimeChecks : MonoBehaviour
         stats.Toggle(); yield return new WaitForSecondsRealtime(.6f);
         var book = MineDemo.UI.JournalMenu.Active;
         Check(book != null && book.OnStats && stats.ShowingStats && !stats.IsOpen && input.GameplayBlocked,
-              "C opens Codex's hunter journal on its Chỉ số tab (the old stats window stays shut) and pauses gameplay");
+              "C opens the hunter journal on its Chỉ số tab (the old stats window stays shut) and pauses gameplay");
         Check(book != null && book.Quotes.Length == 6 && book.Quotes[0].Contains("/") && book.Quotes[3].EndsWith("%") && book.Quotes[4].EndsWith("kg"),
               "The stats tab shows the current health, energy, attack, damage taken off, carry and weapon (" + (book != null ? string.Join(" | ", book.Quotes) : "") + ")");
         Capture("StatsWindow.png");

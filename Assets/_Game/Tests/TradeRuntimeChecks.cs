@@ -98,16 +98,16 @@ public sealed class TradeRuntimeChecks : MonoBehaviour
         Capture("MerchantShop.png");
         {
             yield return new WaitForSecondsRealtime(.5f);
-            var view = trade.CodexView;
+            var view = trade.StyledView;
             Check(view != null && !view.selling && view.items.Length == trade.Offers.Count && view.itemButtons.Count(b => b.gameObject.activeSelf) == trade.Offers.Count,
-                "The merchant opens Codex's woodland buy shop with one card per offer (" + (view != null ? view.items.Length + " alpha " + view.GetComponent<CanvasGroup>()?.alpha + " pos " + ((RectTransform)view.transform).anchoredPosition + " scale " + view.transform.lossyScale + " canvas " + view.GetComponentInParent<Canvas>()?.name + "/" + view.GetComponentInParent<Canvas>()?.enabled + " root " + view.transform.root.name : "0") + ")");
+                "The merchant opens the woodland buy shop with one card per offer (" + (view != null ? view.items.Length + " alpha " + view.GetComponent<CanvasGroup>()?.alpha + " pos " + ((RectTransform)view.transform).anchoredPosition + " scale " + view.transform.lossyScale + " canvas " + view.GetComponentInParent<Canvas>()?.name + "/" + view.GetComponentInParent<Canvas>()?.enabled + " root " + view.transform.root.name : "0") + ")");
             Capture("MerchantShopWoodland.png"); yield return null; yield return null;
             var sellable = game.Configuration.Resources.FirstOrDefault(r => r.SellingPrice > 0 && !r.IsTool && !r.IsWearable);
             if (sellable != null)
             {
                 game.Inventory.Add(sellable, 3); int coinsBeforeSale = game.CurrentCoins;
                 view.sellTab.onClick.Invoke(); yield return new WaitForSecondsRealtime(.4f);
-                var sellView = trade.CodexView;
+                var sellView = trade.StyledView;
                 Check(sellView != null && sellView.selling && sellView.items.Any(i => i.name == sellable.DisplayName), "The sell tab lists the backpack's sellable items (" + sellable.DisplayName + ")");
                 Capture("MerchantSellWoodland.png"); yield return null; yield return null;
                 Check(trade.Sell(sellable, 2) && game.CurrentCoins == coinsBeforeSale + 2 * sellable.SellingPrice && game.Inventory.GetQuantity(sellable.Id) == 1,
@@ -120,7 +120,7 @@ public sealed class TradeRuntimeChecks : MonoBehaviour
                 }
                 game.Inventory.TryRemove(sellable, 1);
                 sellView.buyTab.onClick.Invoke(); yield return new WaitForSecondsRealtime(.4f);
-                Check(trade.CodexView != null && !trade.CodexView.selling, "The buy tab switches back to the goods");
+                Check(trade.StyledView != null && !trade.StyledView.selling, "The buy tab switches back to the goods");
             }
         }
         var tunic = trade.Offers.First(o => o.item.Id == "hunter_tunic").item; var ring = trade.Offers.First(o => o.item.Id == "wind_ring").item;
@@ -147,7 +147,7 @@ public sealed class TradeRuntimeChecks : MonoBehaviour
         Capture("BlacksmithChoice.png");
         Check(trade.SmithChoiceOpen && trade.SmithView.choiceDetails[0].text.Contains("balo") && !trade.SmithView.choices[1].gameObject.activeSelf && trade.SmithView.choiceLabels[2].text.Contains("Mua"),
               "The blacksmith offers two services: weapons and backpack workshop, buy weapons");
-        yield return new WaitForSecondsRealtime(.6f); Capture("BlacksmithChoiceCodex.png");
+        yield return new WaitForSecondsRealtime(.6f); Capture("BlacksmithChoiceWindow.png");
         {
             var rows = trade.SmithView.choices.Select(b => { var c = new Vector3[4]; ((RectTransform)b.transform).GetWorldCorners(c); return Rect.MinMaxRect(c[0].x, c[0].y, c[2].x, c[2].y); }).ToArray();
             Check(!rows[0].Overlaps(rows[2]) && rows[0].yMin - rows[2].yMax < 20, $"The two blacksmith rows sit one right under the other, no gap ({rows[0].yMin - rows[2].yMax:0} px)");
@@ -190,7 +190,7 @@ public sealed class TradeRuntimeChecks : MonoBehaviour
         forge.OpenWeaponWorkshop(); yield return new WaitForSecondsRealtime(.6f);
         var shop = trade.WorkshopView;
         Check(trade.WorkshopOpen && shop != null && shop.SelectedWeaponId == bow.Id && input.GameplayBlocked && shop.Current.durability == 0,
-              "Nâng cấp & sửa vũ khí opens Codex's weapon workshop on the broken bow (" + shop?.SelectedWeaponId + ")");
+              "Nâng cấp & sửa vũ khí opens the weapon workshop on the broken bow (" + shop?.SelectedWeaponId + ")");
         Capture("WorkshopRepair.png"); yield return null;
         game.CreditCoins(200); trade.RefreshWorkshop(); yield return null;
         coins = game.CurrentCoins; int cost = game.Wear.RepairCost(bow);
@@ -233,7 +233,7 @@ public sealed class TradeRuntimeChecks : MonoBehaviour
         game.Inventory.Add(berry, 3); int berrySlot = Enumerable.Range(0, game.Inventory.Capacity).First(i => game.Inventory.GetSlot(i)?.Resource == berry);
         backpack.SetOpen(true); yield return new WaitForSecondsRealtime(.4f);
         {
-            var win = slots.CodexWindow; var c = new Vector3[4]; if (win != null) win.GetWorldCorners(c);
+            var win = slots.StyledWindow; var c = new Vector3[4]; if (win != null) win.GetWorldCorners(c);
             Check(win != null && win.localScale.x > 1.05f && c[0].x >= 0 && c[0].y >= 0 && c[2].x <= Screen.width && c[2].y <= Screen.height,
                   $"The backpack window is bigger and stays on screen (scale {(win != null ? win.localScale.x : 0):0.00}, {c[0]}..{c[2]})");
         }
@@ -277,7 +277,7 @@ public sealed class TradeRuntimeChecks : MonoBehaviour
                 string topMenu = ""; bool first = menuRt != null && PointerClick(settings.MainMenuButton, out topMenu); yield return new WaitForSecondsRealtime(.6f);
                 var ask = ConfirmWindow.Current;
                 Check(first && ask != null && ask.Title == "VỀ MENU CHÍNH" && menuRt.sizeDelta == closeRt.sizeDelta && SceneManager.GetActiveScene().name == "HubScene" && settings.IsOpen,
-                      $"Menu chính (as big as Đóng) opens Codex's confirm window ('{topMenu}')");
+                      $"Menu chính (as big as Đóng) opens the confirm window ('{topMenu}')");
                 Capture("SettingsMainMenuConfirm.png");
                 bool stay = ask != null && PointerClick(ask.Cancel, out _); yield return new WaitForSecondsRealtime(.6f);
                 Check(stay && !ConfirmWindow.IsOpen && settings.IsOpen && SceneManager.GetActiveScene().name == "HubScene", "Ở lại closes the question and keeps playing");

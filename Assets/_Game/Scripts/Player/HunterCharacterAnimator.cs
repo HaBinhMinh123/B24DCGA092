@@ -15,9 +15,9 @@ namespace MineDemo.Player
         [SerializeField, Min(.1f)] private float shootSeconds = .5f;
         [SerializeField, Min(.1f)] private float attackSeconds = .5f;
         [SerializeField, Min(.1f)] private float drawSeconds = .75f;
-        [Tooltip("Codex HunterUnarmed Interact_{Dir} (village and home): a quick pick-up after an interaction, when the controller has it.")]
+        [Tooltip("HunterUnarmed Interact_{Dir} (village and home): a quick pick-up after an interaction, when the controller has it.")]
         [SerializeField, Min(.1f)] private float interactSeconds = .4f;
-        [Header("Codex Hunter Service carry (CarryBeer_/CarryTray_{Idle,Walk}_{Dir}) while serving in the restaurant")]
+        [Header("Hunter Service carry (CarryBeer_/CarryTray_{Idle,Walk}_{Dir}) while serving in the restaurant")]
         public RuntimeAnimatorController carryBeer;
         public RuntimeAnimatorController carryTray;
         public enum CarryPose { None, Beer, Tray }

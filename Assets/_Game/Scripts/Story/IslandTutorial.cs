@@ -26,7 +26,7 @@ namespace MineDemo.World
         public bool home;
         public Area area;
         public IslandArrivalCinematic arrivalPrefab;
-        [Tooltip("Codex's story shots played in order as the opening film of a new game, before the harbor arrival.")]
+        [Tooltip("The story shots played in order as the opening film of a new game, before the harbor arrival.")]
         public GameObject[] openingFilm = System.Array.Empty<GameObject>();
         public OpeningFilm Film { get; private set; }
         public DialogueUI dialogue;
@@ -36,7 +36,7 @@ namespace MineDemo.World
         public ResourceDefinition supplies;
         public TMP_FontAsset font;
         public float guideSpeed = 2.4f;
-        [Header("Codex story UI")]
+        [Header("Story UI")]
         public GameObject storyPrefab;
         public GameObject warningPrefab;
         public GameObject guidePrefab;
@@ -47,7 +47,7 @@ namespace MineDemo.World
         public RectTransform HintRect => hint != null ? (RectTransform)hint.transform : null;
         public GameObject butcherCard, pickupCard, staminaCard, beerCard;
         public Sprite elderPortrait;
-        [Tooltip("Codex Visual_GrandfatherChef: the elder's look (Idle / Walk in four directions), driven from his real movement.")]
+        [Tooltip("Visual_GrandfatherChef: the elder's look (Idle / Walk in four directions), driven from his real movement.")]
         public GameObject elderVisualPrefab;
 
         const string Elder = "Ông lão";

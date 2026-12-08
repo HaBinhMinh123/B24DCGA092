@@ -16,40 +16,40 @@ namespace MineDemo.UI
         [Tooltip("Size of the [F] prompt on screen (1 = as authored, which covered too much of the view).")]
         [SerializeField, Range(.3f, 1)] private float promptScale = .65f;
         public float PromptScale => promptScale;
-        private MineDemo.VFX.ContextPromptDisplay codexPrompt;
-        public bool UsesCodexPrompt => codexPrompt != null;
-        public string ShownAction => codexPrompt != null ? codexPrompt.labelText.text : labelText != null ? labelText.text : text != null ? text.text : null;
-        private void AdoptCodexPrompt()
+        private MineDemo.VFX.ContextPromptDisplay styledPrompt;
+        public bool UsesStyledPrompt => styledPrompt != null;
+        public string ShownAction => styledPrompt != null ? styledPrompt.labelText.text : labelText != null ? labelText.text : text != null ? text.text : null;
+        private void AdoptStyledPrompt()
         {
             var prefab = FeedbackUILibrary.Instance != null ? FeedbackUILibrary.Instance.contextPrompt : null;
             if (prefab == null || prompt == null) return;
             var view = Instantiate(prefab, prompt.transform.parent, false); view.name = "Woodland Prompt";
-            codexPrompt = view.GetComponentInChildren<MineDemo.VFX.ContextPromptDisplay>(true);
-            if (codexPrompt == null) { Destroy(view); return; }
+            styledPrompt = view.GetComponentInChildren<MineDemo.VFX.ContextPromptDisplay>(true);
+            if (styledPrompt == null) { Destroy(view); return; }
             var rt = (RectTransform)view.transform; rt.anchorMin = rt.anchorMax = rt.pivot = new Vector2(0, 1);
             prompt.SetActive(false); prompt = view;
-            keyText = codexPrompt.keyText; labelText = codexPrompt.labelText;
-            codexPrompt.detailText.text = ""; codexPrompt.itemIcon.enabled = false;
+            keyText = styledPrompt.keyText; labelText = styledPrompt.labelText;
+            styledPrompt.detailText.text = ""; styledPrompt.itemIcon.enabled = false;
             var socket = view.transform.Find("Action socket"); if (socket != null) socket.gameObject.SetActive(false);
             keyRim = view.transform.Find("Key rim"); keyFace = view.transform.Find("Key face");
         }
         private float fittedFor = -1; private string fittedLabel;
-        private void FitCodexPrompt()
+        private void FitStyledPrompt()
         {
-            if (codexPrompt == null || labelText == null) return;
+            if (styledPrompt == null || labelText == null) return;
             if (fittedLabel == labelText.text && Mathf.Approximately(fittedFor, labelText.fontSize)) return;
             fittedLabel = labelText.text; fittedFor = labelText.fontSize;
-            var root = (RectTransform)codexPrompt.transform;
+            var root = (RectTransform)styledPrompt.transform;
             if (baseWidth < 0) { baseWidth = root.sizeDelta.x; baseLabel = labelText.rectTransform.sizeDelta.x; }
             labelText.textWrappingMode = TextWrappingModes.NoWrap; labelText.overflowMode = TextOverflowModes.Overflow;
             float wanted = Mathf.Max(labelText.GetPreferredValues(labelText.text, 9999, 9999).x,
-                                     codexPrompt.detailText != null && codexPrompt.detailText.text.Length > 0 ? codexPrompt.detailText.GetPreferredValues(codexPrompt.detailText.text, 9999, 9999).x : 0) + 12;
+                                     styledPrompt.detailText != null && styledPrompt.detailText.text.Length > 0 ? styledPrompt.detailText.GetPreferredValues(styledPrompt.detailText.text, 9999, 9999).x : 0) + 12;
             float extra = Mathf.Max(0, wanted - baseLabel), shift = extra * .5f - movedBy;
             root.sizeDelta = new Vector2(baseWidth + extra, root.sizeDelta.y);
             foreach (Transform child in root)
             {
                 var r = child as RectTransform; if (r == null) continue;
-                if (child == labelText.transform || (codexPrompt.detailText != null && child == codexPrompt.detailText.transform))
+                if (child == labelText.transform || (styledPrompt.detailText != null && child == styledPrompt.detailText.transform))
                     r.sizeDelta = new Vector2(baseLabel + extra, r.sizeDelta.y);
                 else if (r.anchoredPosition.x < -1) r.anchoredPosition += new Vector2(-shift, 0);
                 else if (r.anchoredPosition.x > 1) r.anchoredPosition += new Vector2(shift, 0);
@@ -58,7 +58,7 @@ namespace MineDemo.UI
         }
         private float baseWidth = -1, baseLabel, movedBy;
         private Transform keyRim, keyFace;
-        private void Awake() { AdoptCodexPrompt(); if (prompt != null) { text = prompt.GetComponentInChildren<TMP_Text>(true); prompt.transform.localScale = new Vector3(promptScale, promptScale, 1); prompt.SetActive(false); } }
+        private void Awake() { AdoptStyledPrompt(); if (prompt != null) { text = prompt.GetComponentInChildren<TMP_Text>(true); prompt.transform.localScale = new Vector3(promptScale, promptScale, 1); prompt.SetActive(false); } }
         private void Update()
         {
             if (prompt == null) return;
@@ -92,7 +92,7 @@ namespace MineDemo.UI
                 }
                 string label = hasKey ? content.Substring(keyEnd + 1).TrimStart() : content;
                 if (labelText.text != label) labelText.text = label;
-                FitCodexPrompt();
+                FitStyledPrompt();
             }
             else if (text != null && text.text != content) text.text = content;
         }

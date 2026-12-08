@@ -63,7 +63,7 @@ namespace MineDemo.Restaurant
         [SerializeField] private Material overlayMaterial;
         [SerializeField] private TMP_FontAsset font;
         [SerializeField, Min(.1f)] private float dishSize = .7f;
-        [Header("Codex customer feedback (VFX_CustomerEmotion per customer, VFX_CustomerPayment pooled)")]
+        [Header("Customer feedback (VFX_CustomerEmotion per customer, VFX_CustomerPayment pooled)")]
         [SerializeField] private GameObject emotionPrefab;
         [SerializeField] private GameObject paymentPrefab;
         public GameObject EmotionPrefab => emotionPrefab;
@@ -653,7 +653,7 @@ namespace MineDemo.Restaurant
             return sr;
         }
 
-        [Header("Beer icon (Codex CulinaryUI/Tankard)")]
+        [Header("Beer icon (CulinaryUI/Tankard)")]
         [SerializeField] private Sprite beerMug;
         public Sprite BeerMug => beerMug;
         public Sprite IconOf(RecipeDefinition r) => r == null ? null : r.IsDrink && beerMug != null ? beerMug : r.Dish;

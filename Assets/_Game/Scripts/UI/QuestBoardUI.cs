@@ -41,7 +41,7 @@ namespace MineDemo.UI
             if (instance == null) instance = new GameObject("Quest Board UI").AddComponent<QuestBoardUI>();
             instance.font = board != null ? board.Font : null;
             instance.input = player;
-            if (board != null && board.Prefab != null) instance.OpenCodex(board.Prefab);
+            if (board != null && board.Prefab != null) instance.OpenStyled(board.Prefab);
             else { instance.Build(); instance.root.gameObject.SetActive(true); instance.Refresh(); }
             if (player != null) player.SetGameplayBlocked(instance, true);
         }
@@ -54,7 +54,7 @@ namespace MineDemo.UI
             if (instance.input != null) instance.input.SetGameplayBlocked(instance, false);
         }
 
-        void OpenCodex(GameObject prefab)
+        void OpenStyled(GameObject prefab)
         {
             if (view == null)
             {

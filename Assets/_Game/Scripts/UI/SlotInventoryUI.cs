@@ -50,7 +50,7 @@ namespace MineDemo.UI
         {if(game==null||item==null)return null;return item.Resource!=null?item.Resource.Sprite:game.Upgrades.GetDefinition(item.Equipment.Value).IconAtLevel(game.Upgrades.GetLevel(item.Equipment.Value));}
         private void OnEnable()
         {
-            AdoptCodexBackpack();
+            AdoptStyledBackpack();
             game=GameSession.EnsureInstance();game.Inventory.Changed+=Refresh;Stock.Changed+=Refresh;
             if(selectedIndex<0&&selectedIcon!=null)selectedIcon.enabled=false;
             if(previousPage!=null)previousPage.onClick.AddListener(Previous);if(nextPage!=null)nextPage.onClick.AddListener(Next);
@@ -74,7 +74,7 @@ namespace MineDemo.UI
             if(weaponCells!=null)for(int i=0;i<weaponCells.Length;i++)weaponCells[i].Bind(game.Inventory.GetWeaponSlot(i));
             if(capacityText!=null)capacityText.text=$"HÀNH TRANG   <color=#EBC989>{game.Inventory.UsedSlots} / {game.Inventory.Capacity}</color> ô";
             if(capacityFill!=null)capacityFill.fillAmount=game.Inventory.UsedSlots/(float)game.Inventory.Capacity;
-            if(codexWeight!=null)codexWeight.text=$"Tải {game.Inventory.Weight:0.#} / {game.Inventory.MaxWeight:0.#} kg";
+            if(styledWeight!=null)styledWeight.text=$"Tải {game.Inventory.Weight:0.#} / {game.Inventory.MaxWeight:0.#} kg";
             if(bagStateText!=null)bagStateText.text=game.Inventory.IsEquipped(UpgradeKind.Backpack)?$"Balo Lv{game.Upgrades.GetLevel(UpgradeKind.Backpack)}  ·  {game.Inventory.Capacity} ô hành trang":$"Chưa đeo balo  ·  {CarriedInventory.BaseBagSlots} ô hành trang";
             if(warehouseCells!=null&&warehouseCells.Length>0)
             {
@@ -132,18 +132,18 @@ namespace MineDemo.UI
             var hint=layoutWindow.Find("Hint")?.GetComponent<TMP_Text>();if(hint!=null)hint.text="Kéo thả vũ khí, giáp và đồ vào ô phù hợp  ·  [I] đóng";
         }
         public const int MaxBagCells = 60;
-        public bool UsesCodexBackpack { get; private set; }
-        public RectTransform CodexWindow { get; private set; }
+        public bool UsesStyledBackpack { get; private set; }
+        public RectTransform StyledWindow { get; private set; }
         public JournalMenu Journal { get; private set; }
-        public JournalMenu EnsureJournal() { AdoptCodexBackpack(); return Journal; }
+        public JournalMenu EnsureJournal() { AdoptStyledBackpack(); return Journal; }
         private bool adoptTried;
-        private void AdoptCodexBackpack()
+        private void AdoptStyledBackpack()
         {
             if (adoptTried) return; adoptTried = true;
             var lib = FeedbackUILibrary.Instance;
             var prefab = lib == null ? null : lib.journal != null ? lib.journal : lib.backpack;
             if (prefab == null || backpack == null || (warehouseCells != null && warehouseCells.Length > 0)) return;
-            var holder = new GameObject("Codex holder"); holder.SetActive(false);
+            var holder = new GameObject("Styled Holder"); holder.SetActive(false);
             var view = Instantiate(prefab, holder.transform, false);
             var journal = view.GetComponent<MineDemo.VFX.HunterJournalDisplay>();
             var d = journal != null ? journal.backpack : view.GetComponentInChildren<MineDemo.VFX.InventoryPanelDisplay>(true);
@@ -192,7 +192,7 @@ namespace MineDemo.UI
             if (d.descriptionPanel != null) d.descriptionPanel.gameObject.SetActive(false);
             if (d.descriptionShade != null) d.descriptionShade.SetActive(false);
             if (d.page != null) d.page.gameObject.SetActive(false);
-            if (d.weightQuote != null) codexWeight = d.weightQuote;
+            if (d.weightQuote != null) styledWeight = d.weightQuote;
             if (journal != null) { d.Unbind(); d.enabled = false; }
             else DestroyImmediate(d);
             foreach (Transform child in transform) if (child != view.transform) child.gameObject.SetActive(false);
@@ -210,9 +210,9 @@ namespace MineDemo.UI
             view.SetActive(true);
             if (dragIcon != null) { dragIcon.transform.SetParent(view.transform, true); dragIcon.transform.SetAsLastSibling(); }
             Destroy(holder);
-            CodexWindow = root; UsesCodexBackpack = true;
+            StyledWindow = root; UsesStyledBackpack = true;
         }
-        private TMP_Text codexWeight;
+        private TMP_Text styledWeight;
 
         private static SlotArea AreaOf(InventorySlotArea area)=>area==InventorySlotArea.Weapon?SlotArea.Weapon:area==InventorySlotArea.Equipment?SlotArea.Armor:SlotArea.Bag;
         public void SelectBagSlot(int i){if(i>=0&&i<bagCells.Length&&i<game.Inventory.Capacity)Select(bagCells[i]);}
@@ -310,15 +310,15 @@ namespace MineDemo.UI
             BuildInfo();infoSlot=slot;infoPanel.gameObject.SetActive(true);infoPanel.SetAsLastSibling();PixelFontApplier.ApplyNow(infoPanel);
             string kind=r.IsTool?"Vũ khí":r.IsWearable?(r.Wear==MineDemo.Mining.WearSlot.Clothes?"Quần áo":"Trang sức"):r.IsFood?"Thực phẩm":"Vật phẩm";
             string extra=r.IsTool||r.IsWearable?TradeUI.Describe(r):"";
-            if(codexInfo!=null)
+            if(styledInfo!=null)
             {
                 string about=r.IsTool?"Vũ khí cầm tay. Mỗi lần dùng hao mòn một chút; sửa ở lò rèn khi độ bền xuống thấp."
                     :r.IsWearable?"Trang bị mặc lên người, giữ bạn an toàn hơn trong rừng."
                     :r.IsFood?"Nguyên liệu nấu ăn: cất vào kho bếp nhà hàng để nấu món, hoặc bán ở chợ."
                     :"Vật phẩm thu được khi đi săn, có thể bán ở chợ.";
-                codexInfo.view.SetItem(r.Sprite,UiTheme.NameFor(r),$"{kind}  ·  ×{item.Quantity}",about,extra.Replace(" · ","\n"),$"{r.Weight:0.##} kg",$"{r.SellingPrice}");
-                if(MineDemo.Progression.WeaponWear.Wears(r))codexInfo.SetDurability(game.Wear.Current(r),game.Wear.Max(r));
-                codexInfo.dropStack.gameObject.SetActive(item.Quantity>1);codexInfo.RefreshLayout();
+                styledInfo.view.SetItem(r.Sprite,UiTheme.NameFor(r),$"{kind}  ·  ×{item.Quantity}",about,extra.Replace(" · ","\n"),$"{r.Weight:0.##} kg",$"{r.SellingPrice}");
+                if(MineDemo.Progression.WeaponWear.Wears(r))styledInfo.SetDurability(game.Wear.Current(r),game.Wear.Max(r));
+                styledInfo.dropStack.gameObject.SetActive(item.Quantity>1);styledInfo.RefreshLayout();
                 return;
             }
             infoIcon.sprite=r.Sprite;infoIcon.enabled=r.Sprite!=null;infoName.text=UiTheme.NameFor(r);
@@ -354,25 +354,25 @@ namespace MineDemo.UI
         {
             infoSlot=-1;if(infoPanel==null||!infoPanel.gameObject.activeSelf)return;
             var go=infoPanel.gameObject;
-            if(codexInfo!=null)MineDemo.VFX.ItemDetailMotion.CloseView(go,()=>{if(infoSlot<0&&go!=null)go.SetActive(false);});
+            if(styledInfo!=null)MineDemo.VFX.ItemDetailMotion.CloseView(go,()=>{if(infoSlot<0&&go!=null)go.SetActive(false);});
             else go.SetActive(false);
         }
-        private MineDemo.VFX.ItemDetailPresentation codexInfo;
+        private MineDemo.VFX.ItemDetailPresentation styledInfo;
         private void BuildInfo()
         {
             if(infoPanel!=null)return;
             var canvas=(dragIcon!=null?dragIcon.canvas:GetComponentInParent<Canvas>()).rootCanvas;
-            var codex=FeedbackUILibrary.Instance!=null?FeedbackUILibrary.Instance.itemDetails:null;
-            if(codex!=null)
+            var styled=FeedbackUILibrary.Instance!=null?FeedbackUILibrary.Instance.itemDetails:null;
+            if(styled!=null)
             {
-                var go=Instantiate(codex,canvas.transform,false);go.name="Item Info";infoPanel=(RectTransform)go.transform;
+                var go=Instantiate(styled,canvas.transform,false);go.name="Item Info";infoPanel=(RectTransform)go.transform;
                 infoPanel.localScale=Vector3.one*InfoScale;
                 var layer=go.AddComponent<Canvas>();layer.overrideSorting=true;layer.sortingOrder=30000;go.AddComponent<GraphicRaycaster>();
                 var cg=go.GetComponent<CanvasGroup>();if(cg==null)cg=go.AddComponent<CanvasGroup>();cg.ignoreParentGroups=true;
-                codexInfo=go.GetComponent<MineDemo.VFX.ItemDetailPresentation>();
-                codexInfo.close.onClick.AddListener(HideInfo);
-                codexInfo.dropOne.onClick.AddListener(()=>{if(infoSlot>=0)DropToGround(infoSlot,1);});
-                codexInfo.dropStack.onClick.AddListener(()=>{if(infoSlot>=0)DropToGround(infoSlot,game.Inventory.GetSlot(infoSlot)?.Quantity??0);});
+                styledInfo=go.GetComponent<MineDemo.VFX.ItemDetailPresentation>();
+                styledInfo.close.onClick.AddListener(HideInfo);
+                styledInfo.dropOne.onClick.AddListener(()=>{if(infoSlot>=0)DropToGround(infoSlot,1);});
+                styledInfo.dropStack.onClick.AddListener(()=>{if(infoSlot>=0)DropToGround(infoSlot,game.Inventory.GetSlot(infoSlot)?.Quantity??0);});
                 go.SetActive(false);
                 return;
             }

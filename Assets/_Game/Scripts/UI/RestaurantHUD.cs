@@ -15,10 +15,10 @@ namespace MineDemo.Restaurant
         [SerializeField] private Sprite coinIcon;
         [Tooltip("The HUD coin counter (HubMapUI keeps it in the village; its map is off indoors).")]
         [SerializeField] private TMP_Text villageCoins;
-        [Header("Codex UI (2026-11-04): kitchen ledger for the menu, closing report for the end of service")]
+        [Header("UI (2026-11-04): kitchen ledger for the menu, closing report for the end of service")]
         [SerializeField] private GameObject ledgerPrefab;
         [SerializeField] private GameObject closeReportPrefab;
-        [Tooltip("Codex opening sign (Visual_RestaurantOpening): plays over the dining room when the restaurant opens.")]
+        [Tooltip("opening sign (Visual_RestaurantOpening): plays over the dining room when the restaurant opens.")]
         [SerializeField] private GameObject openingPrefab;
         private MineDemo.VFX.RestaurantOpeningDisplay opening;
         public bool OpeningPlaying => opening != null && opening.IsPlaying;
@@ -27,7 +27,7 @@ namespace MineDemo.Restaurant
         private MineDemo.VFX.FieldReport closeReport;
         private static readonly Color Panel = new Color(.17f, .11f, .08f, .94f), Border = new Color(.78f, .58f, .3f), Cream = new Color(1, .93f, .8f),
             Dim = new Color(.75f, .66f, .55f), Green = new Color(.45f, .9f, .45f), Red = new Color(1, .42f, .36f), Gold = new Color(1, .84f, .35f);
-        [Tooltip("Codex shift HUD (Visual_RestaurantShift): replaces the old Service Sign at the top centre.")]
+        [Tooltip("shift HUD (Visual_RestaurantShift): replaces the old Service Sign at the top centre.")]
         [SerializeField] private GameObject shiftPrefab;
         [SerializeField, Min(.1f)] private float discardSeconds = .7f;
         private MineDemo.VFX.RestaurantShiftDisplay shift;
@@ -176,7 +176,7 @@ namespace MineDemo.Restaurant
             BuildMenu();
             BuildSummary();
             BuildPour();
-            BuildCodexPanels();
+            BuildStyledPanels();
         }
 
         private static void RoomForPixelText(MineDemo.VFX.RestaurantShiftDisplay view)
@@ -224,7 +224,7 @@ namespace MineDemo.Restaurant
             menuPanel.gameObject.SetActive(false);
         }
 
-        private void BuildCodexPanels()
+        private void BuildStyledPanels()
         {
             if (ledgerPrefab != null)
             {
@@ -309,20 +309,20 @@ namespace MineDemo.Restaurant
         private float pourCloseAt = -1;
         private const float GlassHeight = 230, GlassWidth = 112;
         private MineDemo.VFX.BeerPourDisplay beerDisplay;
-        public bool UsesCodexPour => beerDisplay != null;
+        public bool UsesStyledPour => beerDisplay != null;
         public bool PourOpen => pourPanel != null && pourPanel.gameObject.activeSelf;
         public string PourResultText => pourResult != null ? pourResult.text : null;
         public System.Func<bool> HoldSource { get; set; }
 
         private void BuildPour()
         {
-            var codexPour = MineDemo.UI.FeedbackUILibrary.Instance != null ? MineDemo.UI.FeedbackUILibrary.Instance.beerPour : null;
-            if (codexPour != null)
+            var styledPour = MineDemo.UI.FeedbackUILibrary.Instance != null ? MineDemo.UI.FeedbackUILibrary.Instance.beerPour : null;
+            if (styledPour != null)
             {
                 pourPanel = new GameObject("Beer Pour", typeof(RectTransform)).GetComponent<RectTransform>();
                 pourPanel.SetParent(root, false); pourPanel.anchorMin = pourPanel.anchorMax = new Vector2(1, 1); pourPanel.pivot = new Vector2(.5f, 1);
                 pourPanel.anchoredPosition = new Vector2(-360, -146); pourPanel.sizeDelta = new Vector2(400, 440);
-                beerDisplay = Instantiate(codexPour, pourPanel, false).GetComponent<MineDemo.VFX.BeerPourDisplay>();
+                beerDisplay = Instantiate(styledPour, pourPanel, false).GetComponent<MineDemo.VFX.BeerPourDisplay>();
                 var shown = (RectTransform)beerDisplay.transform;
                 shown.anchorMin = shown.anchorMax = shown.pivot = new Vector2(.5f, 1); shown.anchoredPosition = Vector2.zero; shown.localScale = Vector3.one * PourScale;
                 var hint = Box(pourPanel, "Pour Help", new Vector2(.5f, 1), new Vector2(0, -shown.rect.height * PourScale - 8), new Vector2(390, 34), new Color(.1f, .07f, .05f, .9f), false);
@@ -517,7 +517,7 @@ namespace MineDemo.Restaurant
             else if (!summary && SummaryOpen) { summaryPanel.gameObject.SetActive(false); if (closeReport != null) closeReport.gameObject.SetActive(false); Block(MenuOpen); }
         }
 
-        [Tooltip("Codex Visual_RestaurantOrders: the pending orders board, in place of the ticket row.")]
+        [Tooltip("Visual_RestaurantOrders: the pending orders board, in place of the ticket row.")]
         [SerializeField] private GameObject ordersPrefab;
         private MineDemo.VFX.RestaurantOrdersDisplay orders;
         private readonly List<MineDemo.VFX.RestaurantOrdersDisplay.Order> orderRows = new List<MineDemo.VFX.RestaurantOrdersDisplay.Order>();

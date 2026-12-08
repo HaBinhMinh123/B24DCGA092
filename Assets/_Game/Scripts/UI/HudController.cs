@@ -23,11 +23,11 @@ namespace MineDemo.UI
         [Tooltip("The old minimap image button (opens the large map) and clock button (time test window), driven from this HUD.")]
         public Button minimapButton, clockButton;
         public RawImage sourceMinimap;
-        [Tooltip("Icon for the O shortcut (settings); the Codex set has no gear.")]
+        [Tooltip("Icon for the O shortcut (settings); the set has no gear.")]
         public Sprite settingsIcon;
         [Tooltip("Indoor scenes (home, restaurant): the right cluster shows only the day and the clock, in the top right corner (laid out by WoodlandHUDSetup).")]
         public bool indoor;
-        [Tooltip("Codex clock: the moon replaces the sun from 18:00 to 06:00 (Textures/AfternoonClock/Moon.png).")]
+        [Tooltip("clock: the moon replaces the sun from 18:00 to 06:00 (Textures/AfternoonClock/Moon.png).")]
         public Sprite moonIcon;
         private MineDemo.VFX.AfternoonClockDisplay clockFx;
         public bool ClockWarning => clockFx != null && clockFx.IsWarning;
@@ -53,7 +53,7 @@ namespace MineDemo.UI
         public string HandLabel { get; private set; }
         public string LoadLabel => hunting != null ? hunting.weightValue.text : load != null && load.valueLabel != null ? load.valueLabel.text : null;
 
-        [Tooltip("Codex Visual_HuntingHUD (new icon set, health / energy meters): when set it replaces this Woodland visual, " +
+        [Tooltip("Visual_HuntingHUD (new icon set, health / energy meters): when set it replaces this Woodland visual, " +
                  "which stays in the scene invisible and click-through; this binder drives the new view instead.")]
         public HuntingHUDDisplay hunting;
         public HuntingHUDDisplay Hunting => hunting;

@@ -23,7 +23,7 @@ namespace MineDemo.UI
         [SerializeField] private RectTransform largeMapImage,largePlayerMarker;
         [SerializeField] private Button miniMapButton,largeCloseButton,largeBackButton;
         [SerializeField] private TMP_Text locationText;
-        [Tooltip("Codex round world atlas: when set, the large map opens it instead of the old village atlas panel (it also owns the M key).")]
+        [Tooltip("round world atlas: when set, the large map opens it instead of the old village atlas panel (it also owns the M key).")]
         [SerializeField] private WorldAtlasUI atlas;
         public WorldAtlasUI Atlas=>atlas;
         private bool expanded,closingAtlas;

@@ -58,7 +58,7 @@ public sealed class RestaurantRuntimeChecks : MonoBehaviour
         var card = MineDemo.World.RecipeUnlockCards.View;
         Check(taught && !again && soupDish.Unlocked && service.Recipes.Contains(soupDish) && game.KnownRecipes.Count == 6 &&
               card != null && card.IsShowing && card.CurrentId == "forest_greens_soup" && MineDemo.World.RecipeUnlockCards.Shown.Count(id => id == "forest_greens_soup") == 1,
-              "The story teaches a dish once: it joins the menu and Codex's recipe card shows it (" + card?.CurrentId + ")");
+              "The story teaches a dish once: it joins the menu and the recipe card shows it (" + card?.CurrentId + ")");
         Capture("RecipeUnlocked.png");
         var byId = service.Recipes.ToDictionary(r => r.Id);
         Check(byId["grilled_rabbit"].Price == 25 && byId["grilled_rabbit"].CookSeconds == 3 && byId["rabbit_skewer"].Price == 55 && byId["rabbit_mushroom_stew"].Price == 85 &&
@@ -143,7 +143,7 @@ public sealed class RestaurantRuntimeChecks : MonoBehaviour
         hud.OpenRestaurant(); yield return null;
         drinkShare.SetValue(service, 0f);
         Check(service.State == ServiceState.Open && !hud.MenuOpen && !input.GameplayBlocked && hud.SignText.Contains("ĐANG MỞ CỬA"), "MỞ CỬA opens the restaurant, closes the menu and unblocks the Player");
-        Check(hud.OpeningPlaying && hud.OpeningsPlayed == 1, "Opening plays the Codex opening sign over the dining room");
+        Check(hud.OpeningPlaying && hud.OpeningsPlayed == 1, "Opening plays the opening sign over the dining room");
         yield return new WaitForSecondsRealtime(.9f); Capture("RestaurantOpening.png");
         for (float t = 0; t < 5 && hud.OpeningPlaying; t += Time.unscaledDeltaTime) yield return null;
         Check(!hud.OpeningPlaying && hud.OpeningsPlayed == 1 && !input.GameplayBlocked, "The opening sign plays once, clears by itself and never holds the Player");
@@ -154,7 +154,7 @@ public sealed class RestaurantRuntimeChecks : MonoBehaviour
         Check(hud.UsesShiftHud && shift.isActiveAndEnabled && oldSign != null && !oldSign.gameObject.activeInHierarchy &&
               shift.CurrentPhase == MineDemo.VFX.RestaurantShiftDisplay.Phase.Open && shift.countdown.text.Contains(":") && shift.countdown.text != "--:--" &&
               Mathf.Abs(shift.Remaining01 - service.TimeLeft / service.ServiceSeconds) < .02f,
-              $"The Codex shift HUD replaces the sign and follows the service clock ({shift?.countdown.text}, bar {shift?.Remaining01:0.00}, {shift?.stateTitle.text})");
+              $"The shift HUD replaces the sign and follows the service clock ({shift?.countdown.text}, bar {shift?.Remaining01:0.00}, {shift?.stateTitle.text})");
         {
             var view = FindAnyObjectByType<MineDemo.UI.HudController>()?.Hunting;
             var cluster = view != null ? view.transform.Find("MapAndResources") : null;
@@ -162,7 +162,7 @@ public sealed class RestaurantRuntimeChecks : MonoBehaviour
             var plate = view != null ? view.GetComponentsInChildren<Transform>(true).FirstOrDefault(t => t.name == "Indoor oak plate") : null;
             Check(cluster != null && plate != null && plate.gameObject.activeInHierarchy && view.goldValue.gameObject.activeInHierarchy && view.weekday.gameObject.activeInHierarchy &&
                   !Shown("Experience") && !Shown("Weight") && !Shown("Minimap"),
-                  "Indoors Codex's oak plate shows only the gold and the day / time");
+                  "Indoors the oak plate shows only the gold and the day / time");
             Check(view.goldValue.transform.position.y > view.weekday.transform.position.y && view.transform.Find("Vitals").localScale.x < .85f && shift.transform.localScale.x < .8f,
                   $"Gold sits above the day strip; the vitals panel and the shift clock are smaller ({view.transform.Find("Vitals").localScale.x:0.00}, {shift.transform.localScale.x:0.00})");
         }
@@ -199,7 +199,7 @@ public sealed class RestaurantRuntimeChecks : MonoBehaviour
         {
             yield return new WaitForSeconds(.5f);
             var seatedSprite = customer.GetComponentInChildren<SpriteRenderer>().sprite;
-            Check(customer.UsesSeatingFrames && customer.Seated && seatedSprite != null && seatedSprite.texture.name == "Seating", "The customer plays Codex's sit-down then seated animation, facing the dish (" + seatedSprite?.name + ", " + customer.SeatFacing + ")");
+            Check(customer.UsesSeatingFrames && customer.Seated && seatedSprite != null && seatedSprite.texture.name == "Seating", "The customer plays the sit-down then seated animation, facing the dish (" + seatedSprite?.name + ", " + customer.SeatFacing + ")");
             Vector2 back = body.position; body.position = customer.Seat.position + new Vector2(0, -2.2f); yield return new WaitForSeconds(.4f);
             Capture("RestaurantSeated.png"); yield return null;
             body.position = back; body.linearVelocity = Vector2.zero; yield return new WaitForSeconds(.4f);
@@ -215,7 +215,7 @@ public sealed class RestaurantRuntimeChecks : MonoBehaviour
         yield return null;
         Check(hud.Orders != null && hud.OrdersShown && (Row(order, MineDemo.VFX.RestaurantOrdersDisplay.Stage.Cooking) || Row(order, MineDemo.VFX.RestaurantOrdersDisplay.Stage.Waiting)) &&
               hud.Orders.rows[0].root.activeSelf && hud.Orders.rows[0].dish.text == order.DisplayName,
-              $"Codex's order board lists the waiting dish ({Rows()})");
+              $"The order board lists the waiting dish ({Rows()})");
         Capture("RestaurantCooking.png");
         if (service.KitchenCook != null)
         {
@@ -240,7 +240,7 @@ public sealed class RestaurantRuntimeChecks : MonoBehaviour
         var driver = move.GetComponent<HunterCharacterAnimator>();
         yield return null; yield return null;
         Check(driver != null && driver.carryTray != null && driver.State != null && driver.State.StartsWith("CarryTray_") && hud.CarryPanelShown,
-              "Holding a dish plays Codex's tray carry animation and shows the carried item (" + driver?.State + ")");
+              "Holding a dish plays the tray carry animation and shows the carried item (" + driver?.State + ")");
         Vector2 back2 = body.position; move.SetMoveInput(Vector2.left); yield return new WaitForSeconds(.25f);
         Check(driver.State == "CarryTray_Walk_Left", "Walking with the dish plays CarryTray_Walk in the facing direction (" + driver.State + ")");
         move.ClearInput(); body.position = back2; body.linearVelocity = Vector2.zero; yield return new WaitForSeconds(.2f);
@@ -265,7 +265,7 @@ public sealed class RestaurantRuntimeChecks : MonoBehaviour
             $"After eating the customer pays the price plus a tip, less the {fee}-coin service cost ({paid} for a {order.Price} dish; income {service.Income}, tips {service.Tips}, costs {service.Expenses}, level {game.Level.Level})");
         var burst = service.LastPayment;
         Check(service.PaymentsPlayed == 1 && burst != null && burst.IsPlaying && burst.amountLabel.text == "+" + paid && burst.VisibleCoinCount >= 5,
-              $"Paying plays the Codex coin burst once with the total (played {service.PaymentsPlayed}, {burst?.amountLabel.text}, {burst?.tipLabel.text}, {burst?.VisibleCoinCount} coins)");
+              $"Paying plays the coin burst once with the total (played {service.PaymentsPlayed}, {burst?.amountLabel.text}, {burst?.tipLabel.text}, {burst?.VisibleCoinCount} coins)");
         yield return new WaitForSeconds(.35f); Capture("RestaurantPayment.png"); yield return null;
         Check(customer == null || customer.Current == RestaurantCustomer.Phase.Leaving, "The customer then walks out");
 
@@ -283,7 +283,7 @@ public sealed class RestaurantRuntimeChecks : MonoBehaviour
         Capture("RestaurantOrders.png");
         Check(service.BeerMug != null && drinker.BubbleIcon.sprite == service.BeerMug &&
               Vector2.Distance(drinker.DishCentreInBubble, drinker.BubbleBodyCentre) < .05f,
-              "The beer bubble shows Codex's tankard of beer in the middle of the bubble");
+              "The beer bubble shows the tankard of beer in the middle of the bubble");
         {
             var cam = Camera.main; float size = cam.orthographicSize; var follow = cam.GetComponent<MineDemo.World.CameraFollow>(); var target = follow != null ? follow.Target : null;
             var far = new GameObject("Far Look").transform; far.position = (Vector2)drinker.transform.position + new Vector2(drinker.transform.position.x > 0 ? -14 : 14, -6);
@@ -312,7 +312,7 @@ public sealed class RestaurantRuntimeChecks : MonoBehaviour
         bool hold = false; hud.HoldSource = () => hold;
         interaction.TryInteract(); yield return null;
         Check(hud.PourOpen && input.GameplayBlocked && service.ActivePour != null, "[F] at the keg opens the pouring glass and blocks gameplay");
-        Check(hud.UsesCodexPour, "The pour uses Codex's keg, tap and glass");
+        Check(hud.UsesStyledPour, "The pour uses the keg, tap and glass");
         yield return null;
         Check(!hud.OrdersShown, "The order board steps aside while the pouring glass is open");
         {
@@ -340,7 +340,7 @@ public sealed class RestaurantRuntimeChecks : MonoBehaviour
         yield return new WaitForSecondsRealtime(1.9f);
         Check(!hud.PourOpen && !input.GameplayBlocked, "The pour panel closes after showing the grade");
         yield return null;
-        Check(driver.State != null && driver.State.StartsWith("CarryBeer_"), "Holding the glass plays Codex's beer carry animation (" + driver.State + ")");
+        Check(driver.State != null && driver.State.StartsWith("CarryBeer_"), "Holding the glass plays the beer carry animation (" + driver.State + ")");
         {
             var carried = service.CarriedIcon; float above = carried != null ? carried.transform.position.y - body.position.y : 0;
             Check(carried != null && carried.sprite == service.BeerMug && above > 1.6f && above < 2.2f,
@@ -413,7 +413,7 @@ public sealed class RestaurantRuntimeChecks : MonoBehaviour
         if (dish == null) { foreach (var i in byId["grilled_rabbit"].Ingredients) game.Pantry.Add(i.resource.Id, i.amount * 3); dish = byId["grilled_rabbit"]; }
         game.Restaurant.lastStartedDay = 0;
         hud.OpenMenu(); yield return null;
-        Check(hud.UsesLedger && hud.Ledger.gameObject.activeSelf && hud.MenuOpen && input.GameplayBlocked, "The menu is Codex's kitchen ledger (Sổ bếp) and blocks gameplay");
+        Check(hud.UsesLedger && hud.Ledger.gameObject.activeSelf && hud.MenuOpen && input.GameplayBlocked, "The menu is the kitchen ledger (Sổ bếp) and blocks gameplay");
         yield return new WaitForSecondsRealtime(.3f); Capture("RestaurantLedger.png"); yield return null;
         hud.AcceptPlan(new System.Collections.Generic.Dictionary<string, int> { { dish.Id, 1 } }); yield return null;
         Check(service.State == ServiceState.Open && !hud.MenuOpen && !input.GameplayBlocked && service.Planned(dish) == 1 && service.Portions(dish) == 1 &&
@@ -421,7 +421,7 @@ public sealed class RestaurantRuntimeChecks : MonoBehaviour
         service.StopService();
         for (float t = 0; t < 30 && service.State != ServiceState.Summary; t += Time.deltaTime) yield return null;
         yield return null;
-        Check(hud.UsesCloseReport && hud.CloseReport.gameObject.activeSelf && hud.SummaryOpen && RestaurantService.History.Count >= 2, $"The end of service shows Codex's closing report ({RestaurantService.History.Count} services in its chart)");
+        Check(hud.UsesCloseReport && hud.CloseReport.gameObject.activeSelf && hud.SummaryOpen && RestaurantService.History.Count >= 2, $"The end of service shows the closing report ({RestaurantService.History.Count} services in its chart)");
         yield return new WaitForSecondsRealtime(.3f); Capture("RestaurantCloseReport.png"); yield return null;
         hud.CloseReport.Close(); yield return new WaitForSecondsRealtime(.5f);
         Check(service.State == ServiceState.Closed && !hud.SummaryOpen && !input.GameplayBlocked && !service.HasPlan, "Xác nhận on the report closes it; the next service needs a new ledger");

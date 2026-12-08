@@ -34,7 +34,7 @@ namespace MineDemo.Hunting
         [SerializeField] private Vector2 cuttingBarOffset = new Vector2(0, 1.05f);
         private MineDemo.VFX.ButcherDialDisplay dial;
         private bool hudProgress;
-        public bool UsesCodexDial => dial != null;
+        public bool UsesStyledDial => dial != null;
         public bool DialVisible => dial != null ? dial.gameObject.activeSelf : panel != null && panel.activeSelf;
         public bool CuttingBarVisible => hudProgress ? MineDemo.UI.ScreenFeedback.ProgressVisible : cuttingBar != null && cuttingBar.gameObject.activeSelf;
         public float CuttingFill => hudProgress ? MineDemo.UI.ScreenFeedback.ProgressValue : cuttingFill != null ? cuttingFill.localScale.x / cuttingFillWidth : 0;
@@ -61,7 +61,7 @@ namespace MineDemo.Hunting
             if (lib != null && lib.butcherDial != null)
             {
                 dial = Instantiate(lib.butcherDial, transform, false).GetComponent<MineDemo.VFX.ButcherDialDisplay>();
-                if (dial != null) { dial.name = "Codex Butcher Dial"; dial.Hide(); }
+                if (dial != null) { dial.name = "Butcher Dial Window"; dial.Hide(); }
             }
             hudProgress = lib != null && lib.harvestProgress != null;
         }
