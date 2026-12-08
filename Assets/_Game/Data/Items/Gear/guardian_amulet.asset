@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0415aec4a448df54384e5ef8e4d597e4, type: 3}
+  m_Name: guardian_amulet
+  m_EditorClassIdentifier: Assembly-CSharp::MineDemo.Mining.ResourceDefinition
+  tool: 0
+  id: guardian_amulet
+  displayName: "B\xF9a h\u1ED9 m\u1EC7nh"
+  sprite: {fileID: 4706723764130231828, guid: 94f054e6776d93c41be516503c3c8173, type: 3}
+  worldMaterial: {fileID: 0}
+  sellingPrice: 84
+  weight: 0.1
+  buyPrice: 280
+  wear: 2
+  damageReduction: 0.12
+  carryBonus: 0
+  speedBonus: 0
+  maxDurability: 0
+  minimumCharacterLevel: 5
+  merchantFromDay: 6
+  gatherXp: 0

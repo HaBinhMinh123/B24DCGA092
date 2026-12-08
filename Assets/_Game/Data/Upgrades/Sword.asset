@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 722dec99560814b4aba40b0865d7b6e5, type: 3}
+  m_Name: Sword
+  m_EditorClassIdentifier: Assembly-CSharp::MineDemo.Progression.UpgradeDefinition
+  kind: 5
+  displayName: "KI\u1EBEM TH\u1EE2 S\u0102N"
+  icon: {fileID: 712035800519618848, guid: 7e428e29da3989d4b918aa27d2950d47, type: 3}
+  appearances:
+  - fromUpgradeLevel: 1
+    tierName: "Ki\u1EBFm S\u1EAFt I"
+    icon: {fileID: 712035800519618848, guid: 7e428e29da3989d4b918aa27d2950d47, type: 3}
+  - fromUpgradeLevel: 2
+    tierName: "Ki\u1EBFm Th\xE9p II"
+    icon: {fileID: 712035800519618848, guid: 7e428e29da3989d4b918aa27d2950d47, type: 3}
+  - fromUpgradeLevel: 3
+    tierName: "Ki\u1EBFm R\xE8n III"
+    icon: {fileID: 712035800519618848, guid: 7e428e29da3989d4b918aa27d2950d47, type: 3}
+  - fromUpgradeLevel: 4
+    tierName: "Ki\u1EBFm H\u1EE3p Kim IV"
+    icon: {fileID: 712035800519618848, guid: 7e428e29da3989d4b918aa27d2950d47, type: 3}
+  - fromUpgradeLevel: 5
+    tierName: "Ki\u1EBFm Th\u1EE3 S\u0103n V"
+    icon: {fileID: 712035800519618848, guid: 7e428e29da3989d4b918aa27d2950d47, type: 3}
+  levelValues: 64000000a0000000f000000054010000a4010000
+  miningSpeedMultipliers:
+  - 1
+  - 1.15
+  - 1.3
+  - 1.5
+  - 1.75
+  costs:
+  - coins: 140
+    resources:
+    - resource: {fileID: 11400000, guid: 379fce79c5773a94d9ccef62f45f00ac, type: 2}
+      quantity: 3
+  - coins: 320
+    resources:
+    - resource: {fileID: 11400000, guid: f448b44a711d6e740af3abee9127b752, type: 2}
+      quantity: 3
+  - coins: 700
+    resources:
+    - resource: {fileID: 11400000, guid: 986b121af8bc60f43bbd52c84477c309, type: 2}
+      quantity: 4
+  - coins: 1300
+    resources:
+    - resource: {fileID: 11400000, guid: 986b121af8bc60f43bbd52c84477c309, type: 2}
+      quantity: 7
+  lampLighting: {fileID: 0}

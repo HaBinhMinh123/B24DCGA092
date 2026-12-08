@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 722dec99560814b4aba40b0865d7b6e5, type: 3}
+  m_Name: Bow
+  m_EditorClassIdentifier: Assembly-CSharp::MineDemo.Progression.UpgradeDefinition
+  kind: 4
+  displayName: "CUNG S\u0102N"
+  icon: {fileID: 21300000, guid: 507d7563c32170e4198fe76e15712695, type: 3}
+  appearances:
+  - fromUpgradeLevel: 1
+    tierName: "Cung G\u1ED7 I"
+    icon: {fileID: 21300000, guid: 507d7563c32170e4198fe76e15712695, type: 3}
+  - fromUpgradeLevel: 2
+    tierName: "Cung S\u1EEBng II"
+    icon: {fileID: 21300000, guid: 507d7563c32170e4198fe76e15712695, type: 3}
+  - fromUpgradeLevel: 3
+    tierName: "Cung G\xE2n III"
+    icon: {fileID: 21300000, guid: 507d7563c32170e4198fe76e15712695, type: 3}
+  - fromUpgradeLevel: 4
+    tierName: "Cung H\u1EE3p Kim IV"
+    icon: {fileID: 21300000, guid: 507d7563c32170e4198fe76e15712695, type: 3}
+  - fromUpgradeLevel: 5
+    tierName: "Cung Th\u1EE3 S\u0103n V"
+    icon: {fileID: 21300000, guid: 507d7563c32170e4198fe76e15712695, type: 3}
+  levelValues: 64000000a0000000f000000054010000a4010000
+  miningSpeedMultipliers:
+  - 1
+  - 1.15
+  - 1.3
+  - 1.5
+  - 1.75
+  costs:
+  - coins: 120
+    resources:
+    - resource: {fileID: 11400000, guid: 379fce79c5773a94d9ccef62f45f00ac, type: 2}
+      quantity: 3
+  - coins: 300
+    resources:
+    - resource: {fileID: 11400000, guid: f448b44a711d6e740af3abee9127b752, type: 2}
+      quantity: 3
+  - coins: 650
+    resources:
+    - resource: {fileID: 11400000, guid: 986b121af8bc60f43bbd52c84477c309, type: 2}
+      quantity: 4
+  - coins: 1200
+    resources:
+    - resource: {fileID: 11400000, guid: 986b121af8bc60f43bbd52c84477c309, type: 2}
+      quantity: 7
+  lampLighting: {fileID: 0}

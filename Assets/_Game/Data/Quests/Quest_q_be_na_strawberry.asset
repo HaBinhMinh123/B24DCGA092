@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf6a5380944eb8f4a89a1d9e1fdeda7a, type: 3}
+  m_Name: Quest_q_be_na_strawberry
+  m_EditorClassIdentifier: Assembly-CSharp::MineDemo.Quests.QuestDefinition
+  id: q_be_na_strawberry
+  title: "D\xE2u r\u1EEBng cho b\xE9 Na"
+  description: "B\xE9 Na th\xE8m d\xE2u r\u1EEBng nh\u01B0ng m\u1EB9 kh\xF4ng cho
+    v\xE0o r\u1EEBng m\u1ED9t m\xECnh."
+  giverId: be_na
+  kind: 0
+  item: {fileID: 11400000, guid: f53e7c8cd4b2b3e41b9d01d347e2beee, type: 2}
+  amount: 5
+  rewardCoins: 40
+  rewardXp: 20
+  thanks: "Oa, d\xE2u r\u1EEBng! Em c\u1EA3m \u01A1n anh nhi\u1EC1u l\u1EAFm!"
+  fromDay: 1

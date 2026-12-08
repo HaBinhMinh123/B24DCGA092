@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c6b70b671c01dd4fbce729da8ba3a39, type: 3}
+  m_Name: Recipe_mint_chicken
+  m_EditorClassIdentifier: Assembly-CSharp::MineDemo.Restaurant.RecipeDefinition
+  id: mint_chicken
+  displayName: "Gà bạc hà rừng"
+  dish: {fileID: 21300000, guid: d0dd8ddfe0c2b75448be5ff2e8d3d08c, type: 3}
+  ingredients:
+  - resource: {fileID: 11400000, guid: fc52b9fbf1ebca64996cb3e5b46201e1, type: 2}
+    amount: 2
+  - resource: {fileID: 11400000, guid: c36ef79c5fb400744a8ae46cffd7e5a4, type: 2}
+    amount: 1
+  cookSeconds: 5
+  price: 68
+  drink: 0
+  minimumLevel: 8
+  serveXp: 10
+  servingWeight: 0.5

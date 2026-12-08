@@ -1,0 +1,1014 @@
+fileFormatVersion: 2
+guid: 9536ee97eb3025d458e457c1fd4cd37c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 165471684161167342
+    second: Reunion_0
+  - first:
+      213: -6666857524111431306
+    second: Reunion_1
+  - first:
+      213: 5813425478500848856
+    second: Reunion_2
+  - first:
+      213: 8539466302781742712
+    second: Reunion_3
+  - first:
+      213: -854090068074154472
+    second: Reunion_4
+  - first:
+      213: 7878283696352167991
+    second: Reunion_5
+  - first:
+      213: 9135817970731633656
+    second: Reunion_6
+  - first:
+      213: -3456135426141763258
+    second: Reunion_7
+  - first:
+      213: -2005985667858482271
+    second: Reunion_8
+  - first:
+      213: 3772519515396693486
+    second: Reunion_9
+  - first:
+      213: -5327515763321421216
+    second: Reunion_10
+  - first:
+      213: -2454929597984071713
+    second: Reunion_11
+  - first:
+      213: -916621327682381885
+    second: Reunion_12
+  - first:
+      213: -906086843115466816
+    second: Reunion_13
+  - first:
+      213: 6811928334951484757
+    second: Reunion_14
+  - first:
+      213: 4345187988061229968
+    second: Reunion_15
+  - first:
+      213: -7494874427439204490
+    second: Reunion_16
+  - first:
+      213: -4805264014160088667
+    second: Reunion_17
+  - first:
+      213: -5960413131730301791
+    second: Reunion_18
+  - first:
+      213: 262612464206546403
+    second: Reunion_19
+  - first:
+      213: -3172412175720579775
+    second: Reunion_20
+  - first:
+      213: 3832215694249690497
+    second: Reunion_21
+  - first:
+      213: 810112326785433987
+    second: Reunion_22
+  - first:
+      213: 5803430759822419278
+    second: Reunion_23
+  - first:
+      213: 5821114108419291830
+    second: Reunion_24
+  - first:
+      213: 3495944481743539989
+    second: Reunion_25
+  - first:
+      213: -2710925980275077444
+    second: Reunion_26
+  - first:
+      213: 6519375893464952983
+    second: Reunion_27
+  - first:
+      213: -8331155452500184583
+    second: Reunion_28
+  - first:
+      213: 274390700927208307
+    second: Reunion_29
+  - first:
+      213: 1250048637593528871
+    second: Reunion_30
+  - first:
+      213: -5025660513304455333
+    second: Reunion_31
+  - first:
+      213: -8172757716418875070
+    second: Reunion_32
+  - first:
+      213: 8226382697216053806
+    second: Reunion_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Reunion_0
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 505
+        width: 133
+        height: 338
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eefdfcabe9fdb4200800000000000000
+      internalID: 165471684161167342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_1
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 579
+        width: 227
+        height: 292
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 679a23387609a73a0800000000000000
+      internalID: -6666857524111431306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_2
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 570
+        width: 213
+        height: 286
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d49f3efbaf6da050800000000000000
+      internalID: 5813425478500848856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_3
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 610
+        width: 136
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87e59bcbb57428670800000000000000
+      internalID: 8539466302781742712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_4
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 295
+        width: 292
+        height: 549
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8163046bb99a524f0800000000000000
+      internalID: -854090068074154472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_5
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 660
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73882d8e749455d60800000000000000
+      internalID: 7878283696352167991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_6
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 675
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fbc61e6a02f8ce70800000000000000
+      internalID: 9135817970731633656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_7
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 499
+        width: 240
+        height: 328
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6494d2d24275900d0800000000000000
+      internalID: -3456135426141763258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_8
+      rect:
+        serializedVersion: 2
+        x: 1449
+        y: 489
+        width: 272
+        height: 355
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ab35cac9ae4924e0800000000000000
+      internalID: -2005985667858482271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_9
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 635
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eedd277f28eaa5430800000000000000
+      internalID: 3772519515396693486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_10
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 583
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 062ceefb3acd016b0800000000000000
+      internalID: -5327515763321421216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_11
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 573
+        width: 44
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdf119399865eedd0800000000000000
+      internalID: -2454929597984071713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_12
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 319
+        width: 175
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c7d1f942c18743f0800000000000000
+      internalID: -916621327682381885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_13
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 463
+        width: 9
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cf827c11deec63f0800000000000000
+      internalID: -906086843115466816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_14
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 457
+        width: 11
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55d8330cab4d88e50800000000000000
+      internalID: 6811928334951484757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_15
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 180
+        width: 330
+        height: 370
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0931fae04753d4c30800000000000000
+      internalID: 4345187988061229968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_16
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 474
+        width: 74
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 677b354fa6bdcf790800000000000000
+      internalID: -7494874427439204490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_17
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 247
+        width: 225
+        height: 304
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a13508a6d5405db0800000000000000
+      internalID: -4805264014160088667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_18
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 243
+        width: 375
+        height: 308
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ac44a816db584da0800000000000000
+      internalID: -5960413131730301791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_19
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 438
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e50f9215acf4a300800000000000000
+      internalID: 262612464206546403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 19
+        width: 305
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14dfc013fe359f3d0800000000000000
+      internalID: -3172412175720579775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_21
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 169
+        width: 96
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1850e66bed3ce2530800000000000000
+      internalID: 3832215694249690497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_22
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 17
+        width: 164
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 381063a7ed81e3b00800000000000000
+      internalID: 810112326785433987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_23
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 19
+        width: 475
+        height: 259
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e456ac5378de98050800000000000000
+      internalID: 5803430759822419278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_24
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 267
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bab855a070c8c050800000000000000
+      internalID: 5821114108419291830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_25
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 21
+        width: 225
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51f8fccdbf6148030800000000000000
+      internalID: 3495944481743539989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_26
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 101
+        width: 42
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbe835d1f2bd06ad0800000000000000
+      internalID: -2710925980275077444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_27
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 94
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 790393f75d9797a50800000000000000
+      internalID: 6519375893464952983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_28
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 104
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f1fa2d914ac16c80800000000000000
+      internalID: -8331155452500184583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_29
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 79
+        width: 54
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37bcf6283e4dec300800000000000000
+      internalID: 274390700927208307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_30
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 96
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72a29b3ec90195110800000000000000
+      internalID: 1250048637593528871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_31
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 92
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b57d7c6e364414ab0800000000000000
+      internalID: -5025660513304455333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_32
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 65
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24135857828849e80800000000000000
+      internalID: -8172757716418875070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_33
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 63
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e229bf55a7bf92270800000000000000
+      internalID: 8226382697216053806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Reunion_0: 165471684161167342
+      Reunion_1: -6666857524111431306
+      Reunion_10: -5327515763321421216
+      Reunion_11: -2454929597984071713
+      Reunion_12: -916621327682381885
+      Reunion_13: -906086843115466816
+      Reunion_14: 6811928334951484757
+      Reunion_15: 4345187988061229968
+      Reunion_16: -7494874427439204490
+      Reunion_17: -4805264014160088667
+      Reunion_18: -5960413131730301791
+      Reunion_19: 262612464206546403
+      Reunion_2: 5813425478500848856
+      Reunion_20: -3172412175720579775
+      Reunion_21: 3832215694249690497
+      Reunion_22: 810112326785433987
+      Reunion_23: 5803430759822419278
+      Reunion_24: 5821114108419291830
+      Reunion_25: 3495944481743539989
+      Reunion_26: -2710925980275077444
+      Reunion_27: 6519375893464952983
+      Reunion_28: -8331155452500184583
+      Reunion_29: 274390700927208307
+      Reunion_3: 8539466302781742712
+      Reunion_30: 1250048637593528871
+      Reunion_31: -5025660513304455333
+      Reunion_32: -8172757716418875070
+      Reunion_33: 8226382697216053806
+      Reunion_4: -854090068074154472
+      Reunion_5: 7878283696352167991
+      Reunion_6: 9135817970731633656
+      Reunion_7: -3456135426141763258
+      Reunion_8: -2005985667858482271
+      Reunion_9: 3772519515396693486
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

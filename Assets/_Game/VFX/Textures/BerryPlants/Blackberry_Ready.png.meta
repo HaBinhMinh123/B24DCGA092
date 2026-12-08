@@ -1,0 +1,962 @@
+fileFormatVersion: 2
+guid: 0c0f119799b2d824097344eb88f3578d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6633397536996140973
+    second: Blackberry_Ready_0
+  - first:
+      213: -6304175019198368844
+    second: Blackberry_Ready_1
+  - first:
+      213: -3354615264699484751
+    second: Blackberry_Ready_2
+  - first:
+      213: 7862895667024087970
+    second: Blackberry_Ready_3
+  - first:
+      213: -7601688701768288293
+    second: Blackberry_Ready_4
+  - first:
+      213: -8771918124753304266
+    second: Blackberry_Ready_5
+  - first:
+      213: -5207938519112225500
+    second: Blackberry_Ready_6
+  - first:
+      213: -9014941884643829473
+    second: Blackberry_Ready_7
+  - first:
+      213: -983266611992985311
+    second: Blackberry_Ready_8
+  - first:
+      213: -8771385477164719647
+    second: Blackberry_Ready_9
+  - first:
+      213: 7867394508075035948
+    second: Blackberry_Ready_10
+  - first:
+      213: -7704508387619078079
+    second: Blackberry_Ready_11
+  - first:
+      213: -2740447250622143233
+    second: Blackberry_Ready_12
+  - first:
+      213: 6155634330229596529
+    second: Blackberry_Ready_13
+  - first:
+      213: -9015143237838243379
+    second: Blackberry_Ready_14
+  - first:
+      213: -2529271630959749259
+    second: Blackberry_Ready_15
+  - first:
+      213: -2236969074575610643
+    second: Blackberry_Ready_16
+  - first:
+      213: -4680031862479579180
+    second: Blackberry_Ready_17
+  - first:
+      213: 4456953413647797951
+    second: Blackberry_Ready_18
+  - first:
+      213: 4093112759224783189
+    second: Blackberry_Ready_19
+  - first:
+      213: 8161950493245104946
+    second: Blackberry_Ready_20
+  - first:
+      213: -2359426054288332837
+    second: Blackberry_Ready_21
+  - first:
+      213: 5127996742345344672
+    second: Blackberry_Ready_22
+  - first:
+      213: -5546385799661045517
+    second: Blackberry_Ready_23
+  - first:
+      213: 3853072803872238904
+    second: Blackberry_Ready_24
+  - first:
+      213: -2001658730663839606
+    second: Blackberry_Ready_25
+  - first:
+      213: -2095828825623969878
+    second: Blackberry_Ready_26
+  - first:
+      213: -7872484600213816955
+    second: Blackberry_Ready_27
+  - first:
+      213: 7308936955213689315
+    second: Blackberry_Ready_28
+  - first:
+      213: 2215070120887116084
+    second: Blackberry_Ready_29
+  - first:
+      213: -7759431088834016187
+    second: Blackberry_Ready_30
+  - first:
+      213: -6806932792786854959
+    second: Blackberry_Ready_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.022460938}
+  spritePixelsToUnits: 960
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Blackberry_Ready_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1536
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da72b962aef8e0c50800000000000000
+      internalID: 6633397536996140973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blackberry_Ready_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 933
+        width: 23
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b33ac298321388a0800000000000000
+      internalID: -6304175019198368844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blackberry_Ready_2
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 903
+        width: 101
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b5fb75b0330271d0800000000000000
+      internalID: -3354615264699484751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blackberry_Ready_3
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 671
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2abcde223fd9e1d60800000000000000
+      internalID: 7862895667024087970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blackberry_Ready_4
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 556
+        width: 195
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd73006b660618690800000000000000
+      internalID: -7601688701768288293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blackberry_Ready_5
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 567
+        width: 81
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 635c44fe0f2e34680800000000000000
+      internalID: -8771918124753304266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blackberry_Ready_6
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 639
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42ded3c728fa9b7b0800000000000000
+      internalID: -5207938519112225500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blackberry_Ready_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 613
+        width: 5
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f19930f7e1e74e280800000000000000
+      internalID: -9014941884643829473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blackberry_Ready_8
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 589
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12108a8d93cba52f0800000000000000
+      internalID: -983266611992985311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blackberry_Ready_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 549
+        width: 5
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e1a39d9167c54680800000000000000
+      internalID: -8771385477164719647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blackberry_Ready_10
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 545
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2deba13f999e2d60800000000000000
+      internalID: 7867394508075035948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blackberry_Ready_11
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 543
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14082f21176141590800000000000000
+      internalID: -7704508387619078079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blackberry_Ready_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 513
+        width: 5
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff4a8fcbeb9f7f9d0800000000000000
+      internalID: -2740447250622143233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blackberry_Ready_13
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 525
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 171e8843fc43d6550800000000000000
+      internalID: 6155634330229596529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blackberry_Ready_14
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 491
+        width: 43
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc9f26d4df6c3e280800000000000000
+      internalID: -9015143237838243379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blackberry_Ready_15
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 447
+        width: 29
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 577db203ad836ecd0800000000000000
+      internalID: -2529271630959749259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blackberry_Ready_16
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 455
+        width: 41
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dece2688a70b4f0e0800000000000000
+      internalID: -2236969074575610643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blackberry_Ready_17
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 460
+        width: 8
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d7156321df2d0fb0800000000000000
+      internalID: -4680031862479579180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blackberry_Ready_18
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 403
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbe01f804874add30800000000000000
+      internalID: 4456953413647797951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blackberry_Ready_19
+      rect:
+        serializedVersion: 2
+        x: 1496
+        y: 405
+        width: 33
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55156374e58adc830800000000000000
+      internalID: 4093112759224783189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blackberry_Ready_20
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 398
+        width: 8
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 233e230dab2154170800000000000000
+      internalID: 8161950493245104946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blackberry_Ready_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 333
+        width: 7
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd7a7502182a14fd0800000000000000
+      internalID: -2359426054288332837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blackberry_Ready_22
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 345
+        width: 11
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a6cadc2edd4a2740800000000000000
+      internalID: 5127996742345344672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blackberry_Ready_23
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 271
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f8beef40874703b0800000000000000
+      internalID: -5546385799661045517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blackberry_Ready_24
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 217
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83de588fc4dd87530800000000000000
+      internalID: 3853072803872238904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blackberry_Ready_25
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 187
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a88f83d5dfda834e0800000000000000
+      internalID: -2001658730663839606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blackberry_Ready_26
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 177
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aafb8aa89ce1ae2e0800000000000000
+      internalID: -2095828825623969878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blackberry_Ready_27
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 177
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 589b58067f05fb290800000000000000
+      internalID: -7872484600213816955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blackberry_Ready_28
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 119
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e1bc35bf6f8e6560800000000000000
+      internalID: 7308936955213689315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blackberry_Ready_29
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 107
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 431ee0cf9828dbe10800000000000000
+      internalID: 2215070120887116084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blackberry_Ready_30
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 99
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c0de23986f05490800000000000000
+      internalID: -7759431088834016187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blackberry_Ready_31
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 89
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1db5bfb80bae881a0800000000000000
+      internalID: -6806932792786854959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Blackberry_Ready_0: 6633397536996140973
+      Blackberry_Ready_1: -6304175019198368844
+      Blackberry_Ready_10: 7867394508075035948
+      Blackberry_Ready_11: -7704508387619078079
+      Blackberry_Ready_12: -2740447250622143233
+      Blackberry_Ready_13: 6155634330229596529
+      Blackberry_Ready_14: -9015143237838243379
+      Blackberry_Ready_15: -2529271630959749259
+      Blackberry_Ready_16: -2236969074575610643
+      Blackberry_Ready_17: -4680031862479579180
+      Blackberry_Ready_18: 4456953413647797951
+      Blackberry_Ready_19: 4093112759224783189
+      Blackberry_Ready_2: -3354615264699484751
+      Blackberry_Ready_20: 8161950493245104946
+      Blackberry_Ready_21: -2359426054288332837
+      Blackberry_Ready_22: 5127996742345344672
+      Blackberry_Ready_23: -5546385799661045517
+      Blackberry_Ready_24: 3853072803872238904
+      Blackberry_Ready_25: -2001658730663839606
+      Blackberry_Ready_26: -2095828825623969878
+      Blackberry_Ready_27: -7872484600213816955
+      Blackberry_Ready_28: 7308936955213689315
+      Blackberry_Ready_29: 2215070120887116084
+      Blackberry_Ready_3: 7862895667024087970
+      Blackberry_Ready_30: -7759431088834016187
+      Blackberry_Ready_31: -6806932792786854959
+      Blackberry_Ready_4: -7601688701768288293
+      Blackberry_Ready_5: -8771918124753304266
+      Blackberry_Ready_6: -5207938519112225500
+      Blackberry_Ready_7: -9014941884643829473
+      Blackberry_Ready_8: -983266611992985311
+      Blackberry_Ready_9: -8771385477164719647
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

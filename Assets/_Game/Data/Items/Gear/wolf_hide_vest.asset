@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0415aec4a448df54384e5ef8e4d597e4, type: 3}
+  m_Name: wolf_hide_vest
+  m_EditorClassIdentifier: Assembly-CSharp::MineDemo.Mining.ResourceDefinition
+  tool: 0
+  id: wolf_hide_vest
+  displayName: "Áo da sói"
+  sprite: {fileID: 21300000, guid: c52d612263aab47429f5b3a2c0b36abd, type: 3}
+  worldMaterial: {fileID: 0}
+  sellingPrice: 156
+  weight: 2.2
+  food: 0
+  buyPrice: 520
+  wear: 1
+  damageReduction: 0.22
+  carryBonus: 0
+  speedBonus: 0
+  maxDurability: 0
+  minimumCharacterLevel: 8
+  merchantFromDay: 9
+  gatherXp: 0

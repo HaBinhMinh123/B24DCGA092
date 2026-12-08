@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 722dec99560814b4aba40b0865d7b6e5, type: 3}
+  m_Name: Pickaxe
+  m_EditorClassIdentifier: Assembly-CSharp::MineDemo.Progression.UpgradeDefinition
+  kind: 0
+  displayName: PICKAXE
+  icon: {fileID: 21300000, guid: 0a038c7ae6f5efa49945b4403bb04931, type: 3}
+  appearances:
+  - fromUpgradeLevel: 1
+    tierName: "Cu\u1ED1c C\u0169 I"
+    icon: {fileID: 21300000, guid: 0a038c7ae6f5efa49945b4403bb04931, type: 3}
+  - fromUpgradeLevel: 2
+    tierName: "Cu\u1ED1c S\u1EAFt II"
+    icon: {fileID: 21300000, guid: 2475e620309d30d479ffff9161dba624, type: 3}
+  - fromUpgradeLevel: 3
+    tierName: "Cu\u1ED1c Th\xE9p III"
+    icon: {fileID: 21300000, guid: 6efc960922417a4428fea2a6703d9ba5, type: 3}
+  - fromUpgradeLevel: 4
+    tierName: "Cu\u1ED1c H\u1EE3p Kim IV"
+    icon: {fileID: 21300000, guid: 93276a5f83759ff43be02feb7df4b13c, type: 3}
+  levelValues: 0100000001000000010000000100000001000000
+  miningSpeedMultipliers:
+  - 1
+  - 1.15
+  - 1.3
+  - 1.5
+  - 1.75
+  costs:
+  - coins: 100
+    resources:
+    - resource: {fileID: 11400000, guid: 4037fde0f825e4948af247ef7ecbc664, type: 2}
+      quantity: 5
+  - coins: 250
+    resources:
+    - resource: {fileID: 11400000, guid: cbb4f6f335718334fa7d8e4e4f058db3, type: 2}
+      quantity: 5
+  - coins: 500
+    resources:
+    - resource: {fileID: 11400000, guid: 080d2747002117248a850a3099997ba9, type: 2}
+      quantity: 5
+  - coins: 900
+    resources:
+    - resource: {fileID: 11400000, guid: 4221522ce82786742b745339ac701e84, type: 2}
+      quantity: 5
+  lampLighting: {fileID: 0}

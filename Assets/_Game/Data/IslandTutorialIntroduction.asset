@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20f3a8165a7dbfe45ac3a27a0d5cad64, type: 3}
+  m_Name: IslandTutorialIntroduction
+  m_EditorClassIdentifier: Assembly-CSharp::MineDemo.Dialogue.DialogueDefinition
+  lines:
+  - "Ch\xE0o m\u1EEBng ch\xE1u \u0111\u1EBFn \u0110\u1EA3o S\u01B0\u01A1ng! L\xE0ng
+    ta n\u1EB1m b\xEAn b\u1EDD bi\u1EC3n: c\xF3 nh\xE0 h\xE0ng, l\xF2 r\xE8n v\xE0
+    ch\u1EE3. Ph\xEDa t\xE2y l\xE0 khu r\u1EEBng s\u0103n, tr\xEAn \u0111\u1ED3i
+    c\xF3 \u0111\xE1 v\xE0 g\xF2 \u0111\u1EA5t cao."
+  - "Ban ng\xE0y ng\u01B0\u1EDDi l\xE0ng v\xE0o r\u1EEBng s\u0103n th\xFA, h\xE1i
+    qu\u1EA3, t\u1ED1i v\u1EC1 n\u1EA5u m\xF3n \u0103n b\xE1n \u1EDF nh\xE0 h\xE0ng.
+    T\u1EEB nay c\u0103n nh\xE0 n\xE0y l\xE0 c\u1EE7a ch\xE1u. V\xE0o trong \u0111i!"
+  - "\u0110\xE2y l\xE0 ch\u1ED7 \u1EDF c\u1EE7a ch\xE1u. Gi\u01B0\u1EDDng \u0111\u1EC3
+    ng\u1EE7 h\u1ED3i s\u1EE9c, r\u01B0\u01A1ng \u0111\u1EC3 c\u1EA5t \u0111\u1ED3
+    mang v\u1EC1 t\u1EEB nh\u1EEFng chuy\u1EBFn \u0111i."
+  - "\xD4ng \u0111\xE3 \u0111\u1EC3 cung, dao, ki\u1EBFm v\xE0 10 m\u0169i t\xEAn trong r\u01B0\u01A1ng
+    b\xEAn ph\u1EA3i ph\xF2ng. \u0110\u1EBFn g\u1EA7n r\u01B0\u01A1ng, nh\u1EA5n
+    F \u0111\u1EC3 m\u1EDF, r\u1ED3i k\xE9o \u0111\u1ED3 sang t\xFAi c\u1EE7a ch\xE1u."

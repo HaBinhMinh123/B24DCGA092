@@ -1,0 +1,355 @@
+fileFormatVersion: 2
+guid: 83c8cd94d94ef5a42b110c2b3df7b3d0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8747351603684833590
+    second: MerchantDetails_0
+  - first:
+      213: 5950279941316413359
+    second: MerchantDetails_1
+  - first:
+      213: 6022960088919124273
+    second: MerchantDetails_2
+  - first:
+      213: 1163890817967107428
+    second: MerchantDetails_3
+  - first:
+      213: -9162300373440853468
+    second: MerchantDetails_4
+  - first:
+      213: 7050271061759172516
+    second: MerchantDetails_5
+  - first:
+      213: 2617387652031984923
+    second: MerchantDetails_6
+  - first:
+      213: -5279992288550059441
+    second: MerchantDetails_7
+  - first:
+      213: -5742583883594378004
+    second: MerchantDetails_8
+  - first:
+      213: -4432700732803829967
+    second: MerchantDetails_9
+  - first:
+      213: -1445978221353585924
+    second: MerchantDetails_10
+  - first:
+      213: -5810004053461857648
+    second: MerchantDetails_11
+  - first:
+      213: -1709410365525705189
+    second: MerchantDetails_12
+  - first:
+      213: 8194230302449820669
+    second: MerchantDetails_13
+  - first:
+      213: -3908564023839635595
+    second: MerchantDetails_14
+  - first:
+      213: 796894686018250524
+    second: MerchantDetails_15
+  - first:
+      213: 3605585446251941793
+    second: MerchantDetails_16
+  - first:
+      213: 8752609583594833368
+    second: MerchantDetails_17
+  - first:
+      213: -571089033066494620
+    second: MerchantDetails_18
+  - first:
+      213: 5636287412864937424
+    second: MerchantDetails_19
+  - first:
+      213: 166691038084446809
+    second: MerchantDetails_20
+  - first:
+      213: 8731189116121256702
+    second: MerchantDetails_21
+  - first:
+      213: -8052343400587693737
+    second: MerchantDetails_22
+  - first:
+      213: 466267022300889161
+    second: MerchantDetails_23
+  - first:
+      213: 1495577347767702575
+    second: MerchantDetails_24
+  - first:
+      213: 4499855764875803990
+    second: MerchantDetails_25
+  - first:
+      213: -8629547126821325025
+    second: MerchantDetails_26
+  - first:
+      213: 6669634872613151354
+    second: MerchantDetails_27
+  - first:
+      213: 7874155847975257681
+    second: MerchantDetails_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MerchantShelf
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 578
+        width: 527
+        height: 343
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87e347672b560794c8a1392f2cfe4dcd
+      internalID: -1995727212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CounterLedger
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 572
+        width: 470
+        height: 309
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 089fa3fe7e99a0b45940f7354b7e5252
+      internalID: -1428899870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PackingBench
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 556
+        width: 452
+        height: 363
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d6f18b1807b37949a4b6edfa354cce3
+      internalID: 620493446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TradeBanner
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 440
+        height: 441
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7ced00af12cc84419e50d3a65a563f6
+      internalID: -884946702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WallClock
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 101
+        width: 318
+        height: 391
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81bc5f57031eac341af20a6f3427adce
+      internalID: -242994186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CustomerBench
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 98
+        width: 439
+        height: 314
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 253ce5e37628bc34ea2db4064a45303f
+      internalID: -1504744129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 95e0ee2fcce86d74c882af7af85c44b0
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CounterLedger: -1428899870
+      CustomerBench: -1504744129
+      MerchantShelf: -1995727212
+      PackingBench: 620493446
+      TradeBanner: -884946702
+      WallClock: -242994186
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

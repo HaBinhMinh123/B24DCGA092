@@ -1,0 +1,494 @@
+fileFormatVersion: 2
+guid: 3cb482ba74e41e640b161422ff3f116b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4874192300156132390
+    second: ForestMushroomPatch_0
+  - first:
+      213: 8892468758201425229
+    second: ForestMushroomPatch_1
+  - first:
+      213: -2930384049569921558
+    second: ForestMushroomPatch_2
+  - first:
+      213: -1599634582059488718
+    second: ForestMushroomPatch_3
+  - first:
+      213: -247071090789077007
+    second: ForestMushroomPatch_4
+  - first:
+      213: -5813819206001388274
+    second: ForestMushroomPatch_5
+  - first:
+      213: -8581225801093018880
+    second: ForestMushroomPatch_6
+  - first:
+      213: 8880304056273946325
+    second: ForestMushroomPatch_7
+  - first:
+      213: -234347621105042217
+    second: ForestMushroomPatch_8
+  - first:
+      213: 6598655961993461649
+    second: ForestMushroomPatch_9
+  - first:
+      213: -3878666933250145432
+    second: ForestMushroomPatch_10
+  - first:
+      213: 5347440312386132565
+    second: ForestMushroomPatch_11
+  - first:
+      213: -2256092952801162427
+    second: ForestMushroomPatch_12
+  - first:
+      213: 3804197659992497617
+    second: ForestMushroomPatch_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 512
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.11621094}
+  spritePixelsToUnits: 2363.077
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ForestMushroomPatch_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 0
+        width: 1427
+        height: 986
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad3ef367de36b5cb0800000000000000
+      internalID: -4874192300156132390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestMushroomPatch_1
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 743
+        width: 127
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4ddad4a835686b70800000000000000
+      internalID: 8892468758201425229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestMushroomPatch_2
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 657
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae50ae59b3f2557d0800000000000000
+      internalID: -2930384049569921558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestMushroomPatch_3
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 416
+        width: 232
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23ae9e5a2d4fcc9e0800000000000000
+      internalID: -1599634582059488718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestMushroomPatch_4
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 287
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ffaf37e62a329cf0800000000000000
+      internalID: -247071090789077007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestMushroomPatch_5
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 87
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0591fd2c3a215fa0800000000000000
+      internalID: -5813819206001388274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestMushroomPatch_6
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 95
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00b0f64699c59e880800000000000000
+      internalID: -8581225801093018880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestMushroomPatch_7
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 79
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d64ba34d7d2d3b70800000000000000
+      internalID: 8880304056273946325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestMushroomPatch_8
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 69
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dc731a841e6fbcf0800000000000000
+      internalID: -234347621105042217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestMushroomPatch_9
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 61
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19f32a1e2a2239b50800000000000000
+      internalID: 6598655961993461649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestMushroomPatch_10
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 64
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 863429969f43c2ac0800000000000000
+      internalID: -3878666933250145432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestMushroomPatch_11
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 61
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55a1165d1ace53a40800000000000000
+      internalID: 5347440312386132565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestMushroomPatch_12
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 45
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54b4608a96fb0b0e0800000000000000
+      internalID: -2256092952801162427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForestMushroomPatch_13
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 0
+        width: 41
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dd9933cd993bc430800000000000000
+      internalID: 3804197659992497617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ForestMushroomPatch_0: -4874192300156132390
+      ForestMushroomPatch_1: 8892468758201425229
+      ForestMushroomPatch_10: -3878666933250145432
+      ForestMushroomPatch_11: 5347440312386132565
+      ForestMushroomPatch_12: -2256092952801162427
+      ForestMushroomPatch_13: 3804197659992497617
+      ForestMushroomPatch_2: -2930384049569921558
+      ForestMushroomPatch_3: -1599634582059488718
+      ForestMushroomPatch_4: -247071090789077007
+      ForestMushroomPatch_5: -5813819206001388274
+      ForestMushroomPatch_6: -8581225801093018880
+      ForestMushroomPatch_7: 8880304056273946325
+      ForestMushroomPatch_8: -234347621105042217
+      ForestMushroomPatch_9: 6598655961993461649
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

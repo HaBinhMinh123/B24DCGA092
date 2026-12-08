@@ -1,0 +1,650 @@
+fileFormatVersion: 2
+guid: 0b7f600b7bc2844429445045d0d150c0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8337516225965309480
+    second: MedicinalHerb_Harvested_0
+  - first:
+      213: 3377188327928167482
+    second: MedicinalHerb_Harvested_1
+  - first:
+      213: -5465268183043842150
+    second: MedicinalHerb_Harvested_2
+  - first:
+      213: 5094325646351228938
+    second: MedicinalHerb_Harvested_3
+  - first:
+      213: -5824183268226617654
+    second: MedicinalHerb_Harvested_4
+  - first:
+      213: -122375847698893645
+    second: MedicinalHerb_Harvested_5
+  - first:
+      213: -601897179517792109
+    second: MedicinalHerb_Harvested_6
+  - first:
+      213: -7880229824827210515
+    second: MedicinalHerb_Harvested_7
+  - first:
+      213: 833596529841795683
+    second: MedicinalHerb_Harvested_8
+  - first:
+      213: -5696441564394874783
+    second: MedicinalHerb_Harvested_9
+  - first:
+      213: 2999883782120125402
+    second: MedicinalHerb_Harvested_10
+  - first:
+      213: 882654506769373709
+    second: MedicinalHerb_Harvested_11
+  - first:
+      213: -8727194734842035157
+    second: MedicinalHerb_Harvested_12
+  - first:
+      213: 8257743617585777194
+    second: MedicinalHerb_Harvested_13
+  - first:
+      213: -8539605093851540412
+    second: MedicinalHerb_Harvested_14
+  - first:
+      213: -2053989737271343337
+    second: MedicinalHerb_Harvested_15
+  - first:
+      213: -7428763550529387607
+    second: MedicinalHerb_Harvested_16
+  - first:
+      213: -6368597541632584369
+    second: MedicinalHerb_Harvested_17
+  - first:
+      213: 5489176490516728654
+    second: MedicinalHerb_Harvested_18
+  - first:
+      213: -1156240776487364343
+    second: MedicinalHerb_Harvested_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 512
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.12745099}
+  spritePixelsToUnits: 1869.3334
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MedicinalHerb_Harvested_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 520
+        width: 368
+        height: 602
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d14842aa213b4c80800000000000000
+      internalID: -8337516225965309480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedicinalHerb_Harvested_1
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 0
+        width: 1038
+        height: 554
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3cf0c124ee2ede20800000000000000
+      internalID: 3377188327928167482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedicinalHerb_Harvested_2
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 424
+        width: 503
+        height: 667
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9f5d633b877724b0800000000000000
+      internalID: -5465268183043842150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedicinalHerb_Harvested_3
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 506
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a006de83f2ea2b640800000000000000
+      internalID: 5094325646351228938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedicinalHerb_Harvested_4
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 480
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ace2496ec285c2fa0800000000000000
+      internalID: -5824183268226617654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedicinalHerb_Harvested_5
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 488
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b4f1dc90db3d4ef0800000000000000
+      internalID: -122375847698893645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedicinalHerb_Harvested_6
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 448
+        width: 25
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 390588744b1a5a7f0800000000000000
+      internalID: -601897179517792109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedicinalHerb_Harvested_7
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 448
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de44cbeb9bcc3a290800000000000000
+      internalID: -7880229824827210515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedicinalHerb_Harvested_8
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 331
+        width: 80
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 362f73790a7819b00800000000000000
+      internalID: 833596529841795683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedicinalHerb_Harvested_9
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 293
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1681976049c22f0b0800000000000000
+      internalID: -5696441564394874783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedicinalHerb_Harvested_10
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 279
+        width: 66
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad3b9b0e76ab1a920800000000000000
+      internalID: 2999883782120125402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedicinalHerb_Harvested_11
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 212
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0ad26fe891df3c00800000000000000
+      internalID: 882654506769373709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedicinalHerb_Harvested_12
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 198
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b24c41890a6c2e680800000000000000
+      internalID: -8727194734842035157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedicinalHerb_Harvested_13
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 95
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2a037c9116699270800000000000000
+      internalID: 8257743617585777194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedicinalHerb_Harvested_14
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 33
+        width: 34
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 444dcd2796a3d7980800000000000000
+      internalID: -8539605093851540412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedicinalHerb_Harvested_15
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 51
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 717c4a96733ce73e0800000000000000
+      internalID: -2053989737271343337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedicinalHerb_Harvested_16
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 46
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a3835af8eab7e890800000000000000
+      internalID: -7428763550529387607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedicinalHerb_Harvested_17
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 45
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f45509537423e97a0800000000000000
+      internalID: -6368597541632584369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedicinalHerb_Harvested_18
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 53
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4bccaa6fe87d2c40800000000000000
+      internalID: 5489176490516728654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedicinalHerb_Harvested_19
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 31
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90916aac32534ffe0800000000000000
+      internalID: -1156240776487364343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MedicinalHerb_Harvested_0: -8337516225965309480
+      MedicinalHerb_Harvested_1: 3377188327928167482
+      MedicinalHerb_Harvested_10: 2999883782120125402
+      MedicinalHerb_Harvested_11: 882654506769373709
+      MedicinalHerb_Harvested_12: -8727194734842035157
+      MedicinalHerb_Harvested_13: 8257743617585777194
+      MedicinalHerb_Harvested_14: -8539605093851540412
+      MedicinalHerb_Harvested_15: -2053989737271343337
+      MedicinalHerb_Harvested_16: -7428763550529387607
+      MedicinalHerb_Harvested_17: -6368597541632584369
+      MedicinalHerb_Harvested_18: 5489176490516728654
+      MedicinalHerb_Harvested_19: -1156240776487364343
+      MedicinalHerb_Harvested_2: -5465268183043842150
+      MedicinalHerb_Harvested_3: 5094325646351228938
+      MedicinalHerb_Harvested_4: -5824183268226617654
+      MedicinalHerb_Harvested_5: -122375847698893645
+      MedicinalHerb_Harvested_6: -601897179517792109
+      MedicinalHerb_Harvested_7: -7880229824827210515
+      MedicinalHerb_Harvested_8: 833596529841795683
+      MedicinalHerb_Harvested_9: -5696441564394874783
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

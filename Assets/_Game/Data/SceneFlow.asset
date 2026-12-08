@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1b29498b316d4ae4aa9d42960cf82493, type: 3}
+  m_Name: SceneFlow
+  m_EditorClassIdentifier: Assembly-CSharp::MineDemo.World.SceneFlowDefinition
+  mainMenuScene: Assets/Scenes/MainMenuScene.unity
+  hubScene: Assets/Scenes/HubScene.unity
+  huntScene: Assets/Scenes/HuntScene.unity
+  restaurantScene: Assets/Scenes/RestaurantScene.unity
+  homeScene: Assets/Scenes/HomeScene.unity

@@ -1,0 +1,502 @@
+fileFormatVersion: 2
+guid: 0f1e9c1a2916d594a9019cb9dd880a5e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 165471684161167342
+    second: Reunion_0
+  - first:
+      213: -6666857524111431306
+    second: Reunion_1
+  - first:
+      213: 5813425478500848856
+    second: Reunion_2
+  - first:
+      213: 8539466302781742712
+    second: Reunion_3
+  - first:
+      213: -854090068074154472
+    second: Reunion_4
+  - first:
+      213: 7878283696352167991
+    second: Reunion_5
+  - first:
+      213: 9135817970731633656
+    second: Reunion_6
+  - first:
+      213: -3456135426141763258
+    second: Reunion_7
+  - first:
+      213: -2005985667858482271
+    second: Reunion_8
+  - first:
+      213: 3772519515396693486
+    second: Reunion_9
+  - first:
+      213: -5327515763321421216
+    second: Reunion_10
+  - first:
+      213: -2454929597984071713
+    second: Reunion_11
+  - first:
+      213: -916621327682381885
+    second: Reunion_12
+  - first:
+      213: -906086843115466816
+    second: Reunion_13
+  - first:
+      213: 6811928334951484757
+    second: Reunion_14
+  - first:
+      213: 4702753112232974657
+    second: Reunion_Right_00
+  - first:
+      213: 5447878960723767005
+    second: Reunion_Right_01
+  - first:
+      213: -7946724555463486887
+    second: Reunion_Right_02
+  - first:
+      213: -864433877768420325
+    second: Reunion_Right_03
+  - first:
+      213: 1879771637154259510
+    second: Reunion_Right_04
+  - first:
+      213: 2252214923812315560
+    second: Reunion_Right_05
+  - first:
+      213: -4241524239269464408
+    second: Reunion_Right_06
+  - first:
+      213: 5381486974993693621
+    second: Reunion_Right_07
+  - first:
+      213: 6247368009240901018
+    second: Reunion_Right_08
+  - first:
+      213: -2338334947417751975
+    second: Reunion_Right_09
+  - first:
+      213: -421493300708846344
+    second: Reunion_Right_10
+  - first:
+      213: 5196311589986109169
+    second: Reunion_Right_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Reunion_Right_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 96
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14952011a09834140800000000000000
+      internalID: 4702753112232974657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_Right_01
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 128
+        width: 96
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddea349fc01ca9b40800000000000000
+      internalID: 5447878960723767005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_Right_02
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 96
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95299bfce1097b190800000000000000
+      internalID: -7946724555463486887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_Right_03
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 128
+        width: 96
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b14ccc7d7f9e004f0800000000000000
+      internalID: -864433877768420325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_Right_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 96
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6322f63385a461a10800000000000000
+      internalID: 1879771637154259510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_Right_05
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 64
+        width: 96
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a1aaab5a89714f10800000000000000
+      internalID: 2252214923812315560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_Right_06
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 96
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a6722c4d241325c0800000000000000
+      internalID: -4241524239269464408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_Right_07
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 64
+        width: 96
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bbf3e334e1eeaa40800000000000000
+      internalID: 5381486974993693621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_Right_08
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 96
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9571fbba1c13b650800000000000000
+      internalID: 6247368009240901018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_Right_09
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 96
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95e784d11c09c8fd0800000000000000
+      internalID: -2338334947417751975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_Right_10
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 96
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f4da00831e862af0800000000000000
+      internalID: -421493300708846344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Reunion_Right_11
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 96
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f60e5f1cd10d1840800000000000000
+      internalID: 5196311589986109169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Reunion_0: 165471684161167342
+      Reunion_1: -6666857524111431306
+      Reunion_10: -5327515763321421216
+      Reunion_11: -2454929597984071713
+      Reunion_12: -916621327682381885
+      Reunion_13: -906086843115466816
+      Reunion_14: 6811928334951484757
+      Reunion_2: 5813425478500848856
+      Reunion_3: 8539466302781742712
+      Reunion_4: -854090068074154472
+      Reunion_5: 7878283696352167991
+      Reunion_6: 9135817970731633656
+      Reunion_7: -3456135426141763258
+      Reunion_8: -2005985667858482271
+      Reunion_9: 3772519515396693486
+      Reunion_Right_00: 4702753112232974657
+      Reunion_Right_01: 5447878960723767005
+      Reunion_Right_02: -7946724555463486887
+      Reunion_Right_03: -864433877768420325
+      Reunion_Right_04: 1879771637154259510
+      Reunion_Right_05: 2252214923812315560
+      Reunion_Right_06: -4241524239269464408
+      Reunion_Right_07: 5381486974993693621
+      Reunion_Right_08: 6247368009240901018
+      Reunion_Right_09: -2338334947417751975
+      Reunion_Right_10: -421493300708846344
+      Reunion_Right_11: 5196311589986109169
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

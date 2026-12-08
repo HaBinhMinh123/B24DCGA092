@@ -1,0 +1,438 @@
+fileFormatVersion: 2
+guid: 6603645bf2eb10b44ae1d75165630310
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 469715994473285448
+    second: ChildhoodArcheryDraw_0
+  - first:
+      213: -7081718116829892443
+    second: Draw_00_A_Body
+  - first:
+      213: 754506675873301426
+    second: Draw_00_B_Left
+  - first:
+      213: -904178033241200514
+    second: Draw_00_C_Right
+  - first:
+      213: -6251013383793113328
+    second: Draw_01_A_Body
+  - first:
+      213: -2952919413711516308
+    second: Draw_01_B_Left
+  - first:
+      213: -8248327256525736409
+    second: Draw_01_C_Right
+  - first:
+      213: 8901794604101357602
+    second: Draw_02_A_Body
+  - first:
+      213: 5537269017742098539
+    second: Draw_02_B_Left
+  - first:
+      213: 3421849617322321163
+    second: Draw_02_C_Right
+  - first:
+      213: 1647798730450885892
+    second: Draw_03_A_Body
+  - first:
+      213: 6660422825614522793
+    second: Draw_03_B_Left
+  - first:
+      213: 2801099917281523200
+    second: Draw_03_C_Right
+  - first:
+      213: 7250688309347683553
+    second: Draw_04_A_Body
+  - first:
+      213: -587158386683733779
+    second: Draw_04_B_Left
+  - first:
+      213: 2538915629813952713
+    second: Draw_04_C_Right
+  - first:
+      213: -7706789866398541699
+    second: Draw_05_A_Body
+  - first:
+      213: -48712601077696246
+    second: Draw_05_B_Left
+  - first:
+      213: 4002057530112989165
+    second: Draw_05_C_Right
+  - first:
+      213: 5377528416353786525
+    second: Draw_06_A_Body
+  - first:
+      213: 5095553087977737732
+    second: Draw_06_B_Left
+  - first:
+      213: -2510868323008391151
+    second: Draw_06_C_Right
+  - first:
+      213: 539566821304726533
+    second: Draw_07_A_Body
+  - first:
+      213: 1301417204107265165
+    second: Draw_07_B_Left
+  - first:
+      213: 1555283692480340389
+    second: Draw_07_C_Right
+  - first:
+      213: -5505061359863706339
+    second: Draw_00
+  - first:
+      213: -5424944813244564848
+    second: Draw_01
+  - first:
+      213: -4738528903657695437
+    second: Draw_02
+  - first:
+      213: 3236024172328113029
+    second: Draw_03
+  - first:
+      213: -2022641013109796539
+    second: Draw_04
+  - first:
+      213: -5279875816637737297
+    second: Draw_05
+  - first:
+      213: -4001317911760211686
+    second: Draw_06
+  - first:
+      213: -8339187694932745919
+    second: Draw_07
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Draw_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1222
+        width: 482
+        height: 407
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1d489a3cd71a93b0800000000000000
+      internalID: -5505061359863706339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Draw_01
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 1222
+        width: 482
+        height: 407
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09ab5785f69b6b4b0800000000000000
+      internalID: -5424944813244564848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Draw_02
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 814
+        width: 482
+        height: 407
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 337df83611d5d3eb0800000000000000
+      internalID: -4738528903657695437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Draw_03
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 814
+        width: 482
+        height: 407
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 583d13ce6daa8ec20800000000000000
+      internalID: 3236024172328113029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Draw_04
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 407
+        width: 482
+        height: 407
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 541547907b22ee3e0800000000000000
+      internalID: -2022641013109796539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Draw_05
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 407
+        width: 482
+        height: 407
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa6d1233bec1ab6b0800000000000000
+      internalID: -5279875816637737297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Draw_06
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 482
+        height: 407
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a11ff142f867878c0800000000000000
+      internalID: -4001317911760211686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Draw_07
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 0
+        width: 482
+        height: 407
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 141a93079f0454c80800000000000000
+      internalID: -8339187694932745919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ChildhoodArcheryDraw_0: 469715994473285448
+      Draw_00: -5505061359863706339
+      Draw_00_A_Body: -7081718116829892443
+      Draw_00_B_Left: 754506675873301426
+      Draw_00_C_Right: -904178033241200514
+      Draw_01: -5424944813244564848
+      Draw_01_A_Body: -6251013383793113328
+      Draw_01_B_Left: -2952919413711516308
+      Draw_01_C_Right: -8248327256525736409
+      Draw_02: -4738528903657695437
+      Draw_02_A_Body: 8901794604101357602
+      Draw_02_B_Left: 5537269017742098539
+      Draw_02_C_Right: 3421849617322321163
+      Draw_03: 3236024172328113029
+      Draw_03_A_Body: 1647798730450885892
+      Draw_03_B_Left: 6660422825614522793
+      Draw_03_C_Right: 2801099917281523200
+      Draw_04: -2022641013109796539
+      Draw_04_A_Body: 7250688309347683553
+      Draw_04_B_Left: -587158386683733779
+      Draw_04_C_Right: 2538915629813952713
+      Draw_05: -5279875816637737297
+      Draw_05_A_Body: -7706789866398541699
+      Draw_05_B_Left: -48712601077696246
+      Draw_05_C_Right: 4002057530112989165
+      Draw_06: -4001317911760211686
+      Draw_06_A_Body: 5377528416353786525
+      Draw_06_B_Left: 5095553087977737732
+      Draw_06_C_Right: -2510868323008391151
+      Draw_07: -8339187694932745919
+      Draw_07_A_Body: 539566821304726533
+      Draw_07_B_Left: 1301417204107265165
+      Draw_07_C_Right: 1555283692480340389
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf6a5380944eb8f4a89a1d9e1fdeda7a, type: 3}
+  m_Name: Quest_q_ba_lan_rabbit
+  m_EditorClassIdentifier: Assembly-CSharp::MineDemo.Quests.QuestDefinition
+  id: q_ba_lan_rabbit
+  title: "Th\u1ECBt th\u1ECF cho b\xE0 Lan"
+  description: "B\xE0 Lan mu\u1ED1n n\u1EA5u m\u1ED9t n\u1ED3i ch\xE1o th\u1ECF cho
+    c\u1EA3 nh\xE0 m\xE0 kh\xF4ng c\xF2n s\u1EE9c v\xE0o r\u1EEBng."
+  giverId: ba_lan
+  kind: 0
+  item: {fileID: 11400000, guid: 6a0fa8432fed7614cb22a6899048f03e, type: 2}
+  amount: 3
+  rewardCoins: 60
+  rewardXp: 25
+  thanks: "Th\u01A1m qu\xE1! C\u1EA3m \u01A1n ch\xE1u, t\u1ED1i nay c\u1EA3 nh\xE0
+    c\xF3 ch\xE1o n\xF3ng r\u1ED3i."
+  fromDay: 1

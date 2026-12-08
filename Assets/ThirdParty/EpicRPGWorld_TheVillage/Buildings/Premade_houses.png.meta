@@ -1,0 +1,386 @@
+fileFormatVersion: 2
+guid: dad4fb5050ef2dc4f99e84f44296b80b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6177019641583724989
+    second: Premade_houses_0
+  - first:
+      213: -6067568933967561194
+    second: Premade_houses_1
+  - first:
+      213: 2629354962913263403
+    second: Premade_houses_2
+  - first:
+      213: 8656514440370523283
+    second: Premade_houses_3
+  - first:
+      213: 6796128668056179763
+    second: Premade_houses_4
+  - first:
+      213: 7338210741431160169
+    second: Premade_houses_5
+  - first:
+      213: -9108707085110092218
+    second: Premade_houses_6
+  - first:
+      213: 1538760729185553462
+    second: Premade_houses_7
+  - first:
+      213: -3810233225731445716
+    second: Premade_houses_8
+  - first:
+      213: 7857110542730081637
+    second: Premade_houses_9
+  - first:
+      213: -649469156997149099
+    second: Premade_houses_10
+  - first:
+      213: 2381271117565536338
+    second: Premade_houses_11
+  - first:
+      213: -7580921417235010847
+    second: Premade_houses_12
+  - first:
+      213: 4734794980061753680
+    second: Premade_houses_13
+  - first:
+      213: 2874367421922331094
+    second: Premade_houses_14
+  - first:
+      213: 9140106840288143334
+    second: Premade_houses_15
+  - first:
+      213: 277521306085470838
+    second: Premade_houses_16
+  - first:
+      213: -837355168591869588
+    second: Premade_houses_17
+  - first:
+      213: 7957273076301229271
+    second: Premade_houses_18
+  - first:
+      213: -3726843452434841378
+    second: Premade_houses_19
+  - first:
+      213: -2656454734519867768
+    second: Premade_houses_20
+  - first:
+      213: 657397060074579059
+    second: Premade_houses_21
+  - first:
+      213: 5096608302298446836
+    second: Premade_houses_22
+  - first:
+      213: 984752644206373470
+    second: Premade_houses_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Storage_Barn
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 1600
+        width: 416
+        height: 406
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b7125ac2a9925243813f7738009d547
+      internalID: -1928397283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: House_BlueGable
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 1642
+        width: 374
+        height: 382
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3b01c0ef3593bc42878ae6d48961618
+      internalID: -251144299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: House_GreenManor
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 1651
+        width: 437
+        height: 361
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f561d8c3e44a2d499af7ab8ab124734
+      internalID: -851225760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: House_SmallRed
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 1674
+        width: 174
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1481b86f7beb8a34986f6e9d307cdf20
+      internalID: -1139152388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: House_Thatch
+      rect:
+        serializedVersion: 2
+        x: 1794
+        y: 1386
+        width: 188
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 494a77d975054994db04b4e9f69a0cf1
+      internalID: 1497115501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: House_PurpleHall
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 1637
+        width: 396
+        height: 379
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38c493af444405e44a245da27059e0ed
+      internalID: 1465787712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Market_Pavilion
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 920
+        width: 320
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9a8c809df65ece459e6d9902ea33e02
+      internalID: -1741617535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Butcher_Canopy
+      rect:
+        serializedVersion: 2
+        x: 1826
+        y: 600
+        width: 188
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecef5d4bca648b649a9b88024cadd7d6
+      internalID: 1727650619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 28a76b9d6b3720242a25aeb1404d6e3e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Butcher_Canopy: 1727650619
+      House_BlueGable: -251144299
+      House_GreenManor: -851225760
+      House_PurpleHall: 1465787712
+      House_SmallRed: -1139152388
+      House_Thatch: 1497115501
+      Market_Pavilion: -1741617535
+      Storage_Barn: -1928397283
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

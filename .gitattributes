@@ -1,0 +1,90 @@
+# ============================================================
+# Unity line endings + Smart Merge (UnityYAMLMerge)
+# "text=auto" = Git auto-detects binary files, so binary .asset files are never altered.
+# ============================================================
+* text=auto
+
+# --- Code / text ---
+*.cs        text diff=csharp
+*.shader    text
+*.hlsl      text
+*.cginc     text
+*.compute   text
+*.asmdef    text
+*.asmref    text
+*.json      text
+*.md        text
+*.txt       text
+*.xml       text
+*.uss       text
+*.uxml      text
+*.inputactions text
+*.ps1       text eol=crlf
+*.py        text
+*.csv       text
+
+# --- Unity YAML (Force Text). LF in working tree, Smart Merge driver ---
+*.unity               text=auto eol=lf merge=unityyamlmerge
+*.prefab              text=auto eol=lf merge=unityyamlmerge
+*.asset               text=auto eol=lf merge=unityyamlmerge
+*.mat                 text=auto eol=lf merge=unityyamlmerge
+*.anim                text=auto eol=lf merge=unityyamlmerge
+*.controller          text=auto eol=lf merge=unityyamlmerge
+*.overrideController  text=auto eol=lf merge=unityyamlmerge
+*.mask                text=auto eol=lf merge=unityyamlmerge
+*.physicsMaterial2D   text=auto eol=lf merge=unityyamlmerge
+*.spriteatlas         text=auto eol=lf merge=unityyamlmerge
+*.spriteatlasv2       text=auto eol=lf merge=unityyamlmerge
+*.playable            text=auto eol=lf merge=unityyamlmerge
+*.signal              text=auto eol=lf merge=unityyamlmerge
+*.lighting            text=auto eol=lf merge=unityyamlmerge
+*.preset              text=auto eol=lf merge=unityyamlmerge
+*.brush               text=auto eol=lf merge=unityyamlmerge
+*.flare               text=auto eol=lf merge=unityyamlmerge
+*.giparams            text=auto eol=lf merge=unityyamlmerge
+*.guiskin             text=auto eol=lf merge=unityyamlmerge
+*.renderTexture       text=auto eol=lf merge=unityyamlmerge
+*.shadervariants      text=auto eol=lf merge=unityyamlmerge
+*.terrainlayer        text=auto eol=lf merge=unityyamlmerge
+*.meta                text=auto eol=lf merge=unityyamlmerge
+
+# --- Binary ---
+*.png     binary
+*.jpg     binary
+*.jpeg    binary
+*.gif     binary
+*.psd     binary
+*.psb     binary
+*.ase     binary
+*.aseprite binary
+*.tga     binary
+*.tif     binary
+*.tiff    binary
+*.exr     binary
+*.hdr     binary
+*.bmp     binary
+*.ico     binary
+*.svg     binary
+*.ttf     binary
+*.otf     binary
+*.wav     binary
+*.mp3     binary
+*.ogg     binary
+*.aif     binary
+*.aiff    binary
+*.fbx     binary
+*.obj     binary
+*.blend   binary
+*.dll     binary
+*.so      binary
+*.a       binary
+*.zip     binary
+*.7z      binary
+*.rar     binary
+*.mp4     binary
+*.mov     binary
+*.webm    binary
+*.pdf     binary
+*.xlsx    binary
+*.docx    binary
+*.bytes   binary

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c6b70b671c01dd4fbce729da8ba3a39, type: 3}
+  m_Name: Recipe_beer
+  m_EditorClassIdentifier: Assembly-CSharp::MineDemo.Restaurant.RecipeDefinition
+  id: beer
+  displayName: Bia
+  dish: {fileID: 21300000, guid: 193936caa4a105d43825531596440f6c, type: 3}
+  ingredients: []
+  cookSeconds: 1
+  price: 20
+  drink: 1
+  minimumLevel: 1
+  serveXp: 0
+  servingWeight: 0.4

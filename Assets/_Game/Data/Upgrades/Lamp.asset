@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 722dec99560814b4aba40b0865d7b6e5, type: 3}
+  m_Name: Lamp
+  m_EditorClassIdentifier: Assembly-CSharp::MineDemo.Progression.UpgradeDefinition
+  kind: 2
+  displayName: LAMP
+  icon: {fileID: 21300000, guid: 911b17a5d13665945a26416c701e4842, type: 3}
+  appearances:
+  - fromUpgradeLevel: 1
+    tierName: "\u0110\xE8n C\u0169 I"
+    icon: {fileID: 21300000, guid: 911b17a5d13665945a26416c701e4842, type: 3}
+  - fromUpgradeLevel: 2
+    tierName: "\u0110\xE8n M\u1ECF II"
+    icon: {fileID: 21300000, guid: 3012d21f3accf3a47a1304d5230caabf, type: 3}
+  - fromUpgradeLevel: 3
+    tierName: "\u0110\xE8n M\u1EA1nh III"
+    icon: {fileID: 21300000, guid: c09d8e225964464418ed56b82521cef2, type: 3}
+  levelValues: 0100000002000000030000000400000005000000
+  miningSpeedMultipliers:
+  - 1
+  - 1.15
+  - 1.3
+  - 1.5
+  - 1.75
+  costs:
+  - coins: 100
+    resources:
+    - resource: {fileID: 11400000, guid: 4037fde0f825e4948af247ef7ecbc664, type: 2}
+      quantity: 3
+  - coins: 220
+    resources:
+    - resource: {fileID: 11400000, guid: cbb4f6f335718334fa7d8e4e4f058db3, type: 2}
+      quantity: 3
+  - coins: 450
+    resources:
+    - resource: {fileID: 11400000, guid: 4221522ce82786742b745339ac701e84, type: 2}
+      quantity: 3
+  - coins: 800
+    resources:
+    - resource: {fileID: 11400000, guid: aebf9986d18a076488b3dce328ff4002, type: 2}
+      quantity: 3
+  lampLighting: {fileID: 11400000, guid: 172d445fb5f12be4f9e1cc5f2757b542, type: 2}

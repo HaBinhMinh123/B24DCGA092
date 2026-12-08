@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceaeae53a36d210469e33d6b0daea907, type: 3}
+  m_Name: FeedbackUI
+  m_EditorClassIdentifier: Assembly-CSharp::MineDemo.UI.FeedbackUILibrary
+  butcherDial: {fileID: 2530078071601441361, guid: 01b91cd2731eb4e42a2fa7a4adc38a75, type: 3}
+  harvestProgress: {fileID: 717809455007595861, guid: 8e47ea61e7bcb514981ce49140de3451, type: 3}
+  itemReceived: {fileID: 6929040525108190645, guid: b892d8834dc7c884b8f6e74621e6a77c, type: 3}
+  beerPour: {fileID: 2675105127160435602, guid: d452ee95c7eeef4498b21507febf83a7, type: 3}
+  prohibited: {fileID: 9087556958897078886, guid: bfa8f1a2fbf384647a446558dea05a93, type: 3}
+  sleepConfirmation: {fileID: 8348421806718999574, guid: b4a18b05069a2ec42b5c1e110fd4dbf4, type: 3}
+  settings: {fileID: 522474181114828452, guid: af1c1cad00f143849ad9c865e349ecd2, type: 3}
+  buyShop: {fileID: 393081168911168682, guid: e85a2d9dde30e07459823a5ea3525c8c, type: 3}
+  sellShop: {fileID: 1077141486998089023, guid: e582aa7f5da0711468de18036c2f8350, type: 3}
+  equipmentUpgrade: {fileID: 7179742186590817399, guid: b2ab807ee27eb0d4c94c17f848582568, type: 3}
+  backpack: {fileID: 2681609980572850514, guid: 430d142ea4cb6e54b91594c8d4da6b7e, type: 3}
+  warehouse: {fileID: 3888125786719428312, guid: c3ab0e1fa4ac37c45a315cba83f93218, type: 3}
+  itemInfo: {fileID: 163296741146779578, guid: 84999dee39b63844fb82a4b8c3ab09c1, type: 3}
+  dialogue: {fileID: 4535360696362556694, guid: 1c3f3234b27145943a61323e9f4d4321, type: 3}
+  contextPrompt: {fileID: 3841655302580775268, guid: 8e4dba4dbb5081a45809c039983ca277, type: 3}
+  bowRepair: {fileID: 8892451774025657623, guid: 9a4f5e76467e1a748b996bef65d26f1a, type: 3}
+  itemDetails: {fileID: 3628955008814844555, guid: 4bc3eddaff1bbc240915a052089d7328, type: 3}
+  timeSkip: {fileID: 8429867182261378719, guid: 017930d15d52a564585d3db0f23a90c8, type: 3}
+  journal: {fileID: 2633238772582407223, guid: fd8c5f091e7c321448bc23727972092b, type: 3}
+  jadeGift: {fileID: 4662216181287089436, guid: 445deece3946a7d49a587c7d4c7f43d6, type: 3}
+  jadeIcon: {fileID: 21300000, guid: 2f197bc2cfc24dc4bb18039479d26454, type: 3}
+  letterIcon: {fileID: 21300000, guid: 50a0f6f081eafb045b41b14e13bd596f, type: 3}
+  routeNotesIcon: {fileID: 21300000, guid: b3bbd501c167c5c4c866beb34cb85608, type: 3}
+  recipeUnlocked: {fileID: 8305649889331064207, guid: 2b0b7c5d59c0f0442be638cec309ff97, type: 3}
+  grandmother: {fileID: 5622064842881046985, guid: d4655e15f2948954781a30cf2c9ac9b9, type: 3}
+  reunion: {fileID: 1348361492828516282, guid: 9daef781290af0646b8dc77ed39a24f9, type: 3}
+  whiteDog: {fileID: 6511820338694072909, guid: 3714c89ee855bea4d87027f758ea4b05, type: 3}
+  healWhiteDog: {fileID: 3345659690884842305, guid: cb78d359d6eda2048a1cea4765fc7973, type: 3}
+  pixelRegular: {fileID: 11400000, guid: ade771afc8554dd4c8dfac01456e6462, type: 2}
+  pixelStrong: {fileID: 11400000, guid: 4739fd9140f0f4247a8f1231fba87f64, type: 2}
+  pixelLegacy: {fileID: 12800000, guid: 7590ee5f8710d4840b20e826b7792007, type: 2}
+  pixelLegacyStrong: {fileID: 12800000, guid: 0417e5aec30e929459b8c4a187f8a5f5, type: 2}

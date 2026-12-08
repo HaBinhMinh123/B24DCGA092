@@ -1,0 +1,650 @@
+fileFormatVersion: 2
+guid: 0140519111a796447acf65d9dcdd28f5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1202529341854423523
+    second: PropsAtlas_0
+  - first:
+      213: -2918205974396444504
+    second: PropsAtlas_1
+  - first:
+      213: 1602025842883226082
+    second: PropsAtlas_2
+  - first:
+      213: -9063242331344514669
+    second: PropsAtlas_3
+  - first:
+      213: -6799432768748614811
+    second: PropsAtlas_4
+  - first:
+      213: -2017972929552762312
+    second: PropsAtlas_5
+  - first:
+      213: -8927342181370769444
+    second: PropsAtlas_6
+  - first:
+      213: -424167389542055017
+    second: PropsAtlas_7
+  - first:
+      213: 2616788860609695451
+    second: PropsAtlas_8
+  - first:
+      213: -2605635196554186973
+    second: PropsAtlas_9
+  - first:
+      213: 2497719458911123850
+    second: PropsAtlas_10
+  - first:
+      213: 54459468881291815
+    second: PropsAtlas_11
+  - first:
+      213: 3220749938324360917
+    second: PropsAtlas_12
+  - first:
+      213: -3279889117890614674
+    second: PropsAtlas_13
+  - first:
+      213: 885873724839477302
+    second: PropsAtlas_14
+  - first:
+      213: -4948448914874496015
+    second: PropsAtlas_15
+  - first:
+      213: -7020754462760340148
+    second: PropsAtlas_16
+  - first:
+      213: -8160457577283548151
+    second: PropsAtlas_17
+  - first:
+      213: -344269302939260292
+    second: PropsAtlas_18
+  - first:
+      213: 522447047577056965
+    second: PropsAtlas_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PropsAtlas_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 86
+        width: 759
+        height: 989
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1668c25fe1cf4fe0800000000000000
+      internalID: -1202529341854423523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PropsAtlas_1
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 534
+        width: 395
+        height: 516
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a06daaa0237087d0800000000000000
+      internalID: -2918205974396444504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PropsAtlas_2
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 1020
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e9ec06240a8b3610800000000000000
+      internalID: 1602025842883226082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PropsAtlas_3
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 1024
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3915de66e15e83280800000000000000
+      internalID: -9063242331344514669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PropsAtlas_4
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 1016
+        width: 88
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56b8698fbef83a1a0800000000000000
+      internalID: -6799432768748614811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PropsAtlas_5
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 1004
+        width: 104
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83a37afef48bef3e0800000000000000
+      internalID: -2017972929552762312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PropsAtlas_6
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 984
+        width: 37
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdfc80bc595bb1480800000000000000
+      internalID: -8927342181370769444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PropsAtlas_7
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 635
+        width: 320
+        height: 334
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7938a0da10e0d1af0800000000000000
+      internalID: -424167389542055017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PropsAtlas_8
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 651
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bde07d8ba93b05420800000000000000
+      internalID: 2616788860609695451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PropsAtlas_9
+      rect:
+        serializedVersion: 2
+        x: 1412
+        y: 630
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32fe12f089ce6dbd0800000000000000
+      internalID: -2605635196554186973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PropsAtlas_10
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 585
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a897af84d9ea9a220800000000000000
+      internalID: 2497719458911123850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PropsAtlas_11
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 586
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72a6351399a71c000800000000000000
+      internalID: 54459468881291815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PropsAtlas_12
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 319
+        width: 253
+        height: 298
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5de4f20310762bc20800000000000000
+      internalID: 3220749938324360917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PropsAtlas_13
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 246
+        width: 367
+        height: 289
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6ae571993e7b72d0800000000000000
+      internalID: -3279889117890614674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PropsAtlas_14
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 343
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 630c8ec85714b4c00800000000000000
+      internalID: 885873724839477302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PropsAtlas_15
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 50
+        width: 255
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fb0dbf0ee3935bb0800000000000000
+      internalID: -4948448914874496015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PropsAtlas_16
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 61
+        width: 189
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c457eef7305419e90800000000000000
+      internalID: -7020754462760340148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PropsAtlas_17
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 46
+        width: 277
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90c8e55c11b30ce80800000000000000
+      internalID: -8160457577283548151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PropsAtlas_18
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 136
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7aeb3b94e8e83bf0800000000000000
+      internalID: -344269302939260292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PropsAtlas_19
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 0
+        width: 313
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c638cc52da104700800000000000000
+      internalID: 522447047577056965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PropsAtlas_0: -1202529341854423523
+      PropsAtlas_1: -2918205974396444504
+      PropsAtlas_10: 2497719458911123850
+      PropsAtlas_11: 54459468881291815
+      PropsAtlas_12: 3220749938324360917
+      PropsAtlas_13: -3279889117890614674
+      PropsAtlas_14: 885873724839477302
+      PropsAtlas_15: -4948448914874496015
+      PropsAtlas_16: -7020754462760340148
+      PropsAtlas_17: -8160457577283548151
+      PropsAtlas_18: -344269302939260292
+      PropsAtlas_19: 522447047577056965
+      PropsAtlas_2: 1602025842883226082
+      PropsAtlas_3: -9063242331344514669
+      PropsAtlas_4: -6799432768748614811
+      PropsAtlas_5: -2017972929552762312
+      PropsAtlas_6: -8927342181370769444
+      PropsAtlas_7: -424167389542055017
+      PropsAtlas_8: 2616788860609695451
+      PropsAtlas_9: -2605635196554186973
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

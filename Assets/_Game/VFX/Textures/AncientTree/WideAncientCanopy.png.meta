@@ -1,0 +1,910 @@
+fileFormatVersion: 2
+guid: b26434666fe13824ea7457132613ed3f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6687424799849689893
+    second: WideAncientCanopy_0
+  - first:
+      213: 1810825993676425851
+    second: WideAncientCanopy_1
+  - first:
+      213: -7956624140574322392
+    second: WideAncientCanopy_2
+  - first:
+      213: 6150939433826267975
+    second: WideAncientCanopy_3
+  - first:
+      213: -2549513536292123891
+    second: WideAncientCanopy_4
+  - first:
+      213: 3328495940276331778
+    second: WideAncientCanopy_5
+  - first:
+      213: 7295844051040282799
+    second: WideAncientCanopy_6
+  - first:
+      213: 5950432476332754739
+    second: WideAncientCanopy_7
+  - first:
+      213: -6841752419950188458
+    second: WideAncientCanopy_8
+  - first:
+      213: 5814378184742569597
+    second: WideAncientCanopy_9
+  - first:
+      213: 3030712166306153364
+    second: WideAncientCanopy_10
+  - first:
+      213: -5414755980487278777
+    second: WideAncientCanopy_11
+  - first:
+      213: -5193524055830355458
+    second: WideAncientCanopy_12
+  - first:
+      213: -4743627785169032943
+    second: WideAncientCanopy_13
+  - first:
+      213: -286250555782636516
+    second: WideAncientCanopy_14
+  - first:
+      213: -3506003154535279745
+    second: WideAncientCanopy_15
+  - first:
+      213: 3974148422294676387
+    second: WideAncientCanopy_16
+  - first:
+      213: 1437963886740002247
+    second: WideAncientCanopy_17
+  - first:
+      213: -1068101034659023066
+    second: WideAncientCanopy_18
+  - first:
+      213: 6263315011491665883
+    second: WideAncientCanopy_19
+  - first:
+      213: 7416604403392310346
+    second: WideAncientCanopy_20
+  - first:
+      213: 4961545827308074157
+    second: WideAncientCanopy_21
+  - first:
+      213: 627420326997576521
+    second: WideAncientCanopy_22
+  - first:
+      213: -2461036862836101421
+    second: WideAncientCanopy_23
+  - first:
+      213: -5663483590378638855
+    second: WideAncientCanopy_24
+  - first:
+      213: 3282924136866341339
+    second: WideAncientCanopy_25
+  - first:
+      213: -1463994704982557503
+    second: WideAncientCanopy_26
+  - first:
+      213: -6704392942767929767
+    second: WideAncientCanopy_27
+  - first:
+      213: -3040647499477267301
+    second: WideAncientCanopy_28
+  - first:
+      213: 8133012859254707170
+    second: WideAncientCanopy_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.49899143, y: 0.079445146}
+  spritePixelsToUnits: 96.05
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WideAncientCanopy_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 13
+        width: 1964
+        height: 772
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdc42d6739e7133a0800000000000000
+      internalID: -6687424799849689893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WideAncientCanopy_1
+      rect:
+        serializedVersion: 2
+        x: 1394
+        y: 743
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7a8027a5a8512910800000000000000
+      internalID: 1810825993676425851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WideAncientCanopy_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 495
+        width: 5
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82115c90084649190800000000000000
+      internalID: -7956624140574322392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WideAncientCanopy_3
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 45
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 743382473d68c5550800000000000000
+      internalID: 6150939433826267975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WideAncientCanopy_4
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 43
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0b024752fe4e9cd0800000000000000
+      internalID: -2549513536292123891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WideAncientCanopy_5
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 45
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 205208c2c61313e20800000000000000
+      internalID: 3328495940276331778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WideAncientCanopy_6
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 43
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa827e6628b004560800000000000000
+      internalID: 7295844051040282799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WideAncientCanopy_7
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 45
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33703cb7fce249250800000000000000
+      internalID: 5950432476332754739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WideAncientCanopy_8
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 47
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65823b75c663d01a0800000000000000
+      internalID: -6841752419950188458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WideAncientCanopy_9
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 45
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d768c533722d0b050800000000000000
+      internalID: 5814378184742569597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WideAncientCanopy_10
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 45
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 493022968a04f0a20800000000000000
+      internalID: 3030712166306153364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WideAncientCanopy_11
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 47
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74f32a5df1cead4b0800000000000000
+      internalID: -5414755980487278777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WideAncientCanopy_12
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 45
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef129cf3365ece7b0800000000000000
+      internalID: -5193524055830355458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WideAncientCanopy_13
+      rect:
+        serializedVersion: 2
+        x: 1870
+        y: 52
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 119a35689af3b2eb0800000000000000
+      internalID: -4743627785169032943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WideAncientCanopy_14
+      rect:
+        serializedVersion: 2
+        x: 1880
+        y: 45
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1c51d9d2a8070cf0800000000000000
+      internalID: -286250555782636516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WideAncientCanopy_15
+      rect:
+        serializedVersion: 2
+        x: 1881
+        y: 45
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f739680e4bc285fc0800000000000000
+      internalID: -3506003154535279745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WideAncientCanopy_16
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 29
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a3ad832fe2072730800000000000000
+      internalID: 3974148422294676387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WideAncientCanopy_17
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 35
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c55afc498ca4f310800000000000000
+      internalID: 1437963886740002247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WideAncientCanopy_18
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 35
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 627fbec94c75d21f0800000000000000
+      internalID: -1068101034659023066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WideAncientCanopy_19
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 27
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd7155881d3cbe650800000000000000
+      internalID: 6263315011491665883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WideAncientCanopy_20
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 33
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4cebc7f8621de660800000000000000
+      internalID: 7416604403392310346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WideAncientCanopy_21
+      rect:
+        serializedVersion: 2
+        x: 1902
+        y: 43
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da4f48d74a3fad440800000000000000
+      internalID: 4961545827308074157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WideAncientCanopy_22
+      rect:
+        serializedVersion: 2
+        x: 1949
+        y: 31
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94bcc83967b05b800800000000000000
+      internalID: 627420326997576521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WideAncientCanopy_23
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 33
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3de238b2304a8ddd0800000000000000
+      internalID: -2461036862836101421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WideAncientCanopy_24
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 33
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f13a345ea34761b0800000000000000
+      internalID: -5663483590378638855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WideAncientCanopy_25
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 25
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd1697adb1a4f8d20800000000000000
+      internalID: 3282924136866341339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WideAncientCanopy_26
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 31
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cc36788298deabe0800000000000000
+      internalID: -1463994704982557503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WideAncientCanopy_27
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 14
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9568ea3d32635f2a0800000000000000
+      internalID: -6704392942767929767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WideAncientCanopy_28
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 25
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9c4a7295337dc5d0800000000000000
+      internalID: -3040647499477267301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WideAncientCanopy_29
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 33
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e39f8dda144ed070800000000000000
+      internalID: 8133012859254707170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      WideAncientCanopy_0: -6687424799849689893
+      WideAncientCanopy_1: 1810825993676425851
+      WideAncientCanopy_10: 3030712166306153364
+      WideAncientCanopy_11: -5414755980487278777
+      WideAncientCanopy_12: -5193524055830355458
+      WideAncientCanopy_13: -4743627785169032943
+      WideAncientCanopy_14: -286250555782636516
+      WideAncientCanopy_15: -3506003154535279745
+      WideAncientCanopy_16: 3974148422294676387
+      WideAncientCanopy_17: 1437963886740002247
+      WideAncientCanopy_18: -1068101034659023066
+      WideAncientCanopy_19: 6263315011491665883
+      WideAncientCanopy_2: -7956624140574322392
+      WideAncientCanopy_20: 7416604403392310346
+      WideAncientCanopy_21: 4961545827308074157
+      WideAncientCanopy_22: 627420326997576521
+      WideAncientCanopy_23: -2461036862836101421
+      WideAncientCanopy_24: -5663483590378638855
+      WideAncientCanopy_25: 3282924136866341339
+      WideAncientCanopy_26: -1463994704982557503
+      WideAncientCanopy_27: -6704392942767929767
+      WideAncientCanopy_28: -3040647499477267301
+      WideAncientCanopy_29: 8133012859254707170
+      WideAncientCanopy_3: 6150939433826267975
+      WideAncientCanopy_4: -2549513536292123891
+      WideAncientCanopy_5: 3328495940276331778
+      WideAncientCanopy_6: 7295844051040282799
+      WideAncientCanopy_7: 5950432476332754739
+      WideAncientCanopy_8: -6841752419950188458
+      WideAncientCanopy_9: 5814378184742569597
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

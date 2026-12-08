@@ -1,0 +1,760 @@
+{
+    "items": [
+        {
+            "id": "forest_greens_soup",
+            "kind": "Food",
+            "target": "Recipe_forest_greens_soup.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native64/forest_greens_soup.png",
+            "guid": "cd11397c5e8aa984c913d8bf3ed3a637",
+            "fileId": 21300000,
+            "size": 64
+        },
+        {
+            "id": "forest_greens_soup",
+            "kind": "Food",
+            "target": "Recipe_forest_greens_soup.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native32/forest_greens_soup.png",
+            "guid": "f7b141aeb9489e847b7de60183196ea7",
+            "fileId": 21300000,
+            "size": 32
+        },
+        {
+            "id": "forest_greens_soup",
+            "kind": "Food",
+            "target": "Recipe_forest_greens_soup.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native16/forest_greens_soup.png",
+            "guid": "848523da749bf28489b1b1cbd84e3021",
+            "fileId": 21300000,
+            "size": 16
+        },
+        {
+            "id": "sauteed_common_mushroom",
+            "kind": "Food",
+            "target": "Recipe_sauteed_common_mushroom.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native64/sauteed_common_mushroom.png",
+            "guid": "bb2d94350f674e74d9fc0b90fb2d0122",
+            "fileId": 21300000,
+            "size": 64
+        },
+        {
+            "id": "sauteed_common_mushroom",
+            "kind": "Food",
+            "target": "Recipe_sauteed_common_mushroom.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native32/sauteed_common_mushroom.png",
+            "guid": "1b13d07c8d5c36b4d8518ae5efb0d49b",
+            "fileId": 21300000,
+            "size": 32
+        },
+        {
+            "id": "sauteed_common_mushroom",
+            "kind": "Food",
+            "target": "Recipe_sauteed_common_mushroom.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native16/sauteed_common_mushroom.png",
+            "guid": "34abc2fb3409d7e47a458bc28dbca709",
+            "fileId": 21300000,
+            "size": 16
+        },
+        {
+            "id": "forest_egg_greens",
+            "kind": "Food",
+            "target": "Recipe_forest_egg_greens.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native64/forest_egg_greens.png",
+            "guid": "bb6713578bceb9f458b028d6e49c4a13",
+            "fileId": 21300000,
+            "size": 64
+        },
+        {
+            "id": "forest_egg_greens",
+            "kind": "Food",
+            "target": "Recipe_forest_egg_greens.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native32/forest_egg_greens.png",
+            "guid": "2eb57ecac98e5a74cbd7a9f8e21cb131",
+            "fileId": 21300000,
+            "size": 32
+        },
+        {
+            "id": "forest_egg_greens",
+            "kind": "Food",
+            "target": "Recipe_forest_egg_greens.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native16/forest_egg_greens.png",
+            "guid": "af674fbffd87c4d4fa6cc70fc83a2c0c",
+            "fileId": 21300000,
+            "size": 16
+        },
+        {
+            "id": "roasted_sparrow",
+            "kind": "Food",
+            "target": "Recipe_roasted_sparrow.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native64/roasted_sparrow.png",
+            "guid": "f787a5521546584438228f2ce8f89b98",
+            "fileId": 21300000,
+            "size": 64
+        },
+        {
+            "id": "roasted_sparrow",
+            "kind": "Food",
+            "target": "Recipe_roasted_sparrow.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native32/roasted_sparrow.png",
+            "guid": "a35a7416f2992bf45b93b2480312984b",
+            "fileId": 21300000,
+            "size": 32
+        },
+        {
+            "id": "roasted_sparrow",
+            "kind": "Food",
+            "target": "Recipe_roasted_sparrow.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native16/roasted_sparrow.png",
+            "guid": "708b29f031ad4d04f986f58a6f9a6577",
+            "fileId": 21300000,
+            "size": 16
+        },
+        {
+            "id": "mixed_forest_berries",
+            "kind": "Food",
+            "target": "Recipe_mixed_forest_berries.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native64/mixed_forest_berries.png",
+            "guid": "abfb970be23b36444abf1b1eb553b895",
+            "fileId": 21300000,
+            "size": 64
+        },
+        {
+            "id": "mixed_forest_berries",
+            "kind": "Food",
+            "target": "Recipe_mixed_forest_berries.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native32/mixed_forest_berries.png",
+            "guid": "8118f74109c6f0b44adafe557bf8cb48",
+            "fileId": 21300000,
+            "size": 32
+        },
+        {
+            "id": "mixed_forest_berries",
+            "kind": "Food",
+            "target": "Recipe_mixed_forest_berries.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native16/mixed_forest_berries.png",
+            "guid": "b8fc8898ccf95964d90ec24c88425475",
+            "fileId": 21300000,
+            "size": 16
+        },
+        {
+            "id": "venison_pan_seared",
+            "kind": "Food",
+            "target": "Recipe_venison_pan_seared.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native64/venison_pan_seared.png",
+            "guid": "cf09127721750c84c909c0c94a343f48",
+            "fileId": 21300000,
+            "size": 64
+        },
+        {
+            "id": "venison_pan_seared",
+            "kind": "Food",
+            "target": "Recipe_venison_pan_seared.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native32/venison_pan_seared.png",
+            "guid": "b4a9cbbefa7845e4da90afeb59df4233",
+            "fileId": 21300000,
+            "size": 32
+        },
+        {
+            "id": "venison_pan_seared",
+            "kind": "Food",
+            "target": "Recipe_venison_pan_seared.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native16/venison_pan_seared.png",
+            "guid": "6d92b34ddb7f40545994ee0ad22143a0",
+            "fileId": 21300000,
+            "size": 16
+        },
+        {
+            "id": "herb_roasted_boar",
+            "kind": "Food",
+            "target": "Recipe_herb_roasted_boar.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native64/herb_roasted_boar.png",
+            "guid": "9145fb71bf4d0bf4e851af1a10a75843",
+            "fileId": 21300000,
+            "size": 64
+        },
+        {
+            "id": "herb_roasted_boar",
+            "kind": "Food",
+            "target": "Recipe_herb_roasted_boar.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native32/herb_roasted_boar.png",
+            "guid": "6dc1a9ca91dcfe94d91331a51f30ef1f",
+            "fileId": 21300000,
+            "size": 32
+        },
+        {
+            "id": "herb_roasted_boar",
+            "kind": "Food",
+            "target": "Recipe_herb_roasted_boar.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native16/herb_roasted_boar.png",
+            "guid": "c3e2ce2643459ae46a4570de9381f188",
+            "fileId": 21300000,
+            "size": 16
+        },
+        {
+            "id": "venison_forest_mushroom",
+            "kind": "Food",
+            "target": "Recipe_venison_forest_mushroom.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native64/venison_forest_mushroom.png",
+            "guid": "10a2e786fbc715340a4c98a8b2344c14",
+            "fileId": 21300000,
+            "size": 64
+        },
+        {
+            "id": "venison_forest_mushroom",
+            "kind": "Food",
+            "target": "Recipe_venison_forest_mushroom.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native32/venison_forest_mushroom.png",
+            "guid": "d68a2d8e2e7dbb744972d369a8a5043b",
+            "fileId": 21300000,
+            "size": 32
+        },
+        {
+            "id": "venison_forest_mushroom",
+            "kind": "Food",
+            "target": "Recipe_venison_forest_mushroom.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native16/venison_forest_mushroom.png",
+            "guid": "a97d90c33619aa4418385ba4f1b2b712",
+            "fileId": 21300000,
+            "size": 16
+        },
+        {
+            "id": "seared_white_mushroom",
+            "kind": "Food",
+            "target": "Recipe_seared_white_mushroom.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native64/seared_white_mushroom.png",
+            "guid": "f11633d261762e64f9610369457129f6",
+            "fileId": 21300000,
+            "size": 64
+        },
+        {
+            "id": "seared_white_mushroom",
+            "kind": "Food",
+            "target": "Recipe_seared_white_mushroom.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native32/seared_white_mushroom.png",
+            "guid": "63999a9bf64e14343bc0891e756f2961",
+            "fileId": 21300000,
+            "size": 32
+        },
+        {
+            "id": "seared_white_mushroom",
+            "kind": "Food",
+            "target": "Recipe_seared_white_mushroom.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native16/seared_white_mushroom.png",
+            "guid": "96cda3dd68dd8ea46bffcb26fc117ed5",
+            "fileId": 21300000,
+            "size": 16
+        },
+        {
+            "id": "mint_chicken",
+            "kind": "Food",
+            "target": "Recipe_mint_chicken.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native64/mint_chicken.png",
+            "guid": "8e6e79407fb2e6448a71f40d6d524e59",
+            "fileId": 21300000,
+            "size": 64
+        },
+        {
+            "id": "mint_chicken",
+            "kind": "Food",
+            "target": "Recipe_mint_chicken.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native32/mint_chicken.png",
+            "guid": "d0dd8ddfe0c2b75448be5ff2e8d3d08c",
+            "fileId": 21300000,
+            "size": 32
+        },
+        {
+            "id": "mint_chicken",
+            "kind": "Food",
+            "target": "Recipe_mint_chicken.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native16/mint_chicken.png",
+            "guid": "d84e09eeef72c664a9e99eb346768990",
+            "fileId": 21300000,
+            "size": 16
+        },
+        {
+            "id": "berry_glazed_blue_jay",
+            "kind": "Food",
+            "target": "Recipe_berry_glazed_blue_jay.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native64/berry_glazed_blue_jay.png",
+            "guid": "228cb8ba65563814b966de0a3a5aaa1d",
+            "fileId": 21300000,
+            "size": 64
+        },
+        {
+            "id": "berry_glazed_blue_jay",
+            "kind": "Food",
+            "target": "Recipe_berry_glazed_blue_jay.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native32/berry_glazed_blue_jay.png",
+            "guid": "3fe253d9894917149acc03433877ffda",
+            "fileId": 21300000,
+            "size": 32
+        },
+        {
+            "id": "berry_glazed_blue_jay",
+            "kind": "Food",
+            "target": "Recipe_berry_glazed_blue_jay.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native16/berry_glazed_blue_jay.png",
+            "guid": "0e48e9918315f9248b7925afe3036992",
+            "fileId": 21300000,
+            "size": 16
+        },
+        {
+            "id": "premium_greens_salad",
+            "kind": "Food",
+            "target": "Recipe_premium_greens_salad.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native64/premium_greens_salad.png",
+            "guid": "385bcaafff085f74ca3b10d30c972da3",
+            "fileId": 21300000,
+            "size": 64
+        },
+        {
+            "id": "premium_greens_salad",
+            "kind": "Food",
+            "target": "Recipe_premium_greens_salad.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native32/premium_greens_salad.png",
+            "guid": "27ae7767f2a8b394baed0566773b83cc",
+            "fileId": 21300000,
+            "size": 32
+        },
+        {
+            "id": "premium_greens_salad",
+            "kind": "Food",
+            "target": "Recipe_premium_greens_salad.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native16/premium_greens_salad.png",
+            "guid": "28cfc4d45c4e16e4982d0546c52788f6",
+            "fileId": 21300000,
+            "size": 16
+        },
+        {
+            "id": "rosemary_venison",
+            "kind": "Food",
+            "target": "Recipe_rosemary_venison.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native64/rosemary_venison.png",
+            "guid": "88bfcae8b404e1645adb590a47d1ef63",
+            "fileId": 21300000,
+            "size": 64
+        },
+        {
+            "id": "rosemary_venison",
+            "kind": "Food",
+            "target": "Recipe_rosemary_venison.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native32/rosemary_venison.png",
+            "guid": "171ddf5c15281f441957a5707035abf6",
+            "fileId": 21300000,
+            "size": 32
+        },
+        {
+            "id": "rosemary_venison",
+            "kind": "Food",
+            "target": "Recipe_rosemary_venison.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native16/rosemary_venison.png",
+            "guid": "eff06a8afbe9580418ef324c0c323c37",
+            "fileId": 21300000,
+            "size": 16
+        },
+        {
+            "id": "bear_mushroom_stew",
+            "kind": "Food",
+            "target": "Recipe_bear_mushroom_stew.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native64/bear_mushroom_stew.png",
+            "guid": "99718295005498843a73023d23a7bd72",
+            "fileId": 21300000,
+            "size": 64
+        },
+        {
+            "id": "bear_mushroom_stew",
+            "kind": "Food",
+            "target": "Recipe_bear_mushroom_stew.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native32/bear_mushroom_stew.png",
+            "guid": "65b3cabe1e7f741419479f6103d98f06",
+            "fileId": 21300000,
+            "size": 32
+        },
+        {
+            "id": "bear_mushroom_stew",
+            "kind": "Food",
+            "target": "Recipe_bear_mushroom_stew.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native16/bear_mushroom_stew.png",
+            "guid": "10db3f445e09fef49b8bdf6a0d88aca2",
+            "fileId": 21300000,
+            "size": 16
+        },
+        {
+            "id": "hunters_feast",
+            "kind": "Food",
+            "target": "Recipe_hunters_feast.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native64/hunters_feast.png",
+            "guid": "4f835f6086bb65f46b9dc7fbadfa96e1",
+            "fileId": 21300000,
+            "size": 64
+        },
+        {
+            "id": "hunters_feast",
+            "kind": "Food",
+            "target": "Recipe_hunters_feast.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native32/hunters_feast.png",
+            "guid": "c7481541ba3d47e4fb4b0c5f52030da7",
+            "fileId": 21300000,
+            "size": 32
+        },
+        {
+            "id": "hunters_feast",
+            "kind": "Food",
+            "target": "Recipe_hunters_feast.dish",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native16/hunters_feast.png",
+            "guid": "532d4ce231cc9324cb1330d340922c4d",
+            "fileId": 21300000,
+            "size": 16
+        },
+        {
+            "id": "Backpack_Lv1",
+            "kind": "Backpack",
+            "target": "Backpack.appearances[fromUpgradeLevel=1]",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native64/Backpack_Lv1.png",
+            "guid": "3bc6a28e28068224abf1a1c990340a2b",
+            "fileId": 21300000,
+            "size": 64
+        },
+        {
+            "id": "Backpack_Lv1",
+            "kind": "Backpack",
+            "target": "Backpack.appearances[fromUpgradeLevel=1]",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native32/Backpack_Lv1.png",
+            "guid": "3ab7e3b72e699dd4c848fd6b4ce292f0",
+            "fileId": 21300000,
+            "size": 32
+        },
+        {
+            "id": "Backpack_Lv1",
+            "kind": "Backpack",
+            "target": "Backpack.appearances[fromUpgradeLevel=1]",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native16/Backpack_Lv1.png",
+            "guid": "931735bc2caa15346b7af736992b30ec",
+            "fileId": 21300000,
+            "size": 16
+        },
+        {
+            "id": "Backpack_Lv2",
+            "kind": "Backpack",
+            "target": "Backpack.appearances[fromUpgradeLevel=2]",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native64/Backpack_Lv2.png",
+            "guid": "22de648744b9d26409383e48e2bb18ae",
+            "fileId": 21300000,
+            "size": 64
+        },
+        {
+            "id": "Backpack_Lv2",
+            "kind": "Backpack",
+            "target": "Backpack.appearances[fromUpgradeLevel=2]",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native32/Backpack_Lv2.png",
+            "guid": "491744f8d5526f348ace913c2c6c5734",
+            "fileId": 21300000,
+            "size": 32
+        },
+        {
+            "id": "Backpack_Lv2",
+            "kind": "Backpack",
+            "target": "Backpack.appearances[fromUpgradeLevel=2]",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native16/Backpack_Lv2.png",
+            "guid": "36908c136efd5ee488a96a463045d0d6",
+            "fileId": 21300000,
+            "size": 16
+        },
+        {
+            "id": "Backpack_Lv3",
+            "kind": "Backpack",
+            "target": "Backpack.appearances[fromUpgradeLevel=3]",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native64/Backpack_Lv3.png",
+            "guid": "28a9bfb1dc493614080da624090c66f0",
+            "fileId": 21300000,
+            "size": 64
+        },
+        {
+            "id": "Backpack_Lv3",
+            "kind": "Backpack",
+            "target": "Backpack.appearances[fromUpgradeLevel=3]",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native32/Backpack_Lv3.png",
+            "guid": "d1ee92545faf5bb4db4735d90042a058",
+            "fileId": 21300000,
+            "size": 32
+        },
+        {
+            "id": "Backpack_Lv3",
+            "kind": "Backpack",
+            "target": "Backpack.appearances[fromUpgradeLevel=3]",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native16/Backpack_Lv3.png",
+            "guid": "56bdb52590053e14eac5a3e85453193f",
+            "fileId": 21300000,
+            "size": 16
+        },
+        {
+            "id": "Backpack_Lv4",
+            "kind": "Backpack",
+            "target": "Backpack.appearances[fromUpgradeLevel=4]",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native64/Backpack_Lv4.png",
+            "guid": "ec29387919eb72a4080af4013f8052e2",
+            "fileId": 21300000,
+            "size": 64
+        },
+        {
+            "id": "Backpack_Lv4",
+            "kind": "Backpack",
+            "target": "Backpack.appearances[fromUpgradeLevel=4]",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native32/Backpack_Lv4.png",
+            "guid": "f0914942879dad04786811641aeb24a5",
+            "fileId": 21300000,
+            "size": 32
+        },
+        {
+            "id": "Backpack_Lv4",
+            "kind": "Backpack",
+            "target": "Backpack.appearances[fromUpgradeLevel=4]",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native16/Backpack_Lv4.png",
+            "guid": "93584ae50ff9c504dab69fff13e68709",
+            "fileId": 21300000,
+            "size": 16
+        },
+        {
+            "id": "Backpack_Lv5",
+            "kind": "Backpack",
+            "target": "Backpack.appearances[fromUpgradeLevel=5]",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native64/Backpack_Lv5.png",
+            "guid": "6c255c5fb00d28644904de65c4cc6e01",
+            "fileId": 21300000,
+            "size": 64
+        },
+        {
+            "id": "Backpack_Lv5",
+            "kind": "Backpack",
+            "target": "Backpack.appearances[fromUpgradeLevel=5]",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native32/Backpack_Lv5.png",
+            "guid": "4055f761f71a9cf4d80eb1d4d8cdc150",
+            "fileId": 21300000,
+            "size": 32
+        },
+        {
+            "id": "Backpack_Lv5",
+            "kind": "Backpack",
+            "target": "Backpack.appearances[fromUpgradeLevel=5]",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native16/Backpack_Lv5.png",
+            "guid": "c8cce6a6e1cc5f9489d9e503d1ff9664",
+            "fileId": 21300000,
+            "size": 16
+        },
+        {
+            "id": "Knife_Lv1",
+            "kind": "Knife",
+            "target": "Knife.appearances[fromUpgradeLevel=1]",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native64/Knife_Lv1.png",
+            "guid": "71ba6aff8d647e64788d6873b8fa2ce8",
+            "fileId": 21300000,
+            "size": 64
+        },
+        {
+            "id": "Knife_Lv1",
+            "kind": "Knife",
+            "target": "Knife.appearances[fromUpgradeLevel=1]",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native32/Knife_Lv1.png",
+            "guid": "da7f2016fffe3bb48a3b13a3fc2ae637",
+            "fileId": 21300000,
+            "size": 32
+        },
+        {
+            "id": "Knife_Lv1",
+            "kind": "Knife",
+            "target": "Knife.appearances[fromUpgradeLevel=1]",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native16/Knife_Lv1.png",
+            "guid": "42e206591926ade489d1be4f0e7ae82f",
+            "fileId": 21300000,
+            "size": 16
+        },
+        {
+            "id": "Knife_Lv2",
+            "kind": "Knife",
+            "target": "Knife.appearances[fromUpgradeLevel=2]",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native64/Knife_Lv2.png",
+            "guid": "d1d6cf89b4fcd1741a379eeeaf98c7fa",
+            "fileId": 21300000,
+            "size": 64
+        },
+        {
+            "id": "Knife_Lv2",
+            "kind": "Knife",
+            "target": "Knife.appearances[fromUpgradeLevel=2]",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native32/Knife_Lv2.png",
+            "guid": "536986cb867f71843989ed70d1f3ac9d",
+            "fileId": 21300000,
+            "size": 32
+        },
+        {
+            "id": "Knife_Lv2",
+            "kind": "Knife",
+            "target": "Knife.appearances[fromUpgradeLevel=2]",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native16/Knife_Lv2.png",
+            "guid": "5fd8921654623cb4d9e5d91743926a33",
+            "fileId": 21300000,
+            "size": 16
+        },
+        {
+            "id": "Knife_Lv3",
+            "kind": "Knife",
+            "target": "Knife.appearances[fromUpgradeLevel=3]",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native64/Knife_Lv3.png",
+            "guid": "ddef6386109f83147a22ece33cfc07c2",
+            "fileId": 21300000,
+            "size": 64
+        },
+        {
+            "id": "Knife_Lv3",
+            "kind": "Knife",
+            "target": "Knife.appearances[fromUpgradeLevel=3]",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native32/Knife_Lv3.png",
+            "guid": "41234820eb04daf478f0c100bce3a172",
+            "fileId": 21300000,
+            "size": 32
+        },
+        {
+            "id": "Knife_Lv3",
+            "kind": "Knife",
+            "target": "Knife.appearances[fromUpgradeLevel=3]",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native16/Knife_Lv3.png",
+            "guid": "213c5e7cb361ef54bbf67651e79b11c6",
+            "fileId": 21300000,
+            "size": 16
+        },
+        {
+            "id": "Knife_Lv4",
+            "kind": "Knife",
+            "target": "Knife.appearances[fromUpgradeLevel=4]",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native64/Knife_Lv4.png",
+            "guid": "c2a27a8cc7a5e24429d991856cdc135c",
+            "fileId": 21300000,
+            "size": 64
+        },
+        {
+            "id": "Knife_Lv4",
+            "kind": "Knife",
+            "target": "Knife.appearances[fromUpgradeLevel=4]",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native32/Knife_Lv4.png",
+            "guid": "99776c17c30af924a9830111e7ad0be3",
+            "fileId": 21300000,
+            "size": 32
+        },
+        {
+            "id": "Knife_Lv4",
+            "kind": "Knife",
+            "target": "Knife.appearances[fromUpgradeLevel=4]",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native16/Knife_Lv4.png",
+            "guid": "92e04097679730b4b954141f5f7bb9bd",
+            "fileId": 21300000,
+            "size": 16
+        },
+        {
+            "id": "Knife_Lv5",
+            "kind": "Knife",
+            "target": "Knife.appearances[fromUpgradeLevel=5]",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native64/Knife_Lv5.png",
+            "guid": "cee1324939ade6d429cd1c54ab35d38f",
+            "fileId": 21300000,
+            "size": 64
+        },
+        {
+            "id": "Knife_Lv5",
+            "kind": "Knife",
+            "target": "Knife.appearances[fromUpgradeLevel=5]",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native32/Knife_Lv5.png",
+            "guid": "310f75d49c283b945a9d1530587d21a8",
+            "fileId": 21300000,
+            "size": 32
+        },
+        {
+            "id": "Knife_Lv5",
+            "kind": "Knife",
+            "target": "Knife.appearances[fromUpgradeLevel=5]",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native16/Knife_Lv5.png",
+            "guid": "5e749edc0856f9f4c8a2a9334ae0ad7e",
+            "fileId": 21300000,
+            "size": 16
+        },
+        {
+            "id": "BearMeat",
+            "kind": "Material",
+            "target": "bear_meat.sprite",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native64/BearMeat.png",
+            "guid": "90f61ea76c0581b418c64513f9ee1213",
+            "fileId": 21300000,
+            "size": 64
+        },
+        {
+            "id": "BearMeat",
+            "kind": "Material",
+            "target": "bear_meat.sprite",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native32/BearMeat.png",
+            "guid": "eaae8227d2bd61d4fbd110e3aa24e454",
+            "fileId": 21300000,
+            "size": 32
+        },
+        {
+            "id": "BearMeat",
+            "kind": "Material",
+            "target": "bear_meat.sprite",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native16/BearMeat.png",
+            "guid": "92cdf785503c7a44897e0a3ad50f4828",
+            "fileId": 21300000,
+            "size": 16
+        },
+        {
+            "id": "BoneFragment",
+            "kind": "Material",
+            "target": "bone_fragment.sprite",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native64/BoneFragment.png",
+            "guid": "98adc064b98b7a543aebcf3f51c09def",
+            "fileId": 21300000,
+            "size": 64
+        },
+        {
+            "id": "BoneFragment",
+            "kind": "Material",
+            "target": "bone_fragment.sprite",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native32/BoneFragment.png",
+            "guid": "fcad494791de613468db24c24eb16d31",
+            "fileId": 21300000,
+            "size": 32
+        },
+        {
+            "id": "BoneFragment",
+            "kind": "Material",
+            "target": "bone_fragment.sprite",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native16/BoneFragment.png",
+            "guid": "eff49280950169349b6f4c3c755d767e",
+            "fileId": 21300000,
+            "size": 16
+        },
+        {
+            "id": "ArcaneDust",
+            "kind": "Material",
+            "target": "arcane_dust.sprite",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native64/ArcaneDust.png",
+            "guid": "dc8a8f0970bab624db534fafde6c2881",
+            "fileId": 21300000,
+            "size": 64
+        },
+        {
+            "id": "ArcaneDust",
+            "kind": "Material",
+            "target": "arcane_dust.sprite",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native32/ArcaneDust.png",
+            "guid": "55f7de9116edaa9448b53071f543e628",
+            "fileId": 21300000,
+            "size": 32
+        },
+        {
+            "id": "ArcaneDust",
+            "kind": "Material",
+            "target": "arcane_dust.sprite",
+            "path": "Assets/_Game/VFX/Textures/ItemCompletion20261204/Native16/ArcaneDust.png",
+            "guid": "8ddee0a5ab4eccb4193b3faf53741fb5",
+            "fileId": 21300000,
+            "size": 16
+        }
+    ]
+}

@@ -1,0 +1,1014 @@
+fileFormatVersion: 2
+guid: 5a95c5f732022c240b011e2eabb0f25d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6584110752853235515
+    second: MinerFront_0
+  - first:
+      213: -6003234049708689199
+    second: MinerFront_1
+  - first:
+      213: -1842090222626648453
+    second: MinerFront_2
+  - first:
+      213: 4288584235278526330
+    second: MinerFront_3
+  - first:
+      213: -661071718017515615
+    second: MinerFront_4
+  - first:
+      213: -3908396223762332228
+    second: MinerFront_5
+  - first:
+      213: 2488894383819857673
+    second: MinerFront_6
+  - first:
+      213: -5742137127847416991
+    second: MinerFront_7
+  - first:
+      213: -3357733194296326100
+    second: MinerFront_8
+  - first:
+      213: 7072305330005017060
+    second: MinerFront_9
+  - first:
+      213: 3776419044873684660
+    second: MinerFront_10
+  - first:
+      213: 4470036970359791191
+    second: MinerFront_11
+  - first:
+      213: -60393350021083504
+    second: MinerFront_12
+  - first:
+      213: 7671335566701507601
+    second: MinerFront_13
+  - first:
+      213: 810649194507114111
+    second: MinerFront_14
+  - first:
+      213: 2050482928638896836
+    second: MinerFront_15
+  - first:
+      213: -1990805955781361599
+    second: MinerFront_16
+  - first:
+      213: 5178480261645246280
+    second: MinerFront_17
+  - first:
+      213: 6300795875523104004
+    second: MinerFront_18
+  - first:
+      213: -5180706640028821932
+    second: MinerFront_19
+  - first:
+      213: -6630997554938333416
+    second: MinerFront_20
+  - first:
+      213: 8806915571658188219
+    second: MinerFront_21
+  - first:
+      213: 1596159409068122777
+    second: MinerFront_22
+  - first:
+      213: 6419447644113488172
+    second: MinerFront_23
+  - first:
+      213: 2641245541803111855
+    second: MinerFront_24
+  - first:
+      213: -8113000172056110440
+    second: MinerFront_25
+  - first:
+      213: -6505252002079880632
+    second: MinerFront_26
+  - first:
+      213: 5112008021275028715
+    second: MinerFront_27
+  - first:
+      213: 7492474779104555132
+    second: MinerFront_28
+  - first:
+      213: -9087475299219936297
+    second: MinerFront_29
+  - first:
+      213: -9219714081228098563
+    second: MinerFront_30
+  - first:
+      213: -7533189709686238850
+    second: MinerFront_31
+  - first:
+      213: -6699521274126582237
+    second: MinerFront_32
+  - first:
+      213: -4606273510313864194
+    second: MinerFront_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.04}
+  spritePixelsToUnits: 500
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MinerFront_0
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 644
+        width: 204
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c86a56872a80a4a0800000000000000
+      internalID: -6584110752853235515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinerFront_1
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 712
+        width: 68
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d87593307a30bca0800000000000000
+      internalID: -6003234049708689199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinerFront_2
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 626
+        width: 59
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7e4e1cc3b49f66e0800000000000000
+      internalID: -1842090222626648453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinerFront_3
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 680
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a77ed1dd3ac148b30800000000000000
+      internalID: 4288584235278526330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinerFront_4
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 606
+        width: 34
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1af328466c663d6f0800000000000000
+      internalID: -661071718017515615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinerFront_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 401
+        width: 63
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb50b21975692c9c0800000000000000
+      internalID: -3908396223762332228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinerFront_6
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 19
+        width: 492
+        height: 608
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90f1c0f51445a8220800000000000000
+      internalID: 2488894383819857673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinerFront_7
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 439
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16ba21394b4df40b0800000000000000
+      internalID: -5742137127847416991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinerFront_8
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 431
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c280e67237fe661d0800000000000000
+      internalID: -3357733194296326100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinerFront_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 287
+        width: 53
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e10d0a1a30e52260800000000000000
+      internalID: 7072305330005017060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinerFront_10
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 278
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b647bcec19886430800000000000000
+      internalID: 3776419044873684660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinerFront_11
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 297
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75e9827f0f2c80e30800000000000000
+      internalID: 4470036970359791191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinerFront_12
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 289
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09e82317190792ff0800000000000000
+      internalID: -60393350021083504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinerFront_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 245
+        width: 33
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 114301ead0f067a60800000000000000
+      internalID: 7671335566701507601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinerFront_14
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 238
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f769d0cb521004b00800000000000000
+      internalID: 810649194507114111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinerFront_15
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 247
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ca26831c57c47c10800000000000000
+      internalID: 2050482928638896836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinerFront_16
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 211
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1408bece78c3f54e0800000000000000
+      internalID: -1990805955781361599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinerFront_17
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 137
+        width: 17
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84f9cb77c58add740800000000000000
+      internalID: 5178480261645246280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinerFront_18
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 157
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40d0dca377ce07750800000000000000
+      internalID: 6300795875523104004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinerFront_19
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 135
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 456139b62ce6a18b0800000000000000
+      internalID: -5180706640028821932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinerFront_20
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 65
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 817ba673bd6f9f3a0800000000000000
+      internalID: -6630997554938333416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinerFront_21
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 78
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb5ea872d03783a70800000000000000
+      internalID: 8806915571658188219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinerFront_22
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 66
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99227669682b62610800000000000000
+      internalID: 1596159409068122777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinerFront_23
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 69
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c294a91ee95761950800000000000000
+      internalID: 6419447644113488172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinerFront_24
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 63
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa532cb83d697a420800000000000000
+      internalID: 2641245541803111855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinerFront_25
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 23
+        width: 32
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89a99e9f355d86f80800000000000000
+      internalID: -8113000172056110440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinerFront_26
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 49
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84a41a935c3b8b5a0800000000000000
+      internalID: -6505252002079880632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinerFront_27
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 0
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: becab05f53081f640800000000000000
+      internalID: 5112008021275028715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinerFront_28
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 0
+        width: 43
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c70b9116d1e9af760800000000000000
+      internalID: 7492474779104555132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinerFront_29
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 30
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dbebd4ec5dc2e180800000000000000
+      internalID: -9087475299219936297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinerFront_30
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 31
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df37bb924eefc0080800000000000000
+      internalID: -9219714081228098563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinerFront_31
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 19
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7116802fdbb47790800000000000000
+      internalID: -7533189709686238850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinerFront_32
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 0
+        width: 40
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32e338295e48603a0800000000000000
+      internalID: -6699521274126582237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MinerFront_33
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 18
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef3537fb5aa3310c0800000000000000
+      internalID: -4606273510313864194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MinerFront_0: -6584110752853235515
+      MinerFront_1: -6003234049708689199
+      MinerFront_10: 3776419044873684660
+      MinerFront_11: 4470036970359791191
+      MinerFront_12: -60393350021083504
+      MinerFront_13: 7671335566701507601
+      MinerFront_14: 810649194507114111
+      MinerFront_15: 2050482928638896836
+      MinerFront_16: -1990805955781361599
+      MinerFront_17: 5178480261645246280
+      MinerFront_18: 6300795875523104004
+      MinerFront_19: -5180706640028821932
+      MinerFront_2: -1842090222626648453
+      MinerFront_20: -6630997554938333416
+      MinerFront_21: 8806915571658188219
+      MinerFront_22: 1596159409068122777
+      MinerFront_23: 6419447644113488172
+      MinerFront_24: 2641245541803111855
+      MinerFront_25: -8113000172056110440
+      MinerFront_26: -6505252002079880632
+      MinerFront_27: 5112008021275028715
+      MinerFront_28: 7492474779104555132
+      MinerFront_29: -9087475299219936297
+      MinerFront_3: 4288584235278526330
+      MinerFront_30: -9219714081228098563
+      MinerFront_31: -7533189709686238850
+      MinerFront_32: -6699521274126582237
+      MinerFront_33: -4606273510313864194
+      MinerFront_4: -661071718017515615
+      MinerFront_5: -3908396223762332228
+      MinerFront_6: 2488894383819857673
+      MinerFront_7: -5742137127847416991
+      MinerFront_8: -3357733194296326100
+      MinerFront_9: 7072305330005017060
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

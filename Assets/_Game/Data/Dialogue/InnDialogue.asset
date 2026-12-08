@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20f3a8165a7dbfe45ac3a27a0d5cad64, type: 3}
+  m_Name: InnDialogue
+  m_EditorClassIdentifier: Assembly-CSharp::MineDemo.Dialogue.DialogueDefinition
+  lines:
+  - "Ch\xE0o m\u1EEBng \u0111\u1EBFn Nh\xE0 ngh\u1EC9 Th\u1EE3 M\u1ECF. \u0110\xE2y
+    l\xE0 n\u01A1i d\u1EEBng ch\xE2n c\u1EE7a ng\u01B0\u1EDDi trong l\xE0ng sau m\u1ED7i
+    chuy\u1EBFn \u0111i."
+  - "Khu nh\xE0 ngh\u1EC9 \u0111\xE3 \u0111\u01B0\u1EE3c chu\u1EA9n b\u1ECB cho c\u01A1
+    ch\u1EBF h\u1ED3i ph\u1EE5c stamina v\u1EC1 sau. D\u1ECBch v\u1EE5 ngh\u1EC9
+    hi\u1EC7n ch\u01B0a m\u1EDF; b\u1EA1n ch\u01B0a b\u1ECB tr\u1EEB ti\u1EC1n."

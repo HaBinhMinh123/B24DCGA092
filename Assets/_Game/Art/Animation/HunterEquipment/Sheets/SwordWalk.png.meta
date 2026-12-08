@@ -1,0 +1,850 @@
+fileFormatVersion: 2
+guid: 7b64e414c6d2dd64da3b46d940884d0d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8192812136519205035
+    second: SwordWalk_0
+  - first:
+      213: 3161209287830895832
+    second: SwordWalk_1
+  - first:
+      213: 1218860589408159446
+    second: SwordWalk_2
+  - first:
+      213: -4962989352295015679
+    second: SwordWalk_3
+  - first:
+      213: 4786164288414456607
+    second: SwordWalk_4
+  - first:
+      213: 8512227057925259831
+    second: SwordWalk_5
+  - first:
+      213: -2452069502542271409
+    second: SwordWalk_6
+  - first:
+      213: -378999777568253990
+    second: SwordWalk_7
+  - first:
+      213: 7662211052041031971
+    second: SwordWalk_8
+  - first:
+      213: -8861669045818269942
+    second: SwordWalk_9
+  - first:
+      213: -2998165417023136381
+    second: SwordWalk_10
+  - first:
+      213: -3997259532785529034
+    second: SwordWalk_11
+  - first:
+      213: -8272827430592621008
+    second: SwordWalk_12
+  - first:
+      213: 2929561753929036524
+    second: SwordWalk_13
+  - first:
+      213: -6399454493439196199
+    second: SwordWalk_14
+  - first:
+      213: -8417879126966357341
+    second: SwordWalk_15
+  - first:
+      213: -7281171938748583900
+    second: SwordWalk_16
+  - first:
+      213: 8137478414895188138
+    second: SwordWalk_17
+  - first:
+      213: 5643682540977607195
+    second: SwordWalk_18
+  - first:
+      213: 248713668763674987
+    second: SwordWalk_19
+  - first:
+      213: 5848751262897822961
+    second: SwordWalk_20
+  - first:
+      213: -7294189611101306303
+    second: SwordWalk_21
+  - first:
+      213: -1483306798378868450
+    second: SwordWalk_22
+  - first:
+      213: -6764880410949291917
+    second: SwordWalk_23
+  - first:
+      213: -8519192083251742072
+    second: SwordWalk_Down_0
+  - first:
+      213: 8067786010591174056
+    second: SwordWalk_Down_1
+  - first:
+      213: 8980094672501990647
+    second: SwordWalk_Down_2
+  - first:
+      213: 4207573014110543886
+    second: SwordWalk_Down_3
+  - first:
+      213: -3872145895869042563
+    second: SwordWalk_Down_4
+  - first:
+      213: 5932632642666912917
+    second: SwordWalk_Down_5
+  - first:
+      213: 5986472411060166442
+    second: SwordWalk_Left_0
+  - first:
+      213: -6790857202447652815
+    second: SwordWalk_Left_1
+  - first:
+      213: -3157997171901533947
+    second: SwordWalk_Left_2
+  - first:
+      213: -4264178987251353678
+    second: SwordWalk_Left_3
+  - first:
+      213: 2272377948576035703
+    second: SwordWalk_Left_4
+  - first:
+      213: 9157734077407663343
+    second: SwordWalk_Left_5
+  - first:
+      213: 6489676158268702807
+    second: SwordWalk_Right_0
+  - first:
+      213: 224960176788352839
+    second: SwordWalk_Right_1
+  - first:
+      213: -6682081049197208142
+    second: SwordWalk_Right_2
+  - first:
+      213: -4172200759831324495
+    second: SwordWalk_Right_3
+  - first:
+      213: -6703053727142011728
+    second: SwordWalk_Right_4
+  - first:
+      213: -722586880521205499
+    second: SwordWalk_Right_5
+  - first:
+      213: -5137673382940386594
+    second: SwordWalk_Up_0
+  - first:
+      213: -4879759921033377554
+    second: SwordWalk_Up_1
+  - first:
+      213: -2420903245344866418
+    second: SwordWalk_Up_2
+  - first:
+      213: 1352690648663006318
+    second: SwordWalk_Up_3
+  - first:
+      213: 902919473800065188
+    second: SwordWalk_Up_4
+  - first:
+      213: -3923875683369727905
+    second: SwordWalk_Up_5
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SwordWalk_Down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88ab578dfefb5c980800000000000000
+      internalID: -8519192083251742072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordWalk_Down_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ad1725b1a886ff60800000000000000
+      internalID: 8067786010591174056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordWalk_Down_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f4ebdba684bf9c70800000000000000
+      internalID: 8980094672501990647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordWalk_Down_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0024981d5d446a30800000000000000
+      internalID: 4207573014110543886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordWalk_Down_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d703d3eb2df534ac0800000000000000
+      internalID: -3872145895869042563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordWalk_Down_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59c5c01c4f1f45250800000000000000
+      internalID: 5932632642666912917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordWalk_Left_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2fdaeea0f8341350800000000000000
+      internalID: 5986472411060166442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordWalk_Left_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13864b79a5702c1a0800000000000000
+      internalID: -6790857202447652815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordWalk_Left_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 501fe1fcd4a8c24d0800000000000000
+      internalID: -3157997171901533947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordWalk_Left_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b7b23ebdc792d4c0800000000000000
+      internalID: -4264178987251353678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordWalk_Left_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7733e4464bb198f10800000000000000
+      internalID: 2272377948576035703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordWalk_Left_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe49f57af9ec61f70800000000000000
+      internalID: 9157734077407663343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordWalk_Right_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7508de80516ff0a50800000000000000
+      internalID: 6489676158268702807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordWalk_Right_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74f2412c6183f1300800000000000000
+      internalID: 224960176788352839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordWalk_Right_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bd1b3e50ba7443a0800000000000000
+      internalID: -6682081049197208142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordWalk_Right_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b893a2a38d5916c0800000000000000
+      internalID: -4172200759831324495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordWalk_Right_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bc97534628f9f2a0800000000000000
+      internalID: -6703053727142011728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordWalk_Right_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5090d238f0bd8f5f0800000000000000
+      internalID: -722586880521205499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordWalk_Up_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edadbdd574153b8b0800000000000000
+      internalID: -5137673382940386594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordWalk_Up_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee80e95b43c974cb0800000000000000
+      internalID: -4879759921033377554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordWalk_Up_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8ff0a92359376ed0800000000000000
+      internalID: -2420903245344866418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordWalk_Up_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6c1d846af8b5c210800000000000000
+      internalID: 1352690648663006318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordWalk_Up_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a0b2a04a70d78c00800000000000000
+      internalID: 902919473800065188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordWalk_Up_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5844f50bd79b89c0800000000000000
+      internalID: -3923875683369727905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SwordWalk_0: 8192812136519205035
+      SwordWalk_1: 3161209287830895832
+      SwordWalk_10: -2998165417023136381
+      SwordWalk_11: -3997259532785529034
+      SwordWalk_12: -8272827430592621008
+      SwordWalk_13: 2929561753929036524
+      SwordWalk_14: -6399454493439196199
+      SwordWalk_15: -8417879126966357341
+      SwordWalk_16: -7281171938748583900
+      SwordWalk_17: 8137478414895188138
+      SwordWalk_18: 5643682540977607195
+      SwordWalk_19: 248713668763674987
+      SwordWalk_2: 1218860589408159446
+      SwordWalk_20: 5848751262897822961
+      SwordWalk_21: -7294189611101306303
+      SwordWalk_22: -1483306798378868450
+      SwordWalk_23: -6764880410949291917
+      SwordWalk_3: -4962989352295015679
+      SwordWalk_4: 4786164288414456607
+      SwordWalk_5: 8512227057925259831
+      SwordWalk_6: -2452069502542271409
+      SwordWalk_7: -378999777568253990
+      SwordWalk_8: 7662211052041031971
+      SwordWalk_9: -8861669045818269942
+      SwordWalk_Down_0: -8519192083251742072
+      SwordWalk_Down_1: 8067786010591174056
+      SwordWalk_Down_2: 8980094672501990647
+      SwordWalk_Down_3: 4207573014110543886
+      SwordWalk_Down_4: -3872145895869042563
+      SwordWalk_Down_5: 5932632642666912917
+      SwordWalk_Left_0: 5986472411060166442
+      SwordWalk_Left_1: -6790857202447652815
+      SwordWalk_Left_2: -3157997171901533947
+      SwordWalk_Left_3: -4264178987251353678
+      SwordWalk_Left_4: 2272377948576035703
+      SwordWalk_Left_5: 9157734077407663343
+      SwordWalk_Right_0: 6489676158268702807
+      SwordWalk_Right_1: 224960176788352839
+      SwordWalk_Right_2: -6682081049197208142
+      SwordWalk_Right_3: -4172200759831324495
+      SwordWalk_Right_4: -6703053727142011728
+      SwordWalk_Right_5: -722586880521205499
+      SwordWalk_Up_0: -5137673382940386594
+      SwordWalk_Up_1: -4879759921033377554
+      SwordWalk_Up_2: -2420903245344866418
+      SwordWalk_Up_3: 1352690648663006318
+      SwordWalk_Up_4: 902919473800065188
+      SwordWalk_Up_5: -3923875683369727905
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf6a5380944eb8f4a89a1d9e1fdeda7a, type: 3}
+  m_Name: Quest_q_chu_tu_deer_hide
+  m_EditorClassIdentifier: Assembly-CSharp::MineDemo.Quests.QuestDefinition
+  id: q_chu_tu_deer_hide
+  title: "Da h\u01B0\u01A1u cho ch\xFA T\u01B0"
+  description: "Ch\xFA T\u01B0 c\u1EA7n da h\u01B0\u01A1u \u0111\u1EC3 may l\u1EA1i
+    \xE1o kho\xE1c m\xF9a \u0111\xF4ng cho \xF4ng B\u1EA3y."
+  giverId: chu_tu
+  kind: 0
+  item: {fileID: 11400000, guid: f448b44a711d6e740af3abee9127b752, type: 2}
+  amount: 2
+  rewardCoins: 90
+  rewardXp: 35
+  thanks: "Da \u0111\u1EB9p l\u1EAFm! \xC1o n\xE0y \xF4ng B\u1EA3y m\u1EB7c c\u1EA3
+    m\xF9a \u0111\xF4ng kh\xF4ng l\u1EA1nh."
+  fromDay: 2

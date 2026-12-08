@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c6b70b671c01dd4fbce729da8ba3a39, type: 3}
+  m_Name: Recipe_boar_steak
+  m_EditorClassIdentifier: Assembly-CSharp::MineDemo.Restaurant.RecipeDefinition
+  id: boar_steak
+  displayName: "B\xEDt t\u1EBFt l\u1EE3n r\u1EEBng"
+  dish: {fileID: 21300000, guid: 9e4ba9b7c4999b64c88e206cb1e805b1, type: 3}
+  ingredients:
+  - resource: {fileID: 11400000, guid: 66426b8ad99e34047bff3bb7b6460eb6, type: 2}
+    amount: 2
+  - resource: {fileID: 11400000, guid: 45c34b5d48664434e8e72a5a26dc5320, type: 2}
+    amount: 1
+  cookSeconds: 7
+  price: 100
+  drink: 0
+  minimumLevel: 6
+  serveXp: 13
+  servingWeight: 0.65

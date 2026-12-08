@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 722dec99560814b4aba40b0865d7b6e5, type: 3}
+  m_Name: Knife
+  m_EditorClassIdentifier: Assembly-CSharp::MineDemo.Progression.UpgradeDefinition
+  kind: 3
+  displayName: "DAO X\u1EBA TH\u1ECAT"
+  icon: {fileID: 21300000, guid: da7f2016fffe3bb48a3b13a3fc2ae637, type: 3}
+  appearances:
+  - fromUpgradeLevel: 1
+    tierName: "Dao C\u0169 I"
+    icon: {fileID: 21300000, guid: da7f2016fffe3bb48a3b13a3fc2ae637, type: 3}
+  - fromUpgradeLevel: 2
+    tierName: "Dao S\u1EAFt II"
+    icon: {fileID: 21300000, guid: 536986cb867f71843989ed70d1f3ac9d, type: 3}
+  - fromUpgradeLevel: 3
+    tierName: "Dao Th\xE9p III"
+    icon: {fileID: 21300000, guid: 41234820eb04daf478f0c100bce3a172, type: 3}
+  - fromUpgradeLevel: 4
+    tierName: "Dao H\u1EE3p Kim IV"
+    icon: {fileID: 21300000, guid: 99776c17c30af924a9830111e7ad0be3, type: 3}
+  - fromUpgradeLevel: 5
+    tierName: "Dao Th\u1EE3 S\u0103n V"
+    icon: {fileID: 21300000, guid: 310f75d49c283b945a9d1530587d21a8, type: 3}
+  levelValues: 640000005500000046000000370000002d000000
+  miningSpeedMultipliers:
+  - 1
+  - 1.15
+  - 1.3
+  - 1.5
+  - 1.75
+  costs:
+  - coins: 80
+    resources:
+    - resource: {fileID: 11400000, guid: 379fce79c5773a94d9ccef62f45f00ac, type: 2}
+      quantity: 2
+  - coins: 180
+    resources:
+    - resource: {fileID: 11400000, guid: f448b44a711d6e740af3abee9127b752, type: 2}
+      quantity: 2
+  - coins: 380
+    resources:
+    - resource: {fileID: 11400000, guid: 986b121af8bc60f43bbd52c84477c309, type: 2}
+      quantity: 3
+  - coins: 800
+    resources:
+    - resource: {fileID: 11400000, guid: 986b121af8bc60f43bbd52c84477c309, type: 2}
+      quantity: 6
+  lampLighting: {fileID: 0}

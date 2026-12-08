@@ -1,0 +1,598 @@
+fileFormatVersion: 2
+guid: b05ccf352bc5f0440bb1a2a8cf6e320f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -864005097547877215
+    second: ButcherKnife_Lv5_0
+  - first:
+      213: -1972746781898288793
+    second: ButcherKnife_Lv5_1
+  - first:
+      213: 6947253092681223224
+    second: ButcherKnife_Lv5_2
+  - first:
+      213: 2832687289982959419
+    second: ButcherKnife_Lv5_3
+  - first:
+      213: -6580528885922194348
+    second: ButcherKnife_Lv5_4
+  - first:
+      213: 7176432770858169279
+    second: ButcherKnife_Lv5_5
+  - first:
+      213: -4864152117956329995
+    second: ButcherKnife_Lv5_6
+  - first:
+      213: 9050507360188021940
+    second: ButcherKnife_Lv5_7
+  - first:
+      213: 3514993638635265022
+    second: ButcherKnife_Lv5_8
+  - first:
+      213: 4459456303856471975
+    second: ButcherKnife_Lv5_9
+  - first:
+      213: -4521767440169574810
+    second: ButcherKnife_Lv5_10
+  - first:
+      213: 5332134271314470660
+    second: ButcherKnife_Lv5_11
+  - first:
+      213: -6069180536425421541
+    second: ButcherKnife_Lv5_12
+  - first:
+      213: 9123792567135853266
+    second: ButcherKnife_Lv5_13
+  - first:
+      213: -753510457110747325
+    second: ButcherKnife_Lv5_14
+  - first:
+      213: 4058228152964403020
+    second: ButcherKnife_Lv5_15
+  - first:
+      213: -8575855490126140853
+    second: ButcherKnife_Lv5_16
+  - first:
+      213: 3810678272112220431
+    second: ButcherKnife_Lv5_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 512
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.29, y: 0.5}
+  spritePixelsToUnits: 2478.75
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ButcherKnife_Lv5_0
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 41
+        width: 1801
+        height: 689
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a4388401ff6204f0800000000000000
+      internalID: -864005097547877215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButcherKnife_Lv5_1
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 687
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 761582101456f94e0800000000000000
+      internalID: -1972746781898288793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButcherKnife_Lv5_2
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 600
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83c8ff131e9996060800000000000000
+      internalID: 6947253092681223224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButcherKnife_Lv5_3
+      rect:
+        serializedVersion: 2
+        x: 1862
+        y: 555
+        width: 43
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3fb23ff41abf4720800000000000000
+      internalID: 2832687289982959419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButcherKnife_Lv5_4
+      rect:
+        serializedVersion: 2
+        x: 1886
+        y: 523
+        width: 17
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45c1968e7d34da4a0800000000000000
+      internalID: -6580528885922194348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButcherKnife_Lv5_5
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 264
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb3397d259fc79360800000000000000
+      internalID: 7176432770858169279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButcherKnife_Lv5_6
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 230
+        width: 302
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fdbfbb8b6f0f7cb0800000000000000
+      internalID: -4864152117956329995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButcherKnife_Lv5_7
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 183
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bcb0111e7cd99d70800000000000000
+      internalID: 9050507360188021940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButcherKnife_Lv5_8
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 188
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efbdc925714c7c030800000000000000
+      internalID: 3514993638635265022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButcherKnife_Lv5_9
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 177
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7afcdb291eb23ed30800000000000000
+      internalID: 4459456303856471975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButcherKnife_Lv5_10
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 187
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66ed3c378747f31c0800000000000000
+      internalID: -4521767440169574810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButcherKnife_Lv5_11
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 191
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 407a2607edb8ff940800000000000000
+      internalID: 5332134271314470660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButcherKnife_Lv5_12
+      rect:
+        serializedVersion: 2
+        x: 1249
+        y: 186
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b15e5a04570f5cba0800000000000000
+      internalID: -6069180536425421541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButcherKnife_Lv5_13
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 163
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2da5b78fff83e9e70800000000000000
+      internalID: 9123792567135853266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButcherKnife_Lv5_14
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 177
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3472f554b3efa85f0800000000000000
+      internalID: -753510457110747325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButcherKnife_Lv5_15
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 130
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4fcee2f009b15830800000000000000
+      internalID: 4058228152964403020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButcherKnife_Lv5_16
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 127
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4aa2f95ed07cf880800000000000000
+      internalID: -8575855490126140853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButcherKnife_Lv5_17
+      rect:
+        serializedVersion: 2
+        x: 1481
+        y: 69
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f095c8ad2bf32e430800000000000000
+      internalID: 3810678272112220431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ButcherKnife_Lv5_0: -864005097547877215
+      ButcherKnife_Lv5_1: -1972746781898288793
+      ButcherKnife_Lv5_10: -4521767440169574810
+      ButcherKnife_Lv5_11: 5332134271314470660
+      ButcherKnife_Lv5_12: -6069180536425421541
+      ButcherKnife_Lv5_13: 9123792567135853266
+      ButcherKnife_Lv5_14: -753510457110747325
+      ButcherKnife_Lv5_15: 4058228152964403020
+      ButcherKnife_Lv5_16: -8575855490126140853
+      ButcherKnife_Lv5_17: 3810678272112220431
+      ButcherKnife_Lv5_2: 6947253092681223224
+      ButcherKnife_Lv5_3: 2832687289982959419
+      ButcherKnife_Lv5_4: -6580528885922194348
+      ButcherKnife_Lv5_5: 7176432770858169279
+      ButcherKnife_Lv5_6: -4864152117956329995
+      ButcherKnife_Lv5_7: 9050507360188021940
+      ButcherKnife_Lv5_8: 3514993638635265022
+      ButcherKnife_Lv5_9: 4459456303856471975
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,650 @@
+fileFormatVersion: 2
+guid: 8119f87cf6ef3b94397d733066b91738
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5430115948845338235
+    second: WalnutPanel_0
+  - first:
+      213: 8200533386488356819
+    second: WalnutPanel_1
+  - first:
+      213: 1868832461632270958
+    second: WalnutPanel_2
+  - first:
+      213: 4270955152621857865
+    second: WalnutPanel_3
+  - first:
+      213: -3896064990143469385
+    second: WalnutPanel_4
+  - first:
+      213: 51034352880736995
+    second: WalnutPanel_5
+  - first:
+      213: 4543959891302018548
+    second: WalnutPanel_6
+  - first:
+      213: -4742855872943752923
+    second: WalnutPanel_7
+  - first:
+      213: 2405014785399667038
+    second: WalnutPanel_8
+  - first:
+      213: 3507419727792795084
+    second: WalnutPanel_9
+  - first:
+      213: 3430955226799049608
+    second: WalnutPanel_10
+  - first:
+      213: 3224222479565775439
+    second: WalnutPanel_11
+  - first:
+      213: 1288688776832631257
+    second: WalnutPanel_12
+  - first:
+      213: -8245716325925722312
+    second: WalnutPanel_13
+  - first:
+      213: -8070824611591067428
+    second: WalnutPanel_14
+  - first:
+      213: 4076702404524780728
+    second: WalnutPanel_15
+  - first:
+      213: 3464283587216902900
+    second: WalnutPanel_16
+  - first:
+      213: 9057547360261367537
+    second: WalnutPanel_17
+  - first:
+      213: 8218955545311159397
+    second: WalnutPanel_18
+  - first:
+      213: 5393850521321075425
+    second: WalnutPanel_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 144, y: 144, z: 144, w: 144}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WalnutPanel_0
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 1247
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7e0c1c7fa5ab5b40800000000000000
+      internalID: 5430115948845338235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalnutPanel_1
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 1242
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3df9e5eaaa52ec170800000000000000
+      internalID: 8200533386488356819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalnutPanel_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1243
+        height: 1236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e627f4ce83d6fe910800000000000000
+      internalID: 1868832461632270958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalnutPanel_3
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 570
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94c66a3351b754b30800000000000000
+      internalID: 4270955152621857865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalnutPanel_4
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 23
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b8a9a0a8856ee9c0800000000000000
+      internalID: -3896064990143469385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalnutPanel_5
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 7
+        width: 18
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ea5cca397f45b000800000000000000
+      internalID: 51034352880736995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalnutPanel_6
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 21
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fdedaa32736f0f30800000000000000
+      internalID: 4543959891302018548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalnutPanel_7
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 30
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 529ff4856bdfd2eb0800000000000000
+      internalID: -4742855872943752923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalnutPanel_8
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 11
+        width: 37
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e593f4b7434506120800000000000000
+      internalID: 2405014785399667038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalnutPanel_9
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 12
+        width: 42
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccd6949c8abdca030800000000000000
+      internalID: 3507419727792795084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalnutPanel_10
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 21
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88b80adc9933d9f20800000000000000
+      internalID: 3430955226799049608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalnutPanel_11
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 23
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f42e853334dbebc20800000000000000
+      internalID: 3224222479565775439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalnutPanel_12
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 23
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d144216d9752e110800000000000000
+      internalID: 1288688776832631257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalnutPanel_13
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 8
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 837ee8270b4519d80800000000000000
+      internalID: -8245716325925722312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalnutPanel_14
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 29
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd862add6cbaeff80800000000000000
+      internalID: -8070824611591067428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalnutPanel_15
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 23
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bc2ea4dc3b539830800000000000000
+      internalID: 4076702404524780728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalnutPanel_16
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 13
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fa8749619b931030800000000000000
+      internalID: 3464283587216902900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalnutPanel_17
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 7
+        width: 30
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f6e7a0d55fd2bd70800000000000000
+      internalID: 9057547360261367537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalnutPanel_18
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 7
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 564aff6c5889f0270800000000000000
+      internalID: 8218955545311159397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalnutPanel_19
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 0
+        width: 49
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e2f5e6a87ecada40800000000000000
+      internalID: 5393850521321075425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      WalnutPanel_0: 5430115948845338235
+      WalnutPanel_1: 8200533386488356819
+      WalnutPanel_10: 3430955226799049608
+      WalnutPanel_11: 3224222479565775439
+      WalnutPanel_12: 1288688776832631257
+      WalnutPanel_13: -8245716325925722312
+      WalnutPanel_14: -8070824611591067428
+      WalnutPanel_15: 4076702404524780728
+      WalnutPanel_16: 3464283587216902900
+      WalnutPanel_17: 9057547360261367537
+      WalnutPanel_18: 8218955545311159397
+      WalnutPanel_19: 5393850521321075425
+      WalnutPanel_2: 1868832461632270958
+      WalnutPanel_3: 4270955152621857865
+      WalnutPanel_4: -3896064990143469385
+      WalnutPanel_5: 51034352880736995
+      WalnutPanel_6: 4543959891302018548
+      WalnutPanel_7: -4742855872943752923
+      WalnutPanel_8: 2405014785399667038
+      WalnutPanel_9: 3507419727792795084
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

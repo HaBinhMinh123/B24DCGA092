@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0415aec4a448df54384e5ef8e4d597e4, type: 3}
+  m_Name: porter_pendant
+  m_EditorClassIdentifier: Assembly-CSharp::MineDemo.Mining.ResourceDefinition
+  tool: 0
+  id: porter_pendant
+  displayName: "M\u1EB7t d\xE2y phu khu\xE2n"
+  sprite: {fileID: 2679265386427285030, guid: a266cee2d3a8f02478769d8e811a9a8b, type: 3}
+  worldMaterial: {fileID: 0}
+  sellingPrice: 72
+  weight: 0.1
+  buyPrice: 240
+  wear: 2
+  damageReduction: 0
+  carryBonus: 8
+  speedBonus: 0
+  maxDurability: 0
+  minimumCharacterLevel: 5
+  merchantFromDay: 6
+  gatherXp: 0

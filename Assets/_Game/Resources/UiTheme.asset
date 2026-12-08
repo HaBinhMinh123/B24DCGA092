@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1bc74bc6f6c3f4146b38323ed3619e04, type: 3}
+  m_Name: UiTheme
+  m_EditorClassIdentifier: Assembly-CSharp::MineDemo.UI.UiTheme
+  resourceIcons:
+  - resourceId: copper
+    icon: {fileID: 21300000, guid: efff1e5396320de46abf12e441a115dc, type: 3}
+  - resourceId: iron
+    icon: {fileID: 21300000, guid: cd6a80c6ca82f5943b4884d0eb696b77, type: 3}
+  - resourceId: quartz
+    icon: {fileID: 21300000, guid: 31fd1613afa8eb04b8263ef7ad0da276, type: 3}

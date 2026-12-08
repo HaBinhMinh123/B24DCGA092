@@ -1,0 +1,1570 @@
+fileFormatVersion: 2
+guid: e01b564f091c51c47940d42b246bb9b7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1564843118744619722
+    second: SwordDash_0
+  - first:
+      213: 3336036066904842349
+    second: SwordDash_1
+  - first:
+      213: 4758449056420185209
+    second: SwordDash_2
+  - first:
+      213: 9141958945933853854
+    second: SwordDash_3
+  - first:
+      213: -7227527317822373634
+    second: SwordDash_4
+  - first:
+      213: 1046916144891556447
+    second: SwordDash_5
+  - first:
+      213: 7078346030744884919
+    second: SwordDash_6
+  - first:
+      213: -89164473255342166
+    second: SwordDash_7
+  - first:
+      213: 5930483349585143802
+    second: SwordDash_8
+  - first:
+      213: 7425911074041146695
+    second: SwordDash_9
+  - first:
+      213: 4518350413287105951
+    second: SwordDash_10
+  - first:
+      213: -6846540087844558776
+    second: SwordDash_11
+  - first:
+      213: 5425080395985786745
+    second: SwordDash_12
+  - first:
+      213: -6501032828064745816
+    second: SwordDash_13
+  - first:
+      213: -5412341291025256792
+    second: SwordDash_14
+  - first:
+      213: -7433278546106695170
+    second: SwordDash_15
+  - first:
+      213: -74573221501740463
+    second: SwordDash_16
+  - first:
+      213: 3156176996450268203
+    second: SwordDash_17
+  - first:
+      213: -1376391557156426575
+    second: SwordDash_18
+  - first:
+      213: -5234793664873505025
+    second: SwordDash_19
+  - first:
+      213: 3892814233022553332
+    second: SwordDash_20
+  - first:
+      213: 2113193071100674986
+    second: SwordDash_21
+  - first:
+      213: -4626453682526963329
+    second: SwordDash_22
+  - first:
+      213: -7984720045519357035
+    second: SwordDash_23
+  - first:
+      213: -4103038919977319799
+    second: SwordDash_24
+  - first:
+      213: 2596073722544941843
+    second: SwordDash_25
+  - first:
+      213: 90806731669838022
+    second: SwordDash_26
+  - first:
+      213: -8014892996821770559
+    second: SwordDash_27
+  - first:
+      213: 2295956954709012238
+    second: SwordDash_28
+  - first:
+      213: 3558104376365930817
+    second: SwordDash_29
+  - first:
+      213: 7194118553274079238
+    second: SwordDash_30
+  - first:
+      213: 6881492367557220179
+    second: SwordDash_31
+  - first:
+      213: -518492840094309199
+    second: SwordDash_32
+  - first:
+      213: -1522053714217738978
+    second: SwordDash_33
+  - first:
+      213: -5371270867621072548
+    second: SwordDash_34
+  - first:
+      213: 5574057572412021667
+    second: SwordDash_35
+  - first:
+      213: -3786564031996292107
+    second: SwordDash_36
+  - first:
+      213: -8954790587530664671
+    second: SwordDash_37
+  - first:
+      213: -3730667180513206368
+    second: SwordDash_38
+  - first:
+      213: 2787010100984500630
+    second: SwordDash_39
+  - first:
+      213: -8208077624549946293
+    second: SwordDash_40
+  - first:
+      213: -8432481053474123519
+    second: SwordDash_41
+  - first:
+      213: 8828800190126937706
+    second: SwordDash_42
+  - first:
+      213: -1133740411888450184
+    second: SwordDash_43
+  - first:
+      213: 6543152507843775537
+    second: SwordDash_44
+  - first:
+      213: -288896394663175985
+    second: SwordDash_45
+  - first:
+      213: -5247473739419617083
+    second: SwordDash_46
+  - first:
+      213: -1945420121999634598
+    second: SwordDash_47
+  - first:
+      213: 6353991281480544772
+    second: SwordDash_Down_0
+  - first:
+      213: 104659951627718078
+    second: SwordDash_Down_1
+  - first:
+      213: -7234554042301301676
+    second: SwordDash_Down_2
+  - first:
+      213: 5530558586931988653
+    second: SwordDash_Down_3
+  - first:
+      213: 5030305790975581584
+    second: SwordDash_Down_4
+  - first:
+      213: -3146355675313667215
+    second: SwordDash_Down_5
+  - first:
+      213: 108095423435658108
+    second: SwordDash_DownLeft_0
+  - first:
+      213: -8501039712053309294
+    second: SwordDash_DownLeft_1
+  - first:
+      213: -6726654143868301228
+    second: SwordDash_DownLeft_2
+  - first:
+      213: 1911333833532974648
+    second: SwordDash_DownLeft_3
+  - first:
+      213: -7229515401607892300
+    second: SwordDash_DownLeft_4
+  - first:
+      213: -2955296123286686401
+    second: SwordDash_DownLeft_5
+  - first:
+      213: -7577864513941099642
+    second: SwordDash_Left_0
+  - first:
+      213: 2095457373835842643
+    second: SwordDash_Left_1
+  - first:
+      213: 2549253076721735030
+    second: SwordDash_Left_2
+  - first:
+      213: -8664400164907614996
+    second: SwordDash_Left_3
+  - first:
+      213: 3411368928721625821
+    second: SwordDash_Left_4
+  - first:
+      213: -2065753152127370585
+    second: SwordDash_Left_5
+  - first:
+      213: 3035305130963707572
+    second: SwordDash_UpLeft_0
+  - first:
+      213: -6421998439084684410
+    second: SwordDash_UpLeft_1
+  - first:
+      213: 8431425278016107385
+    second: SwordDash_UpLeft_2
+  - first:
+      213: -7433327060513879901
+    second: SwordDash_UpLeft_3
+  - first:
+      213: 4532400775158893691
+    second: SwordDash_UpLeft_4
+  - first:
+      213: -8817586226448354018
+    second: SwordDash_UpLeft_5
+  - first:
+      213: -1431904863125900976
+    second: SwordDash_Up_0
+  - first:
+      213: -3060198690557488456
+    second: SwordDash_Up_1
+  - first:
+      213: -8902100168518467471
+    second: SwordDash_Up_2
+  - first:
+      213: -2354717634956797772
+    second: SwordDash_Up_3
+  - first:
+      213: -6308180293973010962
+    second: SwordDash_Up_4
+  - first:
+      213: 46452152894133265
+    second: SwordDash_Up_5
+  - first:
+      213: -9208531271851626959
+    second: SwordDash_UpRight_0
+  - first:
+      213: 3112703153645280551
+    second: SwordDash_UpRight_1
+  - first:
+      213: -1713299058024076664
+    second: SwordDash_UpRight_2
+  - first:
+      213: -7775081475972176667
+    second: SwordDash_UpRight_3
+  - first:
+      213: 3115935300945740699
+    second: SwordDash_UpRight_4
+  - first:
+      213: 9012830854774882309
+    second: SwordDash_UpRight_5
+  - first:
+      213: 3042408510089921989
+    second: SwordDash_Right_0
+  - first:
+      213: 1908094740112319404
+    second: SwordDash_Right_1
+  - first:
+      213: -2381159072376253013
+    second: SwordDash_Right_2
+  - first:
+      213: 1767377928355981046
+    second: SwordDash_Right_3
+  - first:
+      213: 5722121166839659297
+    second: SwordDash_Right_4
+  - first:
+      213: 1065215493796714489
+    second: SwordDash_Right_5
+  - first:
+      213: 7562584345530127985
+    second: SwordDash_DownRight_0
+  - first:
+      213: 1643776617201300668
+    second: SwordDash_DownRight_1
+  - first:
+      213: 5400995821537608722
+    second: SwordDash_DownRight_2
+  - first:
+      213: 3188627671337039414
+    second: SwordDash_DownRight_3
+  - first:
+      213: 1609692319333544959
+    second: SwordDash_DownRight_4
+  - first:
+      213: 221543614058533247
+    second: SwordDash_DownRight_5
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SwordDash_Down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 402b396d769ed2850800000000000000
+      internalID: 6353991281480544772
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_Down_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebdcaf6eba3d37100800000000000000
+      internalID: 104659951627718078
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_Down_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45cb348cd63b99b90800000000000000
+      internalID: -7234554042301301676
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_Down_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da8419f8bbd70cc40800000000000000
+      internalID: 5530558586931988653
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_Down_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09d90b6177c3fc540800000000000000
+      internalID: 5030305790975581584
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_Down_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17305e3fe26e554d0800000000000000
+      internalID: -3146355675313667215
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_DownLeft_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c735ab30738008100800000000000000
+      internalID: 108095423435658108
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_DownLeft_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 290d29d1c6d360a80800000000000000
+      internalID: -8501039712053309294
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_DownLeft_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45012db02bf16a2a0800000000000000
+      internalID: -6726654143868301228
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_DownLeft_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8362be2befb668a10800000000000000
+      internalID: 1911333833532974648
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_DownLeft_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b232fcbb0a9bab90800000000000000
+      internalID: -7229515401607892300
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_DownLeft_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f35786d65ddacf6d0800000000000000
+      internalID: -2955296123286686401
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_Left_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68ba082bf5406d690800000000000000
+      internalID: -7577864513941099642
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_Left_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3545579116f841d10800000000000000
+      internalID: 2095457373835842643
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_Left_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6751290ba24c06320800000000000000
+      internalID: 2549253076721735030
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_Left_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cec78dab4fdd1c780800000000000000
+      internalID: -8664400164907614996
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_Left_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd2e14a67fd975f20800000000000000
+      internalID: 3411368928721625821
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_Left_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aafdc5f378f453e0800000000000000
+      internalID: -2065753152127370585
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_UpLeft_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b623045fe19f1a20800000000000000
+      internalID: 3035305130963707572
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_UpLeft_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b8e32e17a70e6a0800000000000000
+      internalID: -6421998439084684410
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_UpLeft_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97336666e90720570800000000000000
+      internalID: 8431425278016107385
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_UpLeft_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a885c20c6487d890800000000000000
+      internalID: -7433327060513879901
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_UpLeft_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7c0d07cd7256ee30800000000000000
+      internalID: 4532400775158893691
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_UpLeft_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e153b2c6b04a1a580800000000000000
+      internalID: -8817586226448354018
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_Up_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 051f9311d1ad02ce0800000000000000
+      internalID: -1431904863125900976
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_Up_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b2943b218df785d0800000000000000
+      internalID: -3060198690557488456
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_Up_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1700384ef03657480800000000000000
+      internalID: -8902100168518467471
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_Up_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b85d0e69cc525fd0800000000000000
+      internalID: -2354717634956797772
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_Up_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee59e9ed177d478a0800000000000000
+      internalID: -6308180293973010962
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_Up_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1149e48acf705a000800000000000000
+      internalID: 46452152894133265
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_UpRight_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13e253ed899b43080800000000000000
+      internalID: -9208531271851626959
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_UpRight_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72dd344c60b823b20800000000000000
+      internalID: 3112703153645280551
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_UpRight_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88aa67c85932938e0800000000000000
+      internalID: -1713299058024076664
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_UpRight_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e465fc779c591490800000000000000
+      internalID: -7775081475972176667
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_UpRight_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9388f3b5a60e3b20800000000000000
+      internalID: 3115935300945740699
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_UpRight_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 500898f09e1041d70800000000000000
+      internalID: 9012830854774882309
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_Right_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c50989ab6ec83a20800000000000000
+      internalID: 3042408510089921989
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_Right_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca3af2e7e0aea7a10800000000000000
+      internalID: 1908094740112319404
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_Right_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba59059807c64fed0800000000000000
+      internalID: -2381159072376253013
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_Right_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f62683acdcf68810800000000000000
+      internalID: 1767377928355981046
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_Right_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12bb83752ee096f40800000000000000
+      internalID: 5722121166839659297
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_Right_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f7defc09d768ce00800000000000000
+      internalID: 1065215493796714489
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_DownRight_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 176d04bd462b3f860800000000000000
+      internalID: 7562584345530127985
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_DownRight_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb4706ecf1edfc610800000000000000
+      internalID: 1643776617201300668
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_DownRight_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2144e10851134fa40800000000000000
+      internalID: 5400995821537608722
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_DownRight_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 636760719f7404c20800000000000000
+      internalID: 3188627671337039414
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_DownRight_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff3fc8bc2a6c65610800000000000000
+      internalID: 1609692319333544959
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwordDash_DownRight_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7117324eb4131300800000000000000
+      internalID: 221543614058533247
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    outline: []
+    customData:
+    physicsShape: []
+    bones: []
+    spriteID:
+    internalID: 0
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SwordDash_0: 1564843118744619722
+      SwordDash_1: 3336036066904842349
+      SwordDash_10: 4518350413287105951
+      SwordDash_11: -6846540087844558776
+      SwordDash_12: 5425080395985786745
+      SwordDash_13: -6501032828064745816
+      SwordDash_14: -5412341291025256792
+      SwordDash_15: -7433278546106695170
+      SwordDash_16: -74573221501740463
+      SwordDash_17: 3156176996450268203
+      SwordDash_18: -1376391557156426575
+      SwordDash_19: -5234793664873505025
+      SwordDash_2: 4758449056420185209
+      SwordDash_20: 3892814233022553332
+      SwordDash_21: 2113193071100674986
+      SwordDash_22: -4626453682526963329
+      SwordDash_23: -7984720045519357035
+      SwordDash_24: -4103038919977319799
+      SwordDash_25: 2596073722544941843
+      SwordDash_26: 90806731669838022
+      SwordDash_27: -8014892996821770559
+      SwordDash_28: 2295956954709012238
+      SwordDash_29: 3558104376365930817
+      SwordDash_3: 9141958945933853854
+      SwordDash_30: 7194118553274079238
+      SwordDash_31: 6881492367557220179
+      SwordDash_32: -518492840094309199
+      SwordDash_33: -1522053714217738978
+      SwordDash_34: -5371270867621072548
+      SwordDash_35: 5574057572412021667
+      SwordDash_36: -3786564031996292107
+      SwordDash_37: -8954790587530664671
+      SwordDash_38: -3730667180513206368
+      SwordDash_39: 2787010100984500630
+      SwordDash_4: -7227527317822373634
+      SwordDash_40: -8208077624549946293
+      SwordDash_41: -8432481053474123519
+      SwordDash_42: 8828800190126937706
+      SwordDash_43: -1133740411888450184
+      SwordDash_44: 6543152507843775537
+      SwordDash_45: -288896394663175985
+      SwordDash_46: -5247473739419617083
+      SwordDash_47: -1945420121999634598
+      SwordDash_5: 1046916144891556447
+      SwordDash_6: 7078346030744884919
+      SwordDash_7: -89164473255342166
+      SwordDash_8: 5930483349585143802
+      SwordDash_9: 7425911074041146695
+      SwordDash_DownLeft_0: 108095423435658108
+      SwordDash_DownLeft_1: -8501039712053309294
+      SwordDash_DownLeft_2: -6726654143868301228
+      SwordDash_DownLeft_3: 1911333833532974648
+      SwordDash_DownLeft_4: -7229515401607892300
+      SwordDash_DownLeft_5: -2955296123286686401
+      SwordDash_DownRight_0: 7562584345530127985
+      SwordDash_DownRight_1: 1643776617201300668
+      SwordDash_DownRight_2: 5400995821537608722
+      SwordDash_DownRight_3: 3188627671337039414
+      SwordDash_DownRight_4: 1609692319333544959
+      SwordDash_DownRight_5: 221543614058533247
+      SwordDash_Down_0: 6353991281480544772
+      SwordDash_Down_1: 104659951627718078
+      SwordDash_Down_2: -7234554042301301676
+      SwordDash_Down_3: 5530558586931988653
+      SwordDash_Down_4: 5030305790975581584
+      SwordDash_Down_5: -3146355675313667215
+      SwordDash_Left_0: -7577864513941099642
+      SwordDash_Left_1: 2095457373835842643
+      SwordDash_Left_2: 2549253076721735030
+      SwordDash_Left_3: -8664400164907614996
+      SwordDash_Left_4: 3411368928721625821
+      SwordDash_Left_5: -2065753152127370585
+      SwordDash_Right_0: 3042408510089921989
+      SwordDash_Right_1: 1908094740112319404
+      SwordDash_Right_2: -2381159072376253013
+      SwordDash_Right_3: 1767377928355981046
+      SwordDash_Right_4: 5722121166839659297
+      SwordDash_Right_5: 1065215493796714489
+      SwordDash_UpLeft_0: 3035305130963707572
+      SwordDash_UpLeft_1: -6421998439084684410
+      SwordDash_UpLeft_2: 8431425278016107385
+      SwordDash_UpLeft_3: -7433327060513879901
+      SwordDash_UpLeft_4: 4532400775158893691
+      SwordDash_UpLeft_5: -8817586226448354018
+      SwordDash_UpRight_0: -9208531271851626959
+      SwordDash_UpRight_1: 3112703153645280551
+      SwordDash_UpRight_2: -1713299058024076664
+      SwordDash_UpRight_3: -7775081475972176667
+      SwordDash_UpRight_4: 3115935300945740699
+      SwordDash_UpRight_5: 9012830854774882309
+      SwordDash_Up_0: -1431904863125900976
+      SwordDash_Up_1: -3060198690557488456
+      SwordDash_Up_2: -8902100168518467471
+      SwordDash_Up_3: -2354717634956797772
+      SwordDash_Up_4: -6308180293973010962
+      SwordDash_Up_5: 46452152894133265
+  mipmapLimitGroupName:
+  pSDRemoveMatte: 0
+  userData:
+  assetBundleName:
+  assetBundleVariant:

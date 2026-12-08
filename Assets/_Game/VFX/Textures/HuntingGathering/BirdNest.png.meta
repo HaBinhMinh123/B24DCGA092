@@ -1,0 +1,780 @@
+fileFormatVersion: 2
+guid: f12a2d6947232004da7622d7f10a0f40
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8364559295051759313
+    second: BirdNest_0
+  - first:
+      213: 5734281242402412608
+    second: BirdNest_1
+  - first:
+      213: -8980091610684960869
+    second: BirdNest_2
+  - first:
+      213: -5912123220834508638
+    second: BirdNest_3
+  - first:
+      213: -212600739448346818
+    second: BirdNest_4
+  - first:
+      213: 3824025703604619236
+    second: BirdNest_5
+  - first:
+      213: -6049557669087449395
+    second: BirdNest_6
+  - first:
+      213: 3874280117768671026
+    second: BirdNest_7
+  - first:
+      213: -4817764955350205134
+    second: BirdNest_8
+  - first:
+      213: -5001314230363792519
+    second: BirdNest_9
+  - first:
+      213: 434009899381211589
+    second: BirdNest_10
+  - first:
+      213: 406498018844393708
+    second: BirdNest_11
+  - first:
+      213: 8700741009634402641
+    second: BirdNest_12
+  - first:
+      213: 131046911886306249
+    second: BirdNest_13
+  - first:
+      213: -8141710267900977765
+    second: BirdNest_14
+  - first:
+      213: 4586642529772651010
+    second: BirdNest_15
+  - first:
+      213: 3933393883201004409
+    second: BirdNest_16
+  - first:
+      213: 5153048779217087963
+    second: BirdNest_17
+  - first:
+      213: -3659307172686178938
+    second: BirdNest_18
+  - first:
+      213: -7419653208721437824
+    second: BirdNest_19
+  - first:
+      213: 6171573744878279792
+    second: BirdNest_20
+  - first:
+      213: -2890179635529583681
+    second: BirdNest_21
+  - first:
+      213: -2424362259962558639
+    second: BirdNest_22
+  - first:
+      213: 4099795211678173074
+    second: BirdNest_23
+  - first:
+      213: -8533452626764417306
+    second: BirdNest_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 512
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.16482505}
+  spritePixelsToUnits: 1608.8889
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BirdNest_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1417
+        height: 1035
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f218fb373ad1beb80800000000000000
+      internalID: -8364559295051759313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirdNest_1
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 1030
+        width: 148
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 048d49f8862449f40800000000000000
+      internalID: 5734281242402412608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirdNest_2
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 971
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9f48a6324e406380800000000000000
+      internalID: -8980091610684960869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirdNest_3
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 980
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a022d1214be3fda0800000000000000
+      internalID: -5912123220834508638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirdNest_4
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 927
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e37223ef0c0bc0df0800000000000000
+      internalID: -212600739448346818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirdNest_5
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 909
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e7015bed1ba11530800000000000000
+      internalID: 3824025703604619236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirdNest_6
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 893
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dce6dc51a57ab0ca0800000000000000
+      internalID: -6049557669087449395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirdNest_7
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 880
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23fc5f38d3534c530800000000000000
+      internalID: 3874280117768671026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirdNest_8
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 888
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23d76097c4cd32db0800000000000000
+      internalID: -4817764955350205134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirdNest_9
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 721
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97b5f01a433c79ab0800000000000000
+      internalID: -5001314230363792519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirdNest_10
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 639
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c1ce9934b9e50600800000000000000
+      internalID: 434009899381211589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirdNest_11
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 347
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce0ce1f5bcb24a500800000000000000
+      internalID: 406498018844393708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirdNest_12
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 301
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 151aee989dd3fb870800000000000000
+      internalID: 8700741009634402641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirdNest_13
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 137
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cb25e7d87291d100800000000000000
+      internalID: 131046911886306249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirdNest_14
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 122
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9d9c91e5a5d20f80800000000000000
+      internalID: -8141710267900977765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirdNest_15
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 91
+        width: 46
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2024cca641707af30800000000000000
+      internalID: 4586642529772651010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirdNest_16
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 129
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 973e3e195e8369630800000000000000
+      internalID: 3933393883201004409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirdNest_17
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 112
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bddae7b009e438740800000000000000
+      internalID: 5153048779217087963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirdNest_18
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 80
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6855008a387873dc0800000000000000
+      internalID: -3659307172686178938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirdNest_19
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 82
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08b4299b7b8180990800000000000000
+      internalID: -7419653208721437824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirdNest_20
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 51
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07cd8906f95d5a550800000000000000
+      internalID: 6171573744878279792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirdNest_21
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 48
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb3f03f2fe404e7d0800000000000000
+      internalID: -2890179635529583681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirdNest_22
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 39
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15781109e5fea5ed0800000000000000
+      internalID: -2424362259962558639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirdNest_23
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 2
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 297ccebf50665e830800000000000000
+      internalID: 4099795211678173074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BirdNest_24
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 14
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e635125c06139980800000000000000
+      internalID: -8533452626764417306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BirdNest_0: -8364559295051759313
+      BirdNest_1: 5734281242402412608
+      BirdNest_10: 434009899381211589
+      BirdNest_11: 406498018844393708
+      BirdNest_12: 8700741009634402641
+      BirdNest_13: 131046911886306249
+      BirdNest_14: -8141710267900977765
+      BirdNest_15: 4586642529772651010
+      BirdNest_16: 3933393883201004409
+      BirdNest_17: 5153048779217087963
+      BirdNest_18: -3659307172686178938
+      BirdNest_19: -7419653208721437824
+      BirdNest_2: -8980091610684960869
+      BirdNest_20: 6171573744878279792
+      BirdNest_21: -2890179635529583681
+      BirdNest_22: -2424362259962558639
+      BirdNest_23: 4099795211678173074
+      BirdNest_24: -8533452626764417306
+      BirdNest_3: -5912123220834508638
+      BirdNest_4: -212600739448346818
+      BirdNest_5: 3824025703604619236
+      BirdNest_6: -6049557669087449395
+      BirdNest_7: 3874280117768671026
+      BirdNest_8: -4817764955350205134
+      BirdNest_9: -5001314230363792519
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

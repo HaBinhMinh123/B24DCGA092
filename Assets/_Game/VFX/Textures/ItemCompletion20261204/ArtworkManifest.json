@@ -1,0 +1,230 @@
+{
+  "mode": "built-in image_gen, generate with style reference",
+  "sourceConversation": "https://chatgpt.com/share/6b12c907-4470-83ec-90c0-537fd5589f1e",
+  "items": [
+    {
+      "id": "forest_greens_soup",
+      "title": "Canh rau rừng",
+      "prompt": "Use case: stylized-concept. Asset type: ONE original 64x64 native pixel-art medieval hunting restaurant inventory/order icon, matching the reference Epic RPG World-style small cooked-dish icon. True transparent background. A shallow round hand-carved honey-brown wooden bowl of clear golden-green vegetable soup, broad cooked wild forest greens visible on the surface, a few pale stem pieces. The soup liquid and rim are clearly distinct, a rustic simple first-tier medieval meal. Top-down three-quarter inventory view, entire dish centered, occupies about 84% of the square with generous empty alpha padding on every side. Warm rustic palette, cream ceramic/wood vessels and natural food colors, upper-left light, dark warm outline about TWO native pixels. Intentional broad readable pixel clusters, crisp hard pixel edges, limited 28-40 colors, no smooth gradients, no photorealism, no painterly airbrush, no glossy 3D, no antialiasing. Must read clearly when reduced to32x32. One isolated complete dish only; no label, letters, frame, UI, utensils, table, floor, backdrop, drop shadow, steam, glow, sparkles, extra dishes, duplicate objects or contact sheet. Preserve true transparent alpha.",
+      "kind": "Food",
+      "source": "Sources/forest_greens_soup.png",
+      "reference": "Assets/_Game/VFX/Textures/HuntingFood/OrderBoarSteak.png"
+    },
+    {
+      "id": "sauteed_common_mushroom",
+      "title": "Nấm thường xào",
+      "prompt": "Use case: stylized-concept. Asset type: ONE original 64x64 native pixel-art medieval hunting restaurant inventory/order icon, matching the reference Epic RPG World-style small cooked-dish icon. True transparent background. A small oval cream earthenware plate holding browned common button mushroom caps and sliced mushrooms, lightly sautéed golden edges, a few thin fragrant green herb blades. Clearly cooked mushrooms on a dish, no raw inventory bundle. Top-down three-quarter inventory view, entire dish centered, occupies about 84% of the square with generous empty alpha padding on every side. Warm rustic palette, cream ceramic/wood vessels and natural food colors, upper-left light, dark warm outline about TWO native pixels. Intentional broad readable pixel clusters, crisp hard pixel edges, limited 28-40 colors, no smooth gradients, no photorealism, no painterly airbrush, no glossy 3D, no antialiasing. Must read clearly when reduced to32x32. One isolated complete dish only; no label, letters, frame, UI, utensils, table, floor, backdrop, drop shadow, steam, glow, sparkles, extra dishes, duplicate objects or contact sheet. Preserve true transparent alpha.",
+      "kind": "Food",
+      "source": "Sources/sauteed_common_mushroom.png",
+      "reference": "Assets/_Game/VFX/Textures/HuntingFood/OrderBoarSteak.png"
+    },
+    {
+      "id": "forest_egg_greens",
+      "title": "Trứng rau rừng",
+      "prompt": "Use case: stylized-concept. Asset type: ONE original 64x64 native pixel-art medieval hunting restaurant inventory/order icon, matching the reference Epic RPG World-style small cooked-dish icon. True transparent background. An oval warm beige earthenware dish containing a golden fried woodland egg with one bright yellow yolk and ivory white, resting on a small bed of cooked dark green wild leaves. Simple rustic medieval food, egg and greens are separately readable. Top-down three-quarter inventory view, entire dish centered, occupies about 84% of the square with generous empty alpha padding on every side. Warm rustic palette, cream ceramic/wood vessels and natural food colors, upper-left light, dark warm outline about TWO native pixels. Intentional broad readable pixel clusters, crisp hard pixel edges, limited 28-40 colors, no smooth gradients, no photorealism, no painterly airbrush, no glossy 3D, no antialiasing. Must read clearly when reduced to32x32. One isolated complete dish only; no label, letters, frame, UI, utensils, table, floor, backdrop, drop shadow, steam, glow, sparkles, extra dishes, duplicate objects or contact sheet. Preserve true transparent alpha.",
+      "kind": "Food",
+      "source": "Sources/forest_egg_greens.png",
+      "reference": "Assets/_Game/VFX/Textures/HuntingFood/OrderBoarSteak.png"
+    },
+    {
+      "id": "roasted_sparrow",
+      "title": "Chim sẻ nướng cỏ thơm",
+      "prompt": "Use case: stylized-concept. Asset type: ONE original 64x64 native pixel-art medieval hunting restaurant inventory/order icon, matching the reference Epic RPG World-style small cooked-dish icon. True transparent background. ONE very small plucked whole roasted sparrow with folded wings, golden chestnut roast skin and tiny drumsticks, on a small oval light wooden serving plate with a few thin fragrant herb blades. Clearly prepared roasted food, no feathers or living-bird face. Top-down three-quarter inventory view, entire dish centered, occupies about 84% of the square with generous empty alpha padding on every side. Warm rustic palette, cream ceramic/wood vessels and natural food colors, upper-left light, dark warm outline about TWO native pixels. Intentional broad readable pixel clusters, crisp hard pixel edges, limited 28-40 colors, no smooth gradients, no photorealism, no painterly airbrush, no glossy 3D, no antialiasing. Must read clearly when reduced to32x32. One isolated complete dish only; no label, letters, frame, UI, utensils, table, floor, backdrop, drop shadow, steam, glow, sparkles, extra dishes, duplicate objects or contact sheet. Preserve true transparent alpha.",
+      "kind": "Food",
+      "source": "Sources/roasted_sparrow.png",
+      "reference": "Assets/_Game/VFX/Textures/HuntingFood/OrderBoarSteak.png"
+    },
+    {
+      "id": "mixed_forest_berries",
+      "title": "Quả rừng trộn",
+      "prompt": "Use case: stylized-concept. Asset type: ONE original 64x64 native pixel-art medieval hunting restaurant inventory/order icon, matching the reference Epic RPG World-style small cooked-dish icon. True transparent background. A shallow small brown wooden bowl of mixed forest berries: distinguishable bright red strawberries with green caps, round dusty blue blueberries, and pink-red clustered raspberries. Berry colors clearly separated, edible fruit salad, no plant or bush. Top-down three-quarter inventory view, entire dish centered, occupies about 84% of the square with generous empty alpha padding on every side. Warm rustic palette, cream ceramic/wood vessels and natural food colors, upper-left light, dark warm outline about TWO native pixels. Intentional broad readable pixel clusters, crisp hard pixel edges, limited 28-40 colors, no smooth gradients, no photorealism, no painterly airbrush, no glossy 3D, no antialiasing. Must read clearly when reduced to32x32. One isolated complete dish only; no label, letters, frame, UI, utensils, table, floor, backdrop, drop shadow, steam, glow, sparkles, extra dishes, duplicate objects or contact sheet. Preserve true transparent alpha.",
+      "kind": "Food",
+      "source": "Sources/mixed_forest_berries.png",
+      "reference": "Assets/_Game/VFX/Textures/HuntingFood/OrderBoarSteak.png"
+    },
+    {
+      "id": "venison_pan_seared",
+      "title": "Hươu áp chảo thảo mộc",
+      "prompt": "Use case: stylized-concept. Asset type: ONE original 64x64 native pixel-art medieval hunting restaurant inventory/order icon, matching the reference Epic RPG World-style small cooked-dish icon. True transparent background. A small oval ivory ceramic plate with THREE thick slices of pan-seared venison, dark caramelized rims and muted rosy cooked centers, a few broad green woodland herb leaves on one side. A neat compact serving of sliced deer steak. Top-down three-quarter inventory view, entire dish centered, occupies about 84% of the square with generous empty alpha padding on every side. Warm rustic palette, cream ceramic/wood vessels and natural food colors, upper-left light, dark warm outline about TWO native pixels. Intentional broad readable pixel clusters, crisp hard pixel edges, limited 28-40 colors, no smooth gradients, no photorealism, no painterly airbrush, no glossy 3D, no antialiasing. Must read clearly when reduced to32x32. One isolated complete dish only; no label, letters, frame, UI, utensils, table, floor, backdrop, drop shadow, steam, glow, sparkles, extra dishes, duplicate objects or contact sheet. Preserve true transparent alpha.",
+      "kind": "Food",
+      "source": "Sources/venison_pan_seared.png",
+      "reference": "Assets/_Game/VFX/Textures/HuntingFood/OrderBoarSteak.png"
+    },
+    {
+      "id": "herb_roasted_boar",
+      "title": "Lợn nướng cỏ thơm",
+      "prompt": "Use case: stylized-concept. Asset type: ONE original 64x64 native pixel-art medieval hunting restaurant inventory/order icon, matching the reference Epic RPG World-style small cooked-dish icon. True transparent background. A squat generous piece of slow-roasted wild boar pork with dark golden-brown scored crispy skin, a short visible cut edge, on an oval rustic wooden plate with fragrant grass-like herbs. Distinct from sliced venison: one broad roast with cross-score marks. Top-down three-quarter inventory view, entire dish centered, occupies about 84% of the square with generous empty alpha padding on every side. Warm rustic palette, cream ceramic/wood vessels and natural food colors, upper-left light, dark warm outline about TWO native pixels. Intentional broad readable pixel clusters, crisp hard pixel edges, limited 28-40 colors, no smooth gradients, no photorealism, no painterly airbrush, no glossy 3D, no antialiasing. Must read clearly when reduced to32x32. One isolated complete dish only; no label, letters, frame, UI, utensils, table, floor, backdrop, drop shadow, steam, glow, sparkles, extra dishes, duplicate objects or contact sheet. Preserve true transparent alpha.",
+      "kind": "Food",
+      "source": "Sources/herb_roasted_boar.png",
+      "reference": "Assets/_Game/VFX/Textures/HuntingFood/OrderBoarSteak.png"
+    },
+    {
+      "id": "venison_forest_mushroom",
+      "title": "Hươu om nấm rừng",
+      "prompt": "Use case: stylized-concept. Asset type: ONE original 64x64 native pixel-art medieval hunting restaurant inventory/order icon, matching the reference Epic RPG World-style small cooked-dish icon. True transparent background. A warm reddish terracotta shallow stew crock with TWO small side handles, containing braised brown venison chunks and chestnut forest mushroom caps in reddish-brown broth, small green herb leaves. Food fills the crock visibly, readable separate meat and mushrooms. Top-down three-quarter inventory view, entire dish centered, occupies about 84% of the square with generous empty alpha padding on every side. Warm rustic palette, cream ceramic/wood vessels and natural food colors, upper-left light, dark warm outline about TWO native pixels. Intentional broad readable pixel clusters, crisp hard pixel edges, limited 28-40 colors, no smooth gradients, no photorealism, no painterly airbrush, no glossy 3D, no antialiasing. Must read clearly when reduced to32x32. One isolated complete dish only; no label, letters, frame, UI, utensils, table, floor, backdrop, drop shadow, steam, glow, sparkles, extra dishes, duplicate objects or contact sheet. Preserve true transparent alpha.",
+      "kind": "Food",
+      "source": "Sources/venison_forest_mushroom.png",
+      "reference": "Assets/_Game/VFX/Textures/HuntingFood/OrderBoarSteak.png"
+    },
+    {
+      "id": "seared_white_mushroom",
+      "title": "Nấm trắng áp chảo",
+      "prompt": "Use case: stylized-concept. Asset type: ONE original 64x64 native pixel-art medieval hunting restaurant inventory/order icon, matching the reference Epic RPG World-style small cooked-dish icon. True transparent background. A small oval warm grey ceramic plate of THREE large ivory-white mushroom caps, a few halved to show pale stems, toasted ochre pan-seared edges, with one small rosemary sprig. White mushrooms remain the dominant pale silhouette, clearly different from brown mushroom sauté. Top-down three-quarter inventory view, entire dish centered, occupies about 84% of the square with generous empty alpha padding on every side. Warm rustic palette, cream ceramic/wood vessels and natural food colors, upper-left light, dark warm outline about TWO native pixels. Intentional broad readable pixel clusters, crisp hard pixel edges, limited 28-40 colors, no smooth gradients, no photorealism, no painterly airbrush, no glossy 3D, no antialiasing. Must read clearly when reduced to32x32. One isolated complete dish only; no label, letters, frame, UI, utensils, table, floor, backdrop, drop shadow, steam, glow, sparkles, extra dishes, duplicate objects or contact sheet. Preserve true transparent alpha.",
+      "kind": "Food",
+      "source": "Sources/seared_white_mushroom.png",
+      "reference": "Assets/_Game/VFX/Textures/HuntingFood/OrderBoarSteak.png"
+    },
+    {
+      "id": "mint_chicken",
+      "title": "Gà bạc hà rừng",
+      "prompt": "Use case: stylized-concept. Asset type: ONE original 64x64 native pixel-art medieval hunting restaurant inventory/order icon, matching the reference Epic RPG World-style small cooked-dish icon. True transparent background. An oval pale earthenware plate with a golden roasted chicken thigh and several compact chicken slices, garnished with THREE broad serrated fresh mint leaves. Mint is visibly different from thin rosemary and grass. Rustic medieval cooked chicken dish. Top-down three-quarter inventory view, entire dish centered, occupies about 84% of the square with generous empty alpha padding on every side. Warm rustic palette, cream ceramic/wood vessels and natural food colors, upper-left light, dark warm outline about TWO native pixels. Intentional broad readable pixel clusters, crisp hard pixel edges, limited 28-40 colors, no smooth gradients, no photorealism, no painterly airbrush, no glossy 3D, no antialiasing. Must read clearly when reduced to32x32. One isolated complete dish only; no label, letters, frame, UI, utensils, table, floor, backdrop, drop shadow, steam, glow, sparkles, extra dishes, duplicate objects or contact sheet. Preserve true transparent alpha.",
+      "kind": "Food",
+      "source": "Sources/mint_chicken.png",
+      "reference": "Assets/_Game/VFX/Textures/HuntingFood/OrderBoarSteak.png"
+    },
+    {
+      "id": "berry_glazed_blue_jay",
+      "title": "Chim giẻ cùi sốt mâm xôi",
+      "prompt": "Use case: stylized-concept. Asset type: ONE original 64x64 native pixel-art medieval hunting restaurant inventory/order icon, matching the reference Epic RPG World-style small cooked-dish icon. True transparent background. One small plucked roasted blue jay game bird on a cream earthenware oval plate, glazed with a rich burgundy-purple blackberry sauce, two clustered blackberries and a tiny green leaf beside it. No blue feathers, no living bird: a cooked small bird in dark berry sauce, distinct from plain roasted sparrow. Top-down three-quarter inventory view, entire dish centered, occupies about 84% of the square with generous empty alpha padding on every side. Warm rustic palette, cream ceramic/wood vessels and natural food colors, upper-left light, dark warm outline about TWO native pixels. Intentional broad readable pixel clusters, crisp hard pixel edges, limited 28-40 colors, no smooth gradients, no photorealism, no painterly airbrush, no glossy 3D, no antialiasing. Must read clearly when reduced to32x32. One isolated complete dish only; no label, letters, frame, UI, utensils, table, floor, backdrop, drop shadow, steam, glow, sparkles, extra dishes, duplicate objects or contact sheet. Preserve true transparent alpha.",
+      "kind": "Food",
+      "source": "Sources/berry_glazed_blue_jay.png",
+      "reference": "Assets/_Game/VFX/Textures/HuntingFood/OrderBoarSteak.png"
+    },
+    {
+      "id": "premium_greens_salad",
+      "title": "Salad rau quý lý chua",
+      "prompt": "Use case: stylized-concept. Asset type: ONE original 64x64 native pixel-art medieval hunting restaurant inventory/order icon, matching the reference Epic RPG World-style small cooked-dish icon. True transparent background. An elegant shallow wooden bowl containing crisp layered premium wild greens in several forest-green and sage shades, a small visible cluster of vivid red currants and a few mint leaves. Fresh leafy salad with red bead-like berries, clearly not a growing bush. Top-down three-quarter inventory view, entire dish centered, occupies about 84% of the square with generous empty alpha padding on every side. Warm rustic palette, cream ceramic/wood vessels and natural food colors, upper-left light, dark warm outline about TWO native pixels. Intentional broad readable pixel clusters, crisp hard pixel edges, limited 28-40 colors, no smooth gradients, no photorealism, no painterly airbrush, no glossy 3D, no antialiasing. Must read clearly when reduced to32x32. One isolated complete dish only; no label, letters, frame, UI, utensils, table, floor, backdrop, drop shadow, steam, glow, sparkles, extra dishes, duplicate objects or contact sheet. Preserve true transparent alpha.",
+      "kind": "Food",
+      "source": "Sources/premium_greens_salad.png",
+      "reference": "Assets/_Game/VFX/Textures/HuntingFood/OrderBoarSteak.png"
+    },
+    {
+      "id": "rosemary_venison",
+      "title": "Hươu nướng hương thảo",
+      "prompt": "Use case: stylized-concept. Asset type: ONE original 64x64 native pixel-art medieval hunting restaurant inventory/order icon, matching the reference Epic RPG World-style small cooked-dish icon. True transparent background. A generous dark-brown roast venison loin with a sliced end and two thick cut medallions on an oval cream plate, garnished with a distinct narrow rosemary twig and a small red currant cluster. Rich late-game roast, stronger silhouette than the simple three-slice pan-seared venison. Top-down three-quarter inventory view, entire dish centered, occupies about 84% of the square with generous empty alpha padding on every side. Warm rustic palette, cream ceramic/wood vessels and natural food colors, upper-left light, dark warm outline about TWO native pixels. Intentional broad readable pixel clusters, crisp hard pixel edges, limited 28-40 colors, no smooth gradients, no photorealism, no painterly airbrush, no glossy 3D, no antialiasing. Must read clearly when reduced to32x32. One isolated complete dish only; no label, letters, frame, UI, utensils, table, floor, backdrop, drop shadow, steam, glow, sparkles, extra dishes, duplicate objects or contact sheet. Preserve true transparent alpha.",
+      "kind": "Food",
+      "source": "Sources/rosemary_venison.png",
+      "reference": "Assets/_Game/VFX/Textures/HuntingFood/OrderBoarSteak.png"
+    },
+    {
+      "id": "bear_mushroom_stew",
+      "title": "Gấu hầm nấm rừng",
+      "prompt": "Use case: stylized-concept. Asset type: ONE original 64x64 native pixel-art medieval hunting restaurant inventory/order icon, matching the reference Epic RPG World-style small cooked-dish icon. True transparent background. A deep dark umber earthenware stew pot with a thick rounded rim and two stubby handles, filled with dense rich brown stew, THREE large browned bear-meat chunks, forest mushroom caps and broad woodland herbs. Robust hearty late-game meal; darker deeper vessel than the red venison crock. Top-down three-quarter inventory view, entire dish centered, occupies about 84% of the square with generous empty alpha padding on every side. Warm rustic palette, cream ceramic/wood vessels and natural food colors, upper-left light, dark warm outline about TWO native pixels. Intentional broad readable pixel clusters, crisp hard pixel edges, limited 28-40 colors, no smooth gradients, no photorealism, no painterly airbrush, no glossy 3D, no antialiasing. Must read clearly when reduced to32x32. One isolated complete dish only; no label, letters, frame, UI, utensils, table, floor, backdrop, drop shadow, steam, glow, sparkles, extra dishes, duplicate objects or contact sheet. Preserve true transparent alpha.",
+      "kind": "Food",
+      "source": "Sources/bear_mushroom_stew.png",
+      "reference": "Assets/_Game/VFX/Textures/HuntingFood/OrderBoarSteak.png"
+    },
+    {
+      "id": "hunters_feast",
+      "title": "Đại tiệc thợ săn",
+      "prompt": "Use case: stylized-concept. Asset type: ONE original 64x64 native pixel-art medieval hunting restaurant inventory/order icon, matching the reference Epic RPG World-style small cooked-dish icon. True transparent background. A compact generous oval wooden feast platter with four readable groups: browned wild-boar roast, sliced seared venison, premium dark green leaves, and ivory-white mushroom caps. Balanced hunter's feast without extra ingredients, no oversized banquet table. Top-down three-quarter inventory view, entire dish centered, occupies about 84% of the square with generous empty alpha padding on every side. Warm rustic palette, cream ceramic/wood vessels and natural food colors, upper-left light, dark warm outline about TWO native pixels. Intentional broad readable pixel clusters, crisp hard pixel edges, limited 28-40 colors, no smooth gradients, no photorealism, no painterly airbrush, no glossy 3D, no antialiasing. Must read clearly when reduced to32x32. One isolated complete dish only; no label, letters, frame, UI, utensils, table, floor, backdrop, drop shadow, steam, glow, sparkles, extra dishes, duplicate objects or contact sheet. Preserve true transparent alpha.",
+      "kind": "Food",
+      "source": "Sources/hunters_feast.png",
+      "reference": "Assets/_Game/VFX/Textures/HuntingFood/OrderBoarSteak.png"
+    },
+    {
+      "id": "Backpack_Lv1",
+      "title": "Ba lô I",
+      "prompt": "Use case: stylized-concept. ONE original native64x64 pixel-art inventory icon for a fantasy medieval hunting game, matching the reference gear and food's restrained natural palette and dark warm outline. ONE small beginner medieval hunter's backpack, squat tan canvas body, worn brown leather flap, single strap and plain iron buckle, simple two side loops. Compact humble silhouette, no bedroll, no tools, visibly useful but inexpensive. Three-quarter FRONT inventory view showing flap, straps and side volume; keep upright. Entire single object centered on TRUE transparent background with generous 4-native-pixel transparent margin. Crisp large deliberate pixel clusters; dark warm two-native-pixel outer contour, top-left highlights, limited32-color palette, no antialiasing, no smooth gradients, no blurred texture, no glossy3D or photorealism. Designed to remain recognizable at32x32. No text, level digits, frame, UI, hands, character, floor, drop shadow, multiple objects, contact sheet or extra gear.",
+      "kind": "Backpack",
+      "source": "Sources/Backpack_Lv1.png",
+      "reference": "Assets/_Game/VFX/Textures/Gear/wolf_hide_vest.png"
+    },
+    {
+      "id": "Backpack_Lv2",
+      "title": "Ba lô II",
+      "prompt": "Use case: stylized-concept. ONE original native64x64 pixel-art inventory icon for a fantasy medieval hunting game, matching the reference gear and food's restrained natural palette and dark warm outline. ONE medium medieval hunter's backpack of olive-tan canvas with warm brown leather flap and TWO broad front fastening straps, two compact side pouches, a short rolled blanket tied horizontally underneath. Wider and roomier silhouette than a small beginner bag. Three-quarter FRONT inventory view showing flap, straps and side volume; keep upright. Entire single object centered on TRUE transparent background with generous 4-native-pixel transparent margin. Crisp large deliberate pixel clusters; dark warm two-native-pixel outer contour, top-left highlights, limited32-color palette, no antialiasing, no smooth gradients, no blurred texture, no glossy3D or photorealism. Designed to remain recognizable at32x32. No text, level digits, frame, UI, hands, character, floor, drop shadow, multiple objects, contact sheet or extra gear.",
+      "kind": "Backpack",
+      "source": "Sources/Backpack_Lv2.png",
+      "reference": "Assets/_Game/VFX/Textures/Gear/wolf_hide_vest.png"
+    },
+    {
+      "id": "Backpack_Lv3",
+      "title": "Ba lô III",
+      "prompt": "Use case: stylized-concept. ONE original native64x64 pixel-art inventory icon for a fantasy medieval hunting game, matching the reference gear and food's restrained natural palette and dark warm outline. ONE well-made medieval deer-leather hunter's backpack, caramel chestnut leather body, reinforced darker stitched corners, two solid brass buckles, a small embossed leaf motif on flap, attached side pockets and a neatly tied earth-green blanket roll. Practical and sturdy, clean structured silhouette. Three-quarter FRONT inventory view showing flap, straps and side volume; keep upright. Entire single object centered on TRUE transparent background with generous 4-native-pixel transparent margin. Crisp large deliberate pixel clusters; dark warm two-native-pixel outer contour, top-left highlights, limited32-color palette, no antialiasing, no smooth gradients, no blurred texture, no glossy3D or photorealism. Designed to remain recognizable at32x32. No text, level digits, frame, UI, hands, character, floor, drop shadow, multiple objects, contact sheet or extra gear.",
+      "kind": "Backpack",
+      "source": "Sources/Backpack_Lv3.png",
+      "reference": "Assets/_Game/VFX/Textures/Gear/wolf_hide_vest.png"
+    },
+    {
+      "id": "Backpack_Lv4",
+      "title": "Ba lô IV",
+      "prompt": "Use case: stylized-concept. ONE original native64x64 pixel-art inventory icon for a fantasy medieval hunting game, matching the reference gear and food's restrained natural palette and dark warm outline. ONE advanced medieval wolf-hide hunting expedition backpack, charcoal-brown leather body, restrained grey wolf-fur edging on the upper flap, silver-iron buckles, reinforced crossed leather straps, two deep side pouches and a muted grey-green bedroll. Rugged broad silhouette, high quality without extravagant gems. Three-quarter FRONT inventory view showing flap, straps and side volume; keep upright. Entire single object centered on TRUE transparent background with generous 4-native-pixel transparent margin. Crisp large deliberate pixel clusters; dark warm two-native-pixel outer contour, top-left highlights, limited32-color palette, no antialiasing, no smooth gradients, no blurred texture, no glossy3D or photorealism. Designed to remain recognizable at32x32. No text, level digits, frame, UI, hands, character, floor, drop shadow, multiple objects, contact sheet or extra gear.",
+      "kind": "Backpack",
+      "source": "Sources/Backpack_Lv4.png",
+      "reference": "Assets/_Game/VFX/Textures/Gear/wolf_hide_vest.png"
+    },
+    {
+      "id": "Backpack_Lv5",
+      "title": "Ba lô V",
+      "prompt": "Use case: stylized-concept. ONE original native64x64 pixel-art inventory icon for a fantasy medieval hunting game, matching the reference gear and food's restrained natural palette and dark warm outline. ONE master medieval hunter's expedition backpack, deep forest-green canvas panels with rich dark brown leather framework, finely stitched reinforcements, aged brass buckles, cream wool top roll and two organized compact side pouches. Premium but practical, distinctive taller balanced silhouette, subtle woodland leaf embossing, no jewels. Three-quarter FRONT inventory view showing flap, straps and side volume; keep upright. Entire single object centered on TRUE transparent background with generous 4-native-pixel transparent margin. Crisp large deliberate pixel clusters; dark warm two-native-pixel outer contour, top-left highlights, limited32-color palette, no antialiasing, no smooth gradients, no blurred texture, no glossy3D or photorealism. Designed to remain recognizable at32x32. No text, level digits, frame, UI, hands, character, floor, drop shadow, multiple objects, contact sheet or extra gear.",
+      "kind": "Backpack",
+      "source": "Sources/Backpack_Lv5.png",
+      "reference": "Assets/_Game/VFX/Textures/Gear/wolf_hide_vest.png"
+    },
+    {
+      "id": "Knife_Lv1",
+      "title": "Dao I",
+      "prompt": "Use case: stylized-concept. ONE original native64x64 pixel-art inventory icon for a fantasy medieval hunting game, matching the reference gear and food's restrained natural palette and dark warm outline. ONE beginner hunter's skinning knife, short slightly curved worn grey iron blade with a bright clean cutting edge and a weathered brown oak handle held by two dark pins, plain iron bolster. Utility butcher/skinning tool, modest simple silhouette, no blood. Diagonal orientation from handle at LOWER LEFT to blade tip at UPPER RIGHT, about35degrees, strongly readable broad blade and grip. Blade and handle together occupy86% square diagonal; avoid long horizontal needle silhouette. Entire single object centered on TRUE transparent background with generous 4-native-pixel transparent margin. Crisp large deliberate pixel clusters; dark warm two-native-pixel outer contour, top-left highlights, limited32-color palette, no antialiasing, no smooth gradients, no blurred texture, no glossy3D or photorealism. Designed to remain recognizable at32x32. No text, level digits, frame, UI, hands, character, floor, drop shadow, multiple objects, contact sheet or extra gear.",
+      "kind": "Knife",
+      "source": "Sources/Knife_Lv1.png",
+      "reference": "Assets/_Game/VFX/Textures/HuntingGearTiers/ButcherKnife_Lv3.png"
+    },
+    {
+      "id": "Knife_Lv2",
+      "title": "Dao II",
+      "prompt": "Use case: stylized-concept. ONE original native64x64 pixel-art inventory icon for a fantasy medieval hunting game, matching the reference gear and food's restrained natural palette and dark warm outline. ONE improved hunter's skinning knife, a broader clean iron blade with a gently raised drop-point tip, warm brown hardwood grip with TWO brass rivets, a simple iron bolster and dark leather lanyard loop. Robust ordinary medieval tool, clearly superior workmanship to a worn beginner knife, no blood. Diagonal orientation from handle at LOWER LEFT to blade tip at UPPER RIGHT, about35degrees, strongly readable broad blade and grip. Blade and handle together occupy86% square diagonal; avoid long horizontal needle silhouette. Entire single object centered on TRUE transparent background with generous 4-native-pixel transparent margin. Crisp large deliberate pixel clusters; dark warm two-native-pixel outer contour, top-left highlights, limited32-color palette, no antialiasing, no smooth gradients, no blurred texture, no glossy3D or photorealism. Designed to remain recognizable at32x32. No text, level digits, frame, UI, hands, character, floor, drop shadow, multiple objects, contact sheet or extra gear.",
+      "kind": "Knife",
+      "source": "Sources/Knife_Lv2.png",
+      "reference": "Assets/_Game/VFX/Textures/HuntingGearTiers/ButcherKnife_Lv3.png"
+    },
+    {
+      "id": "Knife_Lv3",
+      "title": "Dao III",
+      "prompt": "Use case: stylized-concept. ONE original native64x64 pixel-art inventory icon for a fantasy medieval hunting game, matching the reference gear and food's restrained natural palette and dark warm outline. ONE fine hunter's skinning knife, polished cool steel broad drop-point blade, deer-leather wrapped chestnut grip, small aged-brass bolster and brass endcap, restrained engraved leaf line near blade base. Short useful skinning tool, not a sword, no blood or magical glow. Diagonal orientation from handle at LOWER LEFT to blade tip at UPPER RIGHT, about35degrees, strongly readable broad blade and grip. Blade and handle together occupy86% square diagonal; avoid long horizontal needle silhouette. Entire single object centered on TRUE transparent background with generous 4-native-pixel transparent margin. Crisp large deliberate pixel clusters; dark warm two-native-pixel outer contour, top-left highlights, limited32-color palette, no antialiasing, no smooth gradients, no blurred texture, no glossy3D or photorealism. Designed to remain recognizable at32x32. No text, level digits, frame, UI, hands, character, floor, drop shadow, multiple objects, contact sheet or extra gear.",
+      "kind": "Knife",
+      "source": "Sources/Knife_Lv3.png",
+      "reference": "Assets/_Game/VFX/Textures/HuntingGearTiers/ButcherKnife_Lv3.png"
+    },
+    {
+      "id": "Knife_Lv4",
+      "title": "Dao IV",
+      "prompt": "Use case: stylized-concept. ONE original native64x64 pixel-art inventory icon for a fantasy medieval hunting game, matching the reference gear and food's restrained natural palette and dark warm outline. ONE advanced hunter's skinning knife, strong broad curved cool-steel blade with a crisp silver edge and dark upper spine, charcoal wolf-hide wrapped handle, restrained grey fur knot at the lanyard, silver-iron bolster and endcap. Rugged premium butchering utility knife, no blood, no sword-sized guard. Diagonal orientation from handle at LOWER LEFT to blade tip at UPPER RIGHT, about35degrees, strongly readable broad blade and grip. Blade and handle together occupy86% square diagonal; avoid long horizontal needle silhouette. Entire single object centered on TRUE transparent background with generous 4-native-pixel transparent margin. Crisp large deliberate pixel clusters; dark warm two-native-pixel outer contour, top-left highlights, limited32-color palette, no antialiasing, no smooth gradients, no blurred texture, no glossy3D or photorealism. Designed to remain recognizable at32x32. No text, level digits, frame, UI, hands, character, floor, drop shadow, multiple objects, contact sheet or extra gear.",
+      "kind": "Knife",
+      "source": "Sources/Knife_Lv4.png",
+      "reference": "Assets/_Game/VFX/Textures/HuntingGearTiers/ButcherKnife_Lv3.png"
+    },
+    {
+      "id": "Knife_Lv5",
+      "title": "Dao V",
+      "prompt": "Use case: stylized-concept. ONE original native64x64 pixel-art inventory icon for a fantasy medieval hunting game, matching the reference gear and food's restrained natural palette and dark warm outline. ONE master hunter's skinning knife, beautifully forged broad silver steel blade with a raised drop-point tip and restrained etched woodland leaf detail, deep olive leather grip with dark brown bindings, small aged-brass bolster and sculpted brass pommel. Practical masterwork, tiny bronze pins, no gems, no fantasy glow, no blood. Diagonal orientation from handle at LOWER LEFT to blade tip at UPPER RIGHT, about35degrees, strongly readable broad blade and grip. Blade and handle together occupy86% square diagonal; avoid long horizontal needle silhouette. Entire single object centered on TRUE transparent background with generous 4-native-pixel transparent margin. Crisp large deliberate pixel clusters; dark warm two-native-pixel outer contour, top-left highlights, limited32-color palette, no antialiasing, no smooth gradients, no blurred texture, no glossy3D or photorealism. Designed to remain recognizable at32x32. No text, level digits, frame, UI, hands, character, floor, drop shadow, multiple objects, contact sheet or extra gear.",
+      "kind": "Knife",
+      "source": "Sources/Knife_Lv5.png",
+      "reference": "Assets/_Game/VFX/Textures/HuntingGearTiers/ButcherKnife_Lv3.png"
+    },
+    {
+      "id": "BearMeat",
+      "title": "Thịt gấu",
+      "prompt": "Use case: stylized-concept. ONE original native64x64 pixel-art inventory icon for a fantasy medieval hunting game, matching the reference gear and food's restrained natural palette and dark warm outline. ONE isolated fresh raw bear-meat cut for a medieval hunting game inventory: a thick dark burgundy-red rounded muscle roast with a short off-white fat seam on one side and three broad visible muscle facets. Heavier darker game meat than pink pork, clean butchered ingredient, no blood pool, no plate, no cooked grill marks. Entire single object centered on TRUE transparent background with generous 4-native-pixel transparent margin. Crisp large deliberate pixel clusters; dark warm two-native-pixel outer contour, top-left highlights, limited32-color palette, no antialiasing, no smooth gradients, no blurred texture, no glossy3D or photorealism. Designed to remain recognizable at32x32. No text, level digits, frame, UI, hands, character, floor, drop shadow, multiple objects, contact sheet or extra gear.",
+      "kind": "Material",
+      "source": "Sources/BearMeat.png",
+      "reference": "Assets/_Game/VFX/Textures/Gear/wolf_hide_vest.png"
+    },
+    {
+      "id": "BoneFragment",
+      "title": "Mảnh xương cổ",
+      "prompt": "Use case: stylized-concept. ONE original native64x64 pixel-art inventory icon for a fantasy medieval hunting game, matching the reference gear and food's restrained natural palette and dark warm outline. ONE compact cluster of THREE old ivory bone fragments: one short broken long-bone segment with a clearly hollow end and two smaller chipped angular fragments, subtle ochre age marks. Medieval skeleton monster loot, readable bone silhouette, no skull, no hide or leather, no background shadow. Entire single object centered on TRUE transparent background with generous 4-native-pixel transparent margin. Crisp large deliberate pixel clusters; dark warm two-native-pixel outer contour, top-left highlights, limited32-color palette, no antialiasing, no smooth gradients, no blurred texture, no glossy3D or photorealism. Designed to remain recognizable at32x32. No text, level digits, frame, UI, hands, character, floor, drop shadow, multiple objects, contact sheet or extra gear.",
+      "kind": "Material",
+      "source": "Sources/BoneFragment.png",
+      "reference": "Assets/_Game/VFX/Textures/Gear/wolf_hide_vest.png"
+    },
+    {
+      "id": "ArcaneDust",
+      "title": "Bụi pháp lực",
+      "prompt": "Use case: stylized-concept. ONE original native64x64 pixel-art inventory icon for a fantasy medieval hunting game, matching the reference gear and food's restrained natural palette and dark warm outline. ONE small open brown medieval leather reagent pouch containing a visible mound of muted violet-blue arcane powder, two tiny pale lavender dust grains immediately over the opening. Copper cord tie, powder visibly textured and soft-granular through pixels, not a quartz crystal, no bottle, no giant magical glow or aura. Entire single object centered on TRUE transparent background with generous 4-native-pixel transparent margin. Crisp large deliberate pixel clusters; dark warm two-native-pixel outer contour, top-left highlights, limited32-color palette, no antialiasing, no smooth gradients, no blurred texture, no glossy3D or photorealism. Designed to remain recognizable at32x32. No text, level digits, frame, UI, hands, character, floor, drop shadow, multiple objects, contact sheet or extra gear.",
+      "kind": "Material",
+      "source": "Sources/ArcaneDust.png",
+      "reference": "Assets/_Game/VFX/Textures/Gear/wolf_hide_vest.png"
+    }
+  ]
+}

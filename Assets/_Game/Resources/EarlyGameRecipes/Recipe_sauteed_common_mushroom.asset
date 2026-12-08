@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c6b70b671c01dd4fbce729da8ba3a39, type: 3}
+  m_Name: Recipe_sauteed_common_mushroom
+  m_EditorClassIdentifier: Assembly-CSharp::MineDemo.Restaurant.RecipeDefinition
+  id: sauteed_common_mushroom
+  displayName: "Nấm thường xào"
+  dish: {fileID: 21300000, guid: 1b13d07c8d5c36b4d8518ae5efb0d49b, type: 3}
+  ingredients:
+  - resource: {fileID: 11400000, guid: 7fb5734f1fb06ce47917dd4894a4127d, type: 2}
+    amount: 2
+  - resource: {fileID: 11400000, guid: 87f2ac64248c3d246b7fe94ccb4a7356, type: 2}
+    amount: 1
+  cookSeconds: 4
+  price: 24
+  drink: 0
+  minimumLevel: 2
+  serveXp: 5
+  servingWeight: 0.3

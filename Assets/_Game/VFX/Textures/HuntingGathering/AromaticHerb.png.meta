@@ -1,0 +1,910 @@
+fileFormatVersion: 2
+guid: 763f0486278d5fc44b33d87ecf05e387
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4610613779500799692
+    second: AromaticHerb_0
+  - first:
+      213: -7638135755654009761
+    second: AromaticHerb_1
+  - first:
+      213: -3540708548382197679
+    second: AromaticHerb_2
+  - first:
+      213: 8633501607094042698
+    second: AromaticHerb_3
+  - first:
+      213: 5849060923793312610
+    second: AromaticHerb_4
+  - first:
+      213: 6193741345240983603
+    second: AromaticHerb_5
+  - first:
+      213: 7333889977913601924
+    second: AromaticHerb_6
+  - first:
+      213: 8366792221119581393
+    second: AromaticHerb_7
+  - first:
+      213: -537260988363550737
+    second: AromaticHerb_8
+  - first:
+      213: -4480312789524693881
+    second: AromaticHerb_9
+  - first:
+      213: -2706262423300126927
+    second: AromaticHerb_10
+  - first:
+      213: -2495191922089203985
+    second: AromaticHerb_11
+  - first:
+      213: -2187132541865832208
+    second: AromaticHerb_12
+  - first:
+      213: 1186579595112956995
+    second: AromaticHerb_13
+  - first:
+      213: 2545101453675981137
+    second: AromaticHerb_14
+  - first:
+      213: -2776287072218801648
+    second: AromaticHerb_15
+  - first:
+      213: -4777008119066458099
+    second: AromaticHerb_16
+  - first:
+      213: -4685201908015930124
+    second: AromaticHerb_17
+  - first:
+      213: 3553144572605173870
+    second: AromaticHerb_18
+  - first:
+      213: 7882362223176311374
+    second: AromaticHerb_19
+  - first:
+      213: 7872471855219941360
+    second: AromaticHerb_20
+  - first:
+      213: 6452029476079048827
+    second: AromaticHerb_21
+  - first:
+      213: -5416492058112301729
+    second: AromaticHerb_22
+  - first:
+      213: -3274569896200470382
+    second: AromaticHerb_23
+  - first:
+      213: 272802558893667140
+    second: AromaticHerb_24
+  - first:
+      213: 6057398981328851799
+    second: AromaticHerb_25
+  - first:
+      213: 4806592642502498027
+    second: AromaticHerb_26
+  - first:
+      213: -7576651153603867940
+    second: AromaticHerb_27
+  - first:
+      213: -8046783539776657265
+    second: AromaticHerb_28
+  - first:
+      213: 223116141730578146
+    second: AromaticHerb_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 512
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.10699002}
+  spritePixelsToUnits: 1726.1539
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: AromaticHerb_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1105
+        height: 1371
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc69aabedc03cff30800000000000000
+      internalID: 4610613779500799692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AromaticHerb_1
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 1244
+        width: 19
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5c6802bff3eff590800000000000000
+      internalID: -7638135755654009761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AromaticHerb_2
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 1222
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1587d70b550ecdec0800000000000000
+      internalID: -3540708548382197679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AromaticHerb_3
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 1247
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a40ca9a28fb50d770800000000000000
+      internalID: 8633501607094042698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AromaticHerb_4
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 564
+        width: 30
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26b8158abe90c2150800000000000000
+      internalID: 5849060923793312610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AromaticHerb_5
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 419
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3382db900f694f550800000000000000
+      internalID: 6193741345240983603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AromaticHerb_6
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 417
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48f665b041637c560800000000000000
+      internalID: 7333889977913601924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AromaticHerb_7
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 359
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc85592231dc1470800000000000000
+      internalID: 8366792221119581393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AromaticHerb_8
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 114
+        width: 7
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fef4ae44af34b88f0800000000000000
+      internalID: -537260988363550737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AromaticHerb_9
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 108
+        width: 37
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78cbdb1714bb2d1c0800000000000000
+      internalID: -4480312789524693881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AromaticHerb_10
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 126
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13745361aac617ad0800000000000000
+      internalID: -2706262423300126927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AromaticHerb_11
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 130
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe6e27dba2c4f5dd0800000000000000
+      internalID: -2495191922089203985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AromaticHerb_12
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 126
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f0d3658a8eb5a1e0800000000000000
+      internalID: -2187132541865832208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AromaticHerb_13
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 104
+        width: 40
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3444f60ead3977010800000000000000
+      internalID: 1186579595112956995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AromaticHerb_14
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 114
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 159efaf9944025320800000000000000
+      internalID: 2545101453675981137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AromaticHerb_15
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 112
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01a93e10e95a879d0800000000000000
+      internalID: -2776287072218801648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AromaticHerb_16
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 116
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0803e5ec68a4bdb0800000000000000
+      internalID: -4777008119066458099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AromaticHerb_17
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 114
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f46abb10b1dafeb0800000000000000
+      internalID: -4685201908015930124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AromaticHerb_18
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 78
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e601db5d92e4f4130800000000000000
+      internalID: 3553144572605173870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AromaticHerb_19
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 88
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e42e16feda6c36d60800000000000000
+      internalID: 7882362223176311374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AromaticHerb_20
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 92
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ff15a23173a04d60800000000000000
+      internalID: 7872471855219941360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AromaticHerb_21
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 47
+        width: 45
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b789a0acf963a8950800000000000000
+      internalID: 6452029476079048827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AromaticHerb_22
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 74
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f55ed73cb21c4d4b0800000000000000
+      internalID: -5416492058112301729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AromaticHerb_23
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 83
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29088c067046e82d0800000000000000
+      internalID: -3274569896200470382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AromaticHerb_24
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 78
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 443bca06b7039c300800000000000000
+      internalID: 272802558893667140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AromaticHerb_25
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 31
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7535be0b744301450800000000000000
+      internalID: 6057398981328851799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AromaticHerb_26
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 33
+        width: 31
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be61e5cba8274b240800000000000000
+      internalID: 4806592642502498027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AromaticHerb_27
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 15
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cda436a2be35ad690800000000000000
+      internalID: -7576651153603867940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AromaticHerb_28
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 0
+        width: 141
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f88e6271105145090800000000000000
+      internalID: -8046783539776657265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AromaticHerb_29
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 23
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eeb183e2faa81300800000000000000
+      internalID: 223116141730578146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      AromaticHerb_0: 4610613779500799692
+      AromaticHerb_1: -7638135755654009761
+      AromaticHerb_10: -2706262423300126927
+      AromaticHerb_11: -2495191922089203985
+      AromaticHerb_12: -2187132541865832208
+      AromaticHerb_13: 1186579595112956995
+      AromaticHerb_14: 2545101453675981137
+      AromaticHerb_15: -2776287072218801648
+      AromaticHerb_16: -4777008119066458099
+      AromaticHerb_17: -4685201908015930124
+      AromaticHerb_18: 3553144572605173870
+      AromaticHerb_19: 7882362223176311374
+      AromaticHerb_2: -3540708548382197679
+      AromaticHerb_20: 7872471855219941360
+      AromaticHerb_21: 6452029476079048827
+      AromaticHerb_22: -5416492058112301729
+      AromaticHerb_23: -3274569896200470382
+      AromaticHerb_24: 272802558893667140
+      AromaticHerb_25: 6057398981328851799
+      AromaticHerb_26: 4806592642502498027
+      AromaticHerb_27: -7576651153603867940
+      AromaticHerb_28: -8046783539776657265
+      AromaticHerb_29: 223116141730578146
+      AromaticHerb_3: 8633501607094042698
+      AromaticHerb_4: 5849060923793312610
+      AromaticHerb_5: 6193741345240983603
+      AromaticHerb_6: 7333889977913601924
+      AromaticHerb_7: 8366792221119581393
+      AromaticHerb_8: -537260988363550737
+      AromaticHerb_9: -4480312789524693881
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

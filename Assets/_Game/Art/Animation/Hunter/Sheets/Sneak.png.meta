@@ -1,0 +1,850 @@
+fileFormatVersion: 2
+guid: f4a4d603c942b4c4580902c2bf984e5f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7271638118996987146
+    second: Sneak_0
+  - first:
+      213: 8216927223113766668
+    second: Sneak_1
+  - first:
+      213: 3923792525027724908
+    second: Sneak_2
+  - first:
+      213: -2278710779285963591
+    second: Sneak_3
+  - first:
+      213: -8559252008453336156
+    second: Sneak_4
+  - first:
+      213: 3228180135198708091
+    second: Sneak_5
+  - first:
+      213: -8481414540578615297
+    second: Sneak_6
+  - first:
+      213: -8266687055812817952
+    second: Sneak_7
+  - first:
+      213: -8338653335853356122
+    second: Sneak_8
+  - first:
+      213: -5451858447723060119
+    second: Sneak_9
+  - first:
+      213: 4836109239858761779
+    second: Sneak_10
+  - first:
+      213: 3618111546025737790
+    second: Sneak_11
+  - first:
+      213: -4822691076864212803
+    second: Sneak_12
+  - first:
+      213: 5883831414227676838
+    second: Sneak_13
+  - first:
+      213: 25662372924461524
+    second: Sneak_14
+  - first:
+      213: 3507153557261814463
+    second: Sneak_15
+  - first:
+      213: 1426723518673259622
+    second: Sneak_16
+  - first:
+      213: 1289296065489302505
+    second: Sneak_17
+  - first:
+      213: 2310102490094721007
+    second: Sneak_18
+  - first:
+      213: 6915803810360439942
+    second: Sneak_19
+  - first:
+      213: 7380311342822132733
+    second: Sneak_20
+  - first:
+      213: 3336370470643127532
+    second: Sneak_21
+  - first:
+      213: -5017233693128337683
+    second: Sneak_22
+  - first:
+      213: 6410172325226435869
+    second: Sneak_23
+  - first:
+      213: -1376930254578646203
+    second: Sneak_Down_0
+  - first:
+      213: 510459311282101927
+    second: Sneak_Down_1
+  - first:
+      213: 8014908757985802256
+    second: Sneak_Down_2
+  - first:
+      213: -4179509439499333094
+    second: Sneak_Down_3
+  - first:
+      213: 4408009844932529247
+    second: Sneak_Down_4
+  - first:
+      213: 4343258003782976638
+    second: Sneak_Down_5
+  - first:
+      213: 9079698166901336048
+    second: Sneak_Left_0
+  - first:
+      213: -5204955435304372372
+    second: Sneak_Left_1
+  - first:
+      213: -2952175942592843479
+    second: Sneak_Left_2
+  - first:
+      213: 8231583813969603380
+    second: Sneak_Left_3
+  - first:
+      213: 3667890875588558420
+    second: Sneak_Left_4
+  - first:
+      213: -7096169184569834089
+    second: Sneak_Left_5
+  - first:
+      213: 5307628435039663896
+    second: Sneak_Right_0
+  - first:
+      213: -4775037647628598504
+    second: Sneak_Right_1
+  - first:
+      213: -4881811277754879738
+    second: Sneak_Right_2
+  - first:
+      213: -1275389015636247686
+    second: Sneak_Right_3
+  - first:
+      213: -2118778343681622150
+    second: Sneak_Right_4
+  - first:
+      213: 4919584289803665401
+    second: Sneak_Right_5
+  - first:
+      213: 1121581820043253889
+    second: Sneak_Up_0
+  - first:
+      213: 2817192257339018711
+    second: Sneak_Up_1
+  - first:
+      213: 927616561808463485
+    second: Sneak_Up_2
+  - first:
+      213: 1147401099499607032
+    second: Sneak_Up_3
+  - first:
+      213: -7581316192545516765
+    second: Sneak_Up_4
+  - first:
+      213: -3058209348049406150
+    second: Sneak_Up_5
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sneak_Down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5430a5f8a3924ece0800000000000000
+      internalID: -1376930254578646203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_Down_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 96
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ae92410a04851700800000000000000
+      internalID: 510459311282101927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_Down_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 96
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01839e2fc0daa3f60800000000000000
+      internalID: 8014908757985802256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_Down_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 96
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a12104b0f466ff5c0800000000000000
+      internalID: -4179509439499333094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_Down_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 96
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5cc0ad69956c2d30800000000000000
+      internalID: 4408009844932529247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_Down_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 96
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e744b53942a564c30800000000000000
+      internalID: 4343258003782976638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_Left_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f76be16061910e70800000000000000
+      internalID: 9079698166901336048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_Left_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c67b1fecb9844c7b0800000000000000
+      internalID: -5204955435304372372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_Left_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 921bc4b1f93c707d0800000000000000
+      internalID: -2952175942592843479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_Left_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43b6382bdd57c3270800000000000000
+      internalID: 8231583813969603380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_Left_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45e3a5a6157f6e230800000000000000
+      internalID: 3667890875588558420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_Left_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 64
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79544a749b7558d90800000000000000
+      internalID: -7096169184569834089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_Right_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8173d4ec0fb78a940800000000000000
+      internalID: 5307628435039663896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_Right_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8130bf70f88abbdb0800000000000000
+      internalID: -4775037647628598504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_Right_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 601bce00282504cb0800000000000000
+      internalID: -4881811277754879738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_Right_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7bf0949278ec4ee0800000000000000
+      internalID: -1275389015636247686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_Right_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7ff01b72569892e0800000000000000
+      internalID: -2118778343681622150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_Right_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 32
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fff654b8dfd54440800000000000000
+      internalID: 4919584289803665401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_Up_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 188d63219b8a09f00800000000000000
+      internalID: 1121581820043253889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_Up_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dd4ca29e6da81720800000000000000
+      internalID: 2817192257339018711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_Up_2
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d76dc56295e8fdc00800000000000000
+      internalID: 927616561808463485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_Up_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f3119688336cef00800000000000000
+      internalID: 1147401099499607032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_Up_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32358652711c9c690800000000000000
+      internalID: -7581316192545516765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_Up_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a377cb01dce0f85d0800000000000000
+      internalID: -3058209348049406150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sneak_0: -7271638118996987146
+      Sneak_1: 8216927223113766668
+      Sneak_10: 4836109239858761779
+      Sneak_11: 3618111546025737790
+      Sneak_12: -4822691076864212803
+      Sneak_13: 5883831414227676838
+      Sneak_14: 25662372924461524
+      Sneak_15: 3507153557261814463
+      Sneak_16: 1426723518673259622
+      Sneak_17: 1289296065489302505
+      Sneak_18: 2310102490094721007
+      Sneak_19: 6915803810360439942
+      Sneak_2: 3923792525027724908
+      Sneak_20: 7380311342822132733
+      Sneak_21: 3336370470643127532
+      Sneak_22: -5017233693128337683
+      Sneak_23: 6410172325226435869
+      Sneak_3: -2278710779285963591
+      Sneak_4: -8559252008453336156
+      Sneak_5: 3228180135198708091
+      Sneak_6: -8481414540578615297
+      Sneak_7: -8266687055812817952
+      Sneak_8: -8338653335853356122
+      Sneak_9: -5451858447723060119
+      Sneak_Down_0: -1376930254578646203
+      Sneak_Down_1: 510459311282101927
+      Sneak_Down_2: 8014908757985802256
+      Sneak_Down_3: -4179509439499333094
+      Sneak_Down_4: 4408009844932529247
+      Sneak_Down_5: 4343258003782976638
+      Sneak_Left_0: 9079698166901336048
+      Sneak_Left_1: -5204955435304372372
+      Sneak_Left_2: -2952175942592843479
+      Sneak_Left_3: 8231583813969603380
+      Sneak_Left_4: 3667890875588558420
+      Sneak_Left_5: -7096169184569834089
+      Sneak_Right_0: 5307628435039663896
+      Sneak_Right_1: -4775037647628598504
+      Sneak_Right_2: -4881811277754879738
+      Sneak_Right_3: -1275389015636247686
+      Sneak_Right_4: -2118778343681622150
+      Sneak_Right_5: 4919584289803665401
+      Sneak_Up_0: 1121581820043253889
+      Sneak_Up_1: 2817192257339018711
+      Sneak_Up_2: 927616561808463485
+      Sneak_Up_3: 1147401099499607032
+      Sneak_Up_4: -7581316192545516765
+      Sneak_Up_5: -3058209348049406150
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

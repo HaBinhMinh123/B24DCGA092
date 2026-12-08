@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c6b70b671c01dd4fbce729da8ba3a39, type: 3}
+  m_Name: Recipe_venison_forest_mushroom
+  m_EditorClassIdentifier: Assembly-CSharp::MineDemo.Restaurant.RecipeDefinition
+  id: venison_forest_mushroom
+  displayName: "Hươu om nấm rừng"
+  dish: {fileID: 21300000, guid: d68a2d8e2e7dbb744972d369a8a5043b, type: 3}
+  ingredients:
+  - resource: {fileID: 11400000, guid: 8a9ddbc26e02e794f8a83a97ceba7e01, type: 2}
+    amount: 2
+  - resource: {fileID: 11400000, guid: acf4c884052d4854a99cc5103f77a2c6, type: 2}
+    amount: 2
+  cookSeconds: 7
+  price: 92
+  drink: 0
+  minimumLevel: 7
+  serveXp: 12
+  servingWeight: 0.6

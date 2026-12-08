@@ -1,0 +1,1014 @@
+fileFormatVersion: 2
+guid: 8d0ddea2a20156443bd66b7449b4cea6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1984992926974994423
+    second: Raspberry_0
+  - first:
+      213: -704754347130210748
+    second: Raspberry_1
+  - first:
+      213: -2752799825466819209
+    second: Raspberry_2
+  - first:
+      213: 7476799615341267203
+    second: Raspberry_3
+  - first:
+      213: -7275039219544590496
+    second: Raspberry_4
+  - first:
+      213: 7550322049437984700
+    second: Raspberry_5
+  - first:
+      213: 1998285353772139101
+    second: Raspberry_6
+  - first:
+      213: 8735005542776310786
+    second: Raspberry_7
+  - first:
+      213: 7035210190164965277
+    second: Raspberry_8
+  - first:
+      213: 4079073004901921115
+    second: Raspberry_9
+  - first:
+      213: -727095526471281799
+    second: Raspberry_10
+  - first:
+      213: -1739074117859065090
+    second: Raspberry_11
+  - first:
+      213: 2102961282260963253
+    second: Raspberry_12
+  - first:
+      213: -1477657449853292011
+    second: Raspberry_13
+  - first:
+      213: 1971926333710082162
+    second: Raspberry_14
+  - first:
+      213: -5285449751517828696
+    second: Raspberry_15
+  - first:
+      213: -4307983506887120705
+    second: Raspberry_16
+  - first:
+      213: -3247929053785318666
+    second: Raspberry_17
+  - first:
+      213: -8075242713275029453
+    second: Raspberry_18
+  - first:
+      213: 3950918208763365965
+    second: Raspberry_19
+  - first:
+      213: 7233538982854618905
+    second: Raspberry_20
+  - first:
+      213: -3005213576799092545
+    second: Raspberry_21
+  - first:
+      213: 9028802744902833540
+    second: Raspberry_22
+  - first:
+      213: 1278828717947628211
+    second: Raspberry_23
+  - first:
+      213: -7274185073007727146
+    second: Raspberry_24
+  - first:
+      213: 3917193263303302528
+    second: Raspberry_25
+  - first:
+      213: 5116279277795818620
+    second: Raspberry_26
+  - first:
+      213: 4016972950013811187
+    second: Raspberry_27
+  - first:
+      213: -2370417071116069374
+    second: Raspberry_28
+  - first:
+      213: 8838913867215887635
+    second: Raspberry_29
+  - first:
+      213: -8703846713874098721
+    second: Raspberry_30
+  - first:
+      213: -7119380042024443449
+    second: Raspberry_31
+  - first:
+      213: 7411537356606018629
+    second: Raspberry_32
+  - first:
+      213: -3566015601743228095
+    second: Raspberry_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Raspberry_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1254
+        height: 1230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9081ef92373e374e0800000000000000
+      internalID: -1984992926974994423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raspberry_1
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 931
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 446346db7a53836f0800000000000000
+      internalID: -704754347130210748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raspberry_2
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 321
+        width: 18
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77dfa49c4271cc9d0800000000000000
+      internalID: -2752799825466819209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raspberry_3
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 337
+        width: 14
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3098139e2ade2c760800000000000000
+      internalID: 7476799615341267203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raspberry_4
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 292
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0677208ef5ed90b90800000000000000
+      internalID: -7275039219544590496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raspberry_5
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 255
+        width: 15
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb7ec8096e128c860800000000000000
+      internalID: 7550322049437984700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raspberry_6
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 216
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d52447f11f55bbb10800000000000000
+      internalID: 1998285353772139101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raspberry_7
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 224
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20c0048d249f83970800000000000000
+      internalID: 8735005542776310786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raspberry_8
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 125
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d97bdf0d46612a160800000000000000
+      internalID: 7035210190164965277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raspberry_9
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 123
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b51701e3947cb9830800000000000000
+      internalID: 4079073004901921115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raspberry_10
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 109
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97357e29876d8e5f0800000000000000
+      internalID: -727095526471281799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raspberry_11
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 95
+        width: 48
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef24fe6cd419dd7e0800000000000000
+      internalID: -1739074117859065090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raspberry_12
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 111
+        width: 61
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bf809de4283f2d10800000000000000
+      internalID: 2102961282260963253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raspberry_13
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 79
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 512f8c9d06e4e7be0800000000000000
+      internalID: -1477657449853292011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raspberry_14
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 95
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27027048d80bd5b10800000000000000
+      internalID: 1971926333710082162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raspberry_15
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 53
+        width: 48
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a96a9a547f46a6b0800000000000000
+      internalID: -5285449751517828696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raspberry_16
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 77
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb860cd33d7f634c0800000000000000
+      internalID: -4307983506887120705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raspberry_17
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 102
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fa947ddbb90de2d0800000000000000
+      internalID: -3247929053785318666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raspberry_18
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 63
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3382e286989feef80800000000000000
+      internalID: -8075242713275029453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raspberry_19
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 79
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4a86f19d2b74d630800000000000000
+      internalID: 3950918208763365965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raspberry_20
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 52
+        width: 25
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91f6df54161b26460800000000000000
+      internalID: 7233538982854618905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raspberry_21
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 83
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb085b89c265b46d0800000000000000
+      internalID: -3005213576799092545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raspberry_22
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 79
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48551058240cc4d70800000000000000
+      internalID: 9028802744902833540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raspberry_23
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 63
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ba26d581ff4fb110800000000000000
+      internalID: 1278828717947628211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raspberry_24
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 49
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ddece46737ec0b90800000000000000
+      internalID: -7274185073007727146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raspberry_25
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 47
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08d1fbfc48aac5630800000000000000
+      internalID: 3917193263303302528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raspberry_26
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 10
+        width: 95
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7c36bc55eca00740800000000000000
+      internalID: 5116279277795818620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raspberry_27
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 31
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f91ded7d972fb730800000000000000
+      internalID: 4016972950013811187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raspberry_28
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 0
+        width: 96
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 206da9a9b369a1fd0800000000000000
+      internalID: -2370417071116069374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raspberry_29
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 31
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31d5da7e4512aaa70800000000000000
+      internalID: 8838913867215887635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raspberry_30
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 39
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd555185789b53780800000000000000
+      internalID: -8703846713874098721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raspberry_31
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 17
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c1a0266291e23d90800000000000000
+      internalID: -7119380042024443449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raspberry_32
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 19
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5441a0435f11bd660800000000000000
+      internalID: 7411537356606018629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Raspberry_33
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 17
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 143189a24b7f28ec0800000000000000
+      internalID: -3566015601743228095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Raspberry_0: -1984992926974994423
+      Raspberry_1: -704754347130210748
+      Raspberry_10: -727095526471281799
+      Raspberry_11: -1739074117859065090
+      Raspberry_12: 2102961282260963253
+      Raspberry_13: -1477657449853292011
+      Raspberry_14: 1971926333710082162
+      Raspberry_15: -5285449751517828696
+      Raspberry_16: -4307983506887120705
+      Raspberry_17: -3247929053785318666
+      Raspberry_18: -8075242713275029453
+      Raspberry_19: 3950918208763365965
+      Raspberry_2: -2752799825466819209
+      Raspberry_20: 7233538982854618905
+      Raspberry_21: -3005213576799092545
+      Raspberry_22: 9028802744902833540
+      Raspberry_23: 1278828717947628211
+      Raspberry_24: -7274185073007727146
+      Raspberry_25: 3917193263303302528
+      Raspberry_26: 5116279277795818620
+      Raspberry_27: 4016972950013811187
+      Raspberry_28: -2370417071116069374
+      Raspberry_29: 8838913867215887635
+      Raspberry_3: 7476799615341267203
+      Raspberry_30: -8703846713874098721
+      Raspberry_31: -7119380042024443449
+      Raspberry_32: 7411537356606018629
+      Raspberry_33: -3566015601743228095
+      Raspberry_4: -7275039219544590496
+      Raspberry_5: 7550322049437984700
+      Raspberry_6: 1998285353772139101
+      Raspberry_7: 8735005542776310786
+      Raspberry_8: 7035210190164965277
+      Raspberry_9: 4079073004901921115
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,858 @@
+fileFormatVersion: 2
+guid: 95a9211becc4cc443af9e95413c763e4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4227841125351807916
+    second: LetterCopy_0
+  - first:
+      213: 2019307335265402384
+    second: LetterCopy_1
+  - first:
+      213: 192652761687274814
+    second: LetterCopy_2
+  - first:
+      213: 2677855397618611433
+    second: LetterCopy_3
+  - first:
+      213: 6596375872262387464
+    second: LetterCopy_4
+  - first:
+      213: 7714918042427271840
+    second: LetterCopy_5
+  - first:
+      213: -2781106847138419975
+    second: LetterCopy_6
+  - first:
+      213: 4760203203826419510
+    second: LetterCopy_7
+  - first:
+      213: -6512701476665686345
+    second: LetterCopy_8
+  - first:
+      213: 8775623356423877810
+    second: LetterCopy_9
+  - first:
+      213: -4070411258307511719
+    second: LetterCopy_10
+  - first:
+      213: 5325328773644770106
+    second: LetterCopy_11
+  - first:
+      213: -6941641834362365369
+    second: LetterCopy_12
+  - first:
+      213: -1158274701319051904
+    second: LetterCopy_13
+  - first:
+      213: 1042611384832729773
+    second: LetterCopy_14
+  - first:
+      213: 5259166013298629069
+    second: LetterCopy_15
+  - first:
+      213: -6986782388602653409
+    second: LetterCopy_16
+  - first:
+      213: 8898143229054140228
+    second: LetterCopy_17
+  - first:
+      213: 4179908743772223347
+    second: LetterCopy_18
+  - first:
+      213: -1638422961130715662
+    second: LetterCopy_19
+  - first:
+      213: -842158307307289220
+    second: LetterCopy_20
+  - first:
+      213: -1086173380299716722
+    second: LetterCopy_21
+  - first:
+      213: 2762263902433662310
+    second: LetterCopy_22
+  - first:
+      213: -8871240785632340897
+    second: LetterCopy_23
+  - first:
+      213: -413752425714191065
+    second: LetterCopy_24
+  - first:
+      213: -1713366670367939241
+    second: LetterCopy_25
+  - first:
+      213: -6508158001446795116
+    second: LetterCopy_26
+  - first:
+      213: -101190257828715148
+    second: LetterCopy_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LetterCopy_0
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 1216
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4542e9485e0b355c0800000000000000
+      internalID: -4227841125351807916
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LetterCopy_1
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 1173
+        width: 28
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01eb5da9255060c10800000000000000
+      internalID: 2019307335265402384
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LetterCopy_2
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 1181
+        width: 133
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e353e518aa07ca200800000000000000
+      internalID: 192652761687274814
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LetterCopy_3
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 939
+        width: 190
+        height: 280
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e47be6db47a92520800000000000000
+      internalID: 2677855397618611433
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LetterCopy_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1082
+        height: 1183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 807382f18e80b8b50800000000000000
+      internalID: 6596375872262387464
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LetterCopy_5
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 1173
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aa212e8515e01b60800000000000000
+      internalID: 7714918042427271840
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LetterCopy_6
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 1164
+        width: 41
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fa68e5be068769d0800000000000000
+      internalID: -2781106847138419975
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LetterCopy_7
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 1134
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63700ced793af0240800000000000000
+      internalID: 4760203203826419510
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LetterCopy_8
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 1151
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b60e23438c3e95a0800000000000000
+      internalID: -6512701476665686345
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LetterCopy_9
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 1136
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b4344a82f649c970800000000000000
+      internalID: 8775623356423877810
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LetterCopy_10
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 1132
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95a74dac68ef287c0800000000000000
+      internalID: -4070411258307511719
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LetterCopy_11
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 1127
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3b53490e4e57e940800000000000000
+      internalID: 5325328773644770106
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LetterCopy_12
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 1140
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74a17d0b7855aaf90800000000000000
+      internalID: -6941641834362365369
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LetterCopy_13
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 706
+        width: 43
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0856e83cb4bfcefe0800000000000000
+      internalID: -1158274701319051904
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LetterCopy_14
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 674
+        width: 118
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da2abbfc789187e00800000000000000
+      internalID: 1042611384832729773
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LetterCopy_15
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 624
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc9d875ff9f4cf840800000000000000
+      internalID: 5259166013298629069
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LetterCopy_16
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 417
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1532646f66f90f90800000000000000
+      internalID: -6986782388602653409
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LetterCopy_17
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 262
+        width: 164
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44fb1585f1e8c7b70800000000000000
+      internalID: 8898143229054140228
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LetterCopy_18
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 423
+        width: 134
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 377b71a3bd4020a30800000000000000
+      internalID: 4179908743772223347
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LetterCopy_19
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 369
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f5c5f16ff62349e0800000000000000
+      internalID: -1638422961130715662
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LetterCopy_20
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 300
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c750e404b7d0054f0800000000000000
+      internalID: -842158307307289220
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LetterCopy_21
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 264
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8700ceb0132de0f0800000000000000
+      internalID: -1086173380299716722
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LetterCopy_22
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 81
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66551785268855620800000000000000
+      internalID: 2762263902433662310
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LetterCopy_23
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 63
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f545d6fd18503e480800000000000000
+      internalID: -8871240785632340897
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LetterCopy_24
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 63
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72579586c5e024af0800000000000000
+      internalID: -413752425714191065
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LetterCopy_25
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 70
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 755a9b25716e838e0800000000000000
+      internalID: -1713366670367939241
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LetterCopy_26
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 63
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 498c5a587c06ea5a0800000000000000
+      internalID: -6508158001446795116
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LetterCopy_27
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 39
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 475a3632fff789ef0800000000000000
+      internalID: -101190257828715148
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    outline: []
+    customData:
+    physicsShape: []
+    bones: []
+    spriteID:
+    internalID: 0
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      LetterCopy_0: -4227841125351807916
+      LetterCopy_1: 2019307335265402384
+      LetterCopy_10: -4070411258307511719
+      LetterCopy_11: 5325328773644770106
+      LetterCopy_12: -6941641834362365369
+      LetterCopy_13: -1158274701319051904
+      LetterCopy_14: 1042611384832729773
+      LetterCopy_15: 5259166013298629069
+      LetterCopy_16: -6986782388602653409
+      LetterCopy_17: 8898143229054140228
+      LetterCopy_18: 4179908743772223347
+      LetterCopy_19: -1638422961130715662
+      LetterCopy_2: 192652761687274814
+      LetterCopy_20: -842158307307289220
+      LetterCopy_21: -1086173380299716722
+      LetterCopy_22: 2762263902433662310
+      LetterCopy_23: -8871240785632340897
+      LetterCopy_24: -413752425714191065
+      LetterCopy_25: -1713366670367939241
+      LetterCopy_26: -6508158001446795116
+      LetterCopy_27: -101190257828715148
+      LetterCopy_3: 2677855397618611433
+      LetterCopy_4: 6596375872262387464
+      LetterCopy_5: 7714918042427271840
+      LetterCopy_6: -2781106847138419975
+      LetterCopy_7: 4760203203826419510
+      LetterCopy_8: -6512701476665686345
+      LetterCopy_9: 8775623356423877810
+  mipmapLimitGroupName:
+  pSDRemoveMatte: 0
+  userData:
+  assetBundleName:
+  assetBundleVariant:

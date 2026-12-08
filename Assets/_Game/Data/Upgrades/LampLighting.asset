@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 123044c02bce6fe4c966574d48f16c6f, type: 3}
+  m_Name: LampLighting
+  m_EditorClassIdentifier: Assembly-CSharp::MineDemo.Progression.LampLightingConfig
+  levels:
+  - radius: 3.5
+    intensity: 0.85
+  - radius: 4.5
+    intensity: 0.9
+  - radius: 5.5
+    intensity: 0.95
+  - radius: 6.5
+    intensity: 1
+  - radius: 7.5
+    intensity: 1.05
+  innerRadiusFraction: 0.45
+  lightColor: {r: 1, g: 0.94, b: 0.82, a: 1}

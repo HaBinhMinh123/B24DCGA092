@@ -1,0 +1,85 @@
+{
+  "comment": "Game sound events. Same paths in FMOD Studio (FMOD/MineDemoAudio) and in the Unity fallback (Resources/GameAudioLibrary). clips: files under Assets/_Game/Audio, * = every numbered take (picked at random). volume in dB, pitch = random +- semitones, spatial = 3D at the source, maxDistance in world units. A layer with surface only plays for that Surface value (0 grass, 1 dirt, 2 stone, 3 wood).",
+  "events": [
+    { "path": "Player/Footstep", "bus": "SFX/Player", "volume": -8, "pitch": 1.5, "layers": [
+      { "surface": 0, "clips": ["Player/Footstep/Footstep_Grass_*"] },
+      { "surface": 1, "clips": ["Player/Footstep/Footstep_Dirt_*"] },
+      { "surface": 2, "clips": ["Player/Footstep/Footstep_Stone_*"] },
+      { "surface": 3, "clips": ["Player/Footstep/Footstep_Wood_*"] } ] },
+    { "path": "Player/BowDraw",    "bus": "SFX/Player", "volume": -5, "pitch": 1,   "layers": [ { "clips": ["Player/Bow/Bow_Draw_*"] } ] },
+    { "path": "Player/BowShoot",   "bus": "SFX/Player", "volume": -2, "pitch": 1.5, "layers": [ { "clips": ["Player/Bow/Bow_Shoot_*"] } ] },
+    { "path": "Player/Slash",      "bus": "SFX/Player", "volume": -3, "pitch": 2,   "layers": [ { "clips": ["Player/Slash/Slash_*"] } ] },
+    { "path": "Player/Butcher",    "bus": "SFX/Player", "volume": -4, "pitch": 1.5, "layers": [ { "clips": ["Player/Butcher/Butcher_*"] } ] },
+    { "path": "Player/EquipBow",   "bus": "SFX/Player", "volume": -5, "pitch": 1,   "layers": [ { "clips": ["Player/Equip/Equip_Bow_*"] } ] },
+    { "path": "Player/EquipBlade", "bus": "SFX/Player", "volume": -5, "pitch": 1,   "layers": [ { "clips": ["Player/Equip/Equip_Blade_*"] } ] },
+    { "path": "Player/Unequip",    "bus": "SFX/Player", "volume": -7, "pitch": 1,   "layers": [ { "clips": ["Player/Equip/Unequip_*"] } ] },
+    { "path": "Player/GatherRustle", "bus": "SFX/Player", "volume": -9, "pitch": 2, "layers": [ { "clips": ["Player/Gather/Rustle_*"] } ] },
+    { "path": "Player/PickBerry",  "bus": "SFX/Player", "volume": -5, "pitch": 2,   "layers": [ { "clips": ["Player/Gather/Pick_Berry_*"] } ] },
+    { "path": "Player/HitFlesh",   "bus": "SFX/Player", "volume": -4, "pitch": 1.5, "spatial": true, "maxDistance": 18, "layers": [ { "clips": ["Player/Hit/Hit_Flesh_*"] } ] },
+    { "path": "Player/ArrowMiss",  "bus": "SFX/Player", "volume": -8, "pitch": 2,   "spatial": true, "maxDistance": 16, "layers": [ { "clips": ["Player/Hit/Arrow_Miss_*"] } ] },
+
+    { "path": "Animals/Rabbit/Idle",  "bus": "SFX/Animals", "volume": -14, "pitch": 1.5, "spatial": true, "maxDistance": 9,  "layers": [ { "clips": ["Animals/Rabbit/Rabbit_Idle_*"] } ] },
+    { "path": "Animals/Rabbit/Hurt",  "bus": "SFX/Animals", "volume": -5,  "pitch": 1.5, "spatial": true, "maxDistance": 16, "layers": [ { "clips": ["Animals/Rabbit/Rabbit_Hurt_*"] } ] },
+    { "path": "Animals/Rabbit/Death", "bus": "SFX/Animals", "volume": -4,  "pitch": 1,   "spatial": true, "maxDistance": 16, "layers": [ { "clips": ["Animals/Rabbit/Rabbit_Death_*"] } ] },
+    { "path": "Animals/Chicken/Idle",  "bus": "SFX/Animals", "volume": -12, "pitch": 1.5, "spatial": true, "maxDistance": 11, "layers": [ { "clips": ["Animals/Chicken/Chicken_Idle_*"] } ] },
+    { "path": "Animals/Chicken/Hurt",  "bus": "SFX/Animals", "volume": -4,  "pitch": 1.5, "spatial": true, "maxDistance": 16, "layers": [ { "clips": ["Animals/Chicken/Chicken_Hurt_*"] } ] },
+    { "path": "Animals/Chicken/Death", "bus": "SFX/Animals", "volume": -4,  "pitch": 1,   "spatial": true, "maxDistance": 16, "layers": [ { "clips": ["Animals/Chicken/Chicken_Death_*"] } ] },
+    { "path": "Animals/Bird/Idle",  "bus": "SFX/Animals", "volume": -12, "pitch": 2,   "spatial": true, "maxDistance": 12, "layers": [ { "clips": ["Animals/Bird/Bird_Idle_*"] } ] },
+    { "path": "Animals/Bird/Hurt",  "bus": "SFX/Animals", "volume": -5,  "pitch": 1.5, "spatial": true, "maxDistance": 16, "layers": [ { "clips": ["Animals/Bird/Bird_Hurt_*"] } ] },
+    { "path": "Animals/Bird/Death", "bus": "SFX/Animals", "volume": -5,  "pitch": 1,   "spatial": true, "maxDistance": 16, "layers": [ { "clips": ["Animals/Bird/Bird_Death_*"] } ] },
+    { "path": "Animals/Deer/Idle", "bus": "SFX/Animals", "volume": -13, "pitch": 1.5, "spatial": true, "maxDistance": 9, "layers": [ { "clips": ["Animals/Deer/Deer_Idle_*"] } ] },
+    { "path": "Animals/Deer/Alert", "bus": "SFX/Animals", "volume": -6, "pitch": 1, "spatial": true, "maxDistance": 14, "layers": [ { "clips": ["Animals/Deer/Deer_Alert_*"] } ] },
+    { "path": "Animals/Deer/Hurt", "bus": "SFX/Animals", "volume": -5, "pitch": 1.5, "spatial": true, "maxDistance": 16, "layers": [ { "clips": ["Animals/Deer/Deer_Hurt_*"] } ] },
+    { "path": "Animals/Deer/Death", "bus": "SFX/Animals", "volume": -4, "pitch": 1, "spatial": true, "maxDistance": 16, "layers": [ { "clips": ["Animals/Deer/Deer_Death_*"] } ] },
+    { "path": "Animals/Stag/Idle", "bus": "SFX/Animals", "volume": -11, "pitch": 1, "spatial": true, "maxDistance": 18, "layers": [ { "clips": ["Animals/Deer/Stag_Call_*", "Animals/Deer/Deer_Idle_*"] } ] },
+    { "path": "Animals/Stag/Alert", "bus": "SFX/Animals", "volume": -5, "pitch": 1, "spatial": true, "maxDistance": 14, "layers": [ { "clips": ["Animals/Deer/Deer_Alert_*"] } ] },
+    { "path": "Animals/Stag/Hurt", "bus": "SFX/Animals", "volume": -5, "pitch": 1, "spatial": true, "maxDistance": 16, "layers": [ { "clips": ["Animals/Deer/Deer_Hurt_*"] } ] },
+    { "path": "Animals/Stag/Death", "bus": "SFX/Animals", "volume": -4, "pitch": 1, "spatial": true, "maxDistance": 16, "layers": [ { "clips": ["Animals/Deer/Deer_Death_*"] } ] },
+    { "path": "Animals/Wolf/Idle", "bus": "SFX/Animals", "volume": -10, "pitch": 1, "spatial": true, "maxDistance": 22, "layers": [ { "clips": ["Animals/Wolf/Wolf_Idle_*"] } ] },
+    { "path": "Animals/Wolf/Alert", "bus": "SFX/Animals", "volume": -4, "pitch": 1, "spatial": true, "maxDistance": 16, "layers": [ { "clips": ["Animals/Wolf/Wolf_Alert_*"] } ] },
+    { "path": "Animals/Wolf/Attack", "bus": "SFX/Animals", "volume": -3, "pitch": 1.5, "spatial": true, "maxDistance": 16, "layers": [ { "clips": ["Animals/Wolf/Wolf_Attack_*"] } ] },
+    { "path": "Animals/Wolf/Hurt", "bus": "SFX/Animals", "volume": -4, "pitch": 1.5, "spatial": true, "maxDistance": 16, "layers": [ { "clips": ["Animals/Wolf/Wolf_Hurt_*"] } ] },
+    { "path": "Animals/Wolf/Death", "bus": "SFX/Animals", "volume": -4, "pitch": 1, "spatial": true, "maxDistance": 16, "layers": [ { "clips": ["Animals/Wolf/Wolf_Death_*"] } ] },
+    { "path": "Animals/Boar/Idle", "bus": "SFX/Animals", "volume": -12, "pitch": 1.5, "spatial": true, "maxDistance": 11, "layers": [ { "clips": ["Animals/Boar/Boar_Idle_*"] } ] },
+    { "path": "Animals/Boar/Alert", "bus": "SFX/Animals", "volume": -4, "pitch": 1, "spatial": true, "maxDistance": 16, "layers": [ { "clips": ["Animals/Boar/Boar_Alert_*"] } ] },
+    { "path": "Animals/Boar/Attack", "bus": "SFX/Animals", "volume": -4, "pitch": 1, "spatial": true, "maxDistance": 16, "layers": [ { "clips": ["Animals/Boar/Boar_Attack_*"] } ] },
+    { "path": "Animals/Boar/Hurt", "bus": "SFX/Animals", "volume": -4, "pitch": 1.5, "spatial": true, "maxDistance": 16, "layers": [ { "clips": ["Animals/Boar/Boar_Hurt_*"] } ] },
+    { "path": "Animals/Boar/Death", "bus": "SFX/Animals", "volume": -4, "pitch": 1, "spatial": true, "maxDistance": 16, "layers": [ { "clips": ["Animals/Boar/Boar_Death_*"] } ] },
+    { "path": "Animals/Bear/Idle", "bus": "SFX/Animals", "volume": -10, "pitch": 1, "spatial": true, "maxDistance": 16, "layers": [ { "clips": ["Animals/Bear/Bear_Idle_*"] } ] },
+    { "path": "Animals/Bear/Alert", "bus": "SFX/Animals", "volume": -3, "pitch": 1, "spatial": true, "maxDistance": 20, "layers": [ { "clips": ["Animals/Bear/Bear_Alert_*"] } ] },
+    { "path": "Animals/Bear/Attack", "bus": "SFX/Animals", "volume": -3, "pitch": 1, "spatial": true, "maxDistance": 18, "layers": [ { "clips": ["Animals/Bear/Bear_Attack_*"] } ] },
+    { "path": "Animals/Bear/Hurt", "bus": "SFX/Animals", "volume": -4, "pitch": 1, "spatial": true, "maxDistance": 16, "layers": [ { "clips": ["Animals/Bear/Bear_Hurt_*"] } ] },
+    { "path": "Animals/Bear/Death", "bus": "SFX/Animals", "volume": -3, "pitch": 1, "spatial": true, "maxDistance": 18, "layers": [ { "clips": ["Animals/Bear/Bear_Death_*"] } ] },
+    { "path": "Animals/Skeleton/Idle", "bus": "SFX/Animals", "volume": -12, "pitch": 2, "spatial": true, "maxDistance": 10, "layers": [ { "clips": ["Animals/Skeleton/Skeleton_Idle_*"] } ] },
+    { "path": "Animals/Skeleton/Alert", "bus": "SFX/Animals", "volume": -5, "pitch": 1, "spatial": true, "maxDistance": 16, "layers": [ { "clips": ["Animals/Skeleton/Skeleton_Alert_*"] } ] },
+    { "path": "Animals/Skeleton/Attack", "bus": "SFX/Animals", "volume": -4, "pitch": 2, "spatial": true, "maxDistance": 16, "layers": [ { "clips": ["Animals/Skeleton/Skeleton_Attack_*"] } ] },
+    { "path": "Animals/Skeleton/Cast", "bus": "SFX/Animals", "volume": -5, "pitch": 1, "spatial": true, "maxDistance": 18, "layers": [ { "clips": ["Animals/Skeleton/Skeleton_Cast_*"] } ] },
+    { "path": "Animals/Skeleton/Hurt", "bus": "SFX/Animals", "volume": -4, "pitch": 2, "spatial": true, "maxDistance": 16, "layers": [ { "clips": ["Animals/Skeleton/Skeleton_Hurt_*"] } ] },
+    { "path": "Animals/Skeleton/Death", "bus": "SFX/Animals", "volume": -3, "pitch": 1, "spatial": true, "maxDistance": 16, "layers": [ { "clips": ["Animals/Skeleton/Skeleton_Death_*"] } ] },
+
+    { "path": "Ambience/Hub", "bus": "Ambience", "volume": -6, "loop": true, "layers": [
+      { "clips": ["Ambience/Amb_Hub_Birds"], "volume": 0 },
+      { "clips": ["Ambience/Amb_Hub_Village"], "volume": -7 } ] },
+    { "path": "Ambience/Hunt", "bus": "Ambience", "volume": -5, "loop": true, "layers": [
+      { "clips": ["Ambience/Amb_Hunt_Forest"], "volume": 0 },
+      { "clips": ["Ambience/Amb_Hunt_Wind"], "volume": -10 } ] },
+    { "path": "Ambience/WaterFlow", "bus": "Ambience", "volume": -9, "loop": true, "spatial": true, "maxDistance": 9, "layers": [
+      { "clips": ["Ambience/Amb_Water_River"], "volume": 0 },
+      { "clips": ["Ambience/Amb_Water_Babble"], "volume": -7 } ] },
+    { "path": "Ambience/WaterStill", "bus": "Ambience", "volume": -14, "loop": true, "spatial": true, "maxDistance": 7, "layers": [
+      { "clips": ["Ambience/Amb_Water_River"], "volume": 0 } ] },
+    { "path": "Ui/Celebrate", "bus": "SFX/Ui", "volume": -3, "layers": [ { "clips": ["Ui/Celebrate_*"] } ] },
+    { "path": "Ui/Coins", "bus": "SFX/Ui", "volume": -6, "pitch": 1, "layers": [ { "clips": ["Ui/Coins_*"] } ] },
+    { "path": "Ui/RestaurantOpen", "bus": "SFX/Ui", "volume": -3, "layers": [
+      { "clips": ["Ui/Open_Bell_*"], "volume": -2 },
+      { "clips": ["Ui/Open_Fanfare_*"], "volume": 0 } ] },
+    { "path": "Npc/Talk", "bus": "SFX/Npc", "volume": -6, "pitch": 1.5, "layers": [ { "clips": ["Npc/Npc_Talk_*"] } ] },
+    { "path": "Npc/ElderTalk", "bus": "SFX/Npc", "volume": -4, "pitch": 0.8, "layers": [ { "clips": ["Npc/Npc_Elder_Talk_*"] } ] },
+    { "path": "Ambience/Restaurant", "bus": "Ambience", "volume": -9, "loop": true, "layers": [
+      { "clips": ["Ambience/Music_Restaurant_Lively"], "volume": 0 } ] },
+    { "path": "Ambience/Home", "bus": "Ambience", "volume": -11, "loop": true, "layers": [
+      { "clips": ["Ambience/Music_Home_Gentle"], "volume": 0 } ] },
+    { "path": "Ambience/Opening", "bus": "Ambience", "volume": -8, "loop": true, "layers": [
+      { "clips": ["Ambience/Music_Opening_Memories"], "volume": 0 } ] }
+  ]
+}

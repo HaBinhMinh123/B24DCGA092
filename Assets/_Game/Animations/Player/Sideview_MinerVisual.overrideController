@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Sideview_MinerVisual
+  m_Controller: {fileID: 9100000, guid: c95f9168f8b71de47a8854a5e9979a31, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: c1431ea4b7f60d8428c408e7afaccf68, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 5020666f76cbd9544a4f0beee5ecf105, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: c14c5c210b40dd747b858e0bb3e4705a, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 57b9048bdd414084e800f3111aa5dedf, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: df0f4c74fe14f8246af9127c3cded55d, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 73b94da7f50f7194f951123c640466df, type: 2}

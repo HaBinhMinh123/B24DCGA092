@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41da0ce4b094297439dd7a9bad2a8cda, type: 3}
+  m_Name: GameSessionConfiguration
+  m_EditorClassIdentifier: Assembly-CSharp::MineDemo.Progression.GameSessionConfiguration
+  resources:
+  - {fileID: 11400000, guid: 4037fde0f825e4948af247ef7ecbc664, type: 2}
+  - {fileID: 11400000, guid: cbb4f6f335718334fa7d8e4e4f058db3, type: 2}
+  - {fileID: 11400000, guid: 080d2747002117248a850a3099997ba9, type: 2}
+  - {fileID: 11400000, guid: 4221522ce82786742b745339ac701e84, type: 2}
+  - {fileID: 11400000, guid: aebf9986d18a076488b3dce328ff4002, type: 2}
+  - {fileID: 11400000, guid: 6a0fa8432fed7614cb22a6899048f03e, type: 2}
+  - {fileID: 11400000, guid: fc52b9fbf1ebca64996cb3e5b46201e1, type: 2}
+  - {fileID: 11400000, guid: 7fb5734f1fb06ce47917dd4894a4127d, type: 2}
+  - {fileID: 11400000, guid: ce8efa4086b7b0147ab756326ab23767, type: 2}
+  - {fileID: 11400000, guid: 87f2ac64248c3d246b7fe94ccb4a7356, type: 2}
+  - {fileID: 11400000, guid: 0a1254f540635854cbd5cf769e9774a4, type: 2}
+  - {fileID: 11400000, guid: 8a9ddbc26e02e794f8a83a97ceba7e01, type: 2}
+  - {fileID: 11400000, guid: 66426b8ad99e34047bff3bb7b6460eb6, type: 2}
+  - {fileID: 11400000, guid: 45c34b5d48664434e8e72a5a26dc5320, type: 2}
+  - {fileID: 11400000, guid: acf4c884052d4854a99cc5103f77a2c6, type: 2}
+  - {fileID: 11400000, guid: 30b624c37d1158543a1272046cf3be42, type: 2}
+  - {fileID: 11400000, guid: 7e652ca5fbf18b4408d1caeec8823415, type: 2}
+  - {fileID: 11400000, guid: d9977cdb21821014bb089f0865603edb, type: 2}
+  - {fileID: 11400000, guid: 786b9790a55c2e14aa8295a6cb553652, type: 2}
+  - {fileID: 11400000, guid: f53e7c8cd4b2b3e41b9d01d347e2beee, type: 2}
+  - {fileID: 11400000, guid: 7f362bf06fc25cd43ac0655fb2746e2f, type: 2}
+  - {fileID: 11400000, guid: 41b94bb5b10447f45b1fac4785f995cf, type: 2}
+  - {fileID: 11400000, guid: 6a0da7939c8ad3942843e4b7d5f2526c, type: 2}
+  - {fileID: 11400000, guid: 3e57a0682867f9342b7fffda7ab67278, type: 2}
+  - {fileID: 11400000, guid: ce2f43ccb06df8647a31b040d8433edd, type: 2}
+  - {fileID: 11400000, guid: c36ef79c5fb400744a8ae46cffd7e5a4, type: 2}
+  - {fileID: 11400000, guid: 500529a1d48f59044a256035eb8ef81e, type: 2}
+  - {fileID: 11400000, guid: e9d401ed65203b3428577972fb601caa, type: 2}
+  - {fileID: 11400000, guid: d80f2878264d8cc458ab5f41cf56419f, type: 2}
+  - {fileID: 11400000, guid: 33f003a6c7cd3a04b9e9350a586be441, type: 2}
+  - {fileID: 11400000, guid: 76087a4b2542f9f42a0f4a3a2a86d5b3, type: 2}
+  - {fileID: 11400000, guid: 2b575fab244852641b40158891217988, type: 2}
+  - {fileID: 11400000, guid: 379fce79c5773a94d9ccef62f45f00ac, type: 2}
+  - {fileID: 11400000, guid: f448b44a711d6e740af3abee9127b752, type: 2}
+  - {fileID: 11400000, guid: 986b121af8bc60f43bbd52c84477c309, type: 2}
+  - {fileID: 11400000, guid: e3416e6ff3ea9a540bdba05906bcf11b, type: 2}
+  - {fileID: 11400000, guid: 9cd5687748a74a14482ecde19fa75128, type: 2}
+  - {fileID: 11400000, guid: 2bcb0587578be6444b575fb266803301, type: 2}
+  - {fileID: 11400000, guid: dcb526a8801db523b309b1bf60014ee9, type: 2}
+  - {fileID: 11400000, guid: 02464b2932fa24f1c2b66657c7ca2b47, type: 2}
+  - {fileID: 11400000, guid: 511216a336c55b42ab766f6b589cfde6, type: 2}
+  - {fileID: 11400000, guid: ed570a84c6c9292277fa657855f9dd45, type: 2}
+  - {fileID: 11400000, guid: 7fc366a657e3c58a7acdca926056fb86, type: 2}
+  - {fileID: 11400000, guid: 4865b0786be3d0ecf35231b4d05b5529, type: 2}
+  - {fileID: 11400000, guid: 7eb1f85373e5821b7d78cf65ad96d59e, type: 2}
+  - {fileID: 11400000, guid: 10d549bbb0771c6aa800e821129c1995, type: 2}
+  - {fileID: 11400000, guid: d0e9c5d7e6d8d5194c0932ea8bc4106a, type: 2}
+  - {fileID: 11400000, guid: dd7f1ac912e00b82dbb9bf966699036f, type: 2}
+  - {fileID: 11400000, guid: 71634287d6d89f5c0962b15225beb1c9, type: 2}
+  - {fileID: 11400000, guid: 2798879614db78e584802e872fd9453d, type: 2}
+  - {fileID: 11400000, guid: 09522e6b53a554ee954d8ab67927b55a, type: 2}
+  - {fileID: 11400000, guid: 66233d9781b32935337c7c2bcab37dcb, type: 2}
+  - {fileID: 11400000, guid: 664d7f84e62c1ff036d0423b4326fac9, type: 2}
+  - {fileID: 11400000, guid: a941cef30088775355bf52f5bdcece92, type: 2}
+  - {fileID: 11400000, guid: 3c589c938603ccbdfc6012fc3dea0bcb, type: 2}
+  - {fileID: 11400000, guid: 52512a0fedf5880950f66a56f1487ba5, type: 2}
+  - {fileID: 11400000, guid: 6483619212a953b925ae57eaa9720a4c, type: 2}
+  upgrades:
+  - {fileID: 11400000, guid: 82acc5a6614c4c140b835cfd6918afd4, type: 2}
+  - {fileID: 11400000, guid: b6a94d615a356b240b7c9d1c726a7aa7, type: 2}
+  - {fileID: 11400000, guid: 05357c5a7be06f749affa05d6fbbc3e5, type: 2}
+  - {fileID: 11400000, guid: 087637f7f0af9a04fb53626efca0184d, type: 2}
+  - {fileID: 11400000, guid: 5bae5deda4db13a49a0df7af2197a767, type: 2}
+  - {fileID: 11400000, guid: d991890ea9a5cf847a844631c5cc0fd2, type: 2}
+  demoData: {fileID: 11400000, guid: 0927a17c37204c4489a988def1da6b6a, type: 2}
+  characterName: "Thợ săn"
+  maxHealth: 100
+  maxStamina: 100
+  maxCarryWeight: 30

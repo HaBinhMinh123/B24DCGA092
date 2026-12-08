@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0415aec4a448df54384e5ef8e4d597e4, type: 3}
+  m_Name: deer_leather_lv1_vest
+  m_EditorClassIdentifier: Assembly-CSharp::MineDemo.Mining.ResourceDefinition
+  tool: 0
+  id: deer_leather_lv1_vest
+  displayName: "Áo da hươu"
+  sprite: {fileID: 21300000, guid: 0be809cd66f960e4fac383eadb1953c7, type: 3}
+  worldMaterial: {fileID: 0}
+  sellingPrice: 90
+  weight: 1.5
+  food: 0
+  buyPrice: 300
+  wear: 1
+  damageReduction: 0.16
+  carryBonus: 0
+  speedBonus: 0
+  maxDurability: 0
+  minimumCharacterLevel: 5
+  merchantFromDay: 6
+  gatherXp: 0
