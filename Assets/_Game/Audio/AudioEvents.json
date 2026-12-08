@@ -1,5 +1,5 @@
 {
-  "comment": "Game sound events. Same paths in FMOD Studio (FMOD/MineDemoAudio) and in the Unity fallback (Resources/GameAudioLibrary). clips: files under Assets/_Game/Audio, * = every numbered take (picked at random). volume in dB, pitch = random +- semitones, spatial = 3D at the source, maxDistance in world units. A layer with surface only plays for that Surface value (0 grass, 1 dirt, 2 stone, 3 wood).",
+  "comment": "Game sound events. Same paths in FMOD Studio (FMOD/HuntAudio) and in the Unity fallback (Resources/GameAudioLibrary). clips: files under Assets/_Game/Audio, * = every numbered take (picked at random). volume in dB, pitch = random +- semitones, spatial = 3D at the source, maxDistance in world units. A layer with surface only plays for that Surface value (0 grass, 1 dirt, 2 stone, 3 wood).",
   "events": [
     { "path": "Player/Footstep", "bus": "SFX/Player", "volume": -8, "pitch": 1.5, "layers": [
       { "surface": 0, "clips": ["Player/Footstep/Footstep_Grass_*"] },

@@ -147,15 +147,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
   m_Name: bank:/Ambience.bank
   m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorBankRef
-  Path: FMOD/MineDemoAudio/Build/Desktop/Ambience.bank
+  Path: FMOD/HuntAudio/Build/Desktop/Ambience.bank
   Name: Ambience
   StudioPath: bank:/Ambience
-  lastModified: 639323417805282832
+  lastModified: 639323533334629269
   FileSizes:
   - Name: Desktop
     Value: 2529504
   - Name: HTML5
-    Value: 2529504
+    Value: 2013920
   Exists: 1
 --- !u!114 &-6119984371485743891
 MonoBehaviour:
@@ -838,7 +838,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: 8869499148707608706}
   cacheVersion: 131861
-  cacheTime: 639323417816498525
+  cacheTime: 639323533334727186
   SerializableEventsDict:
   - key: event:/Ambience/Restaurant
     index: 0
@@ -1463,15 +1463,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
   m_Name: bank:/SFX.bank
   m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorBankRef
-  Path: FMOD/MineDemoAudio/Build/Desktop/SFX.bank
+  Path: FMOD/HuntAudio/Build/Desktop/SFX.bank
   Name: SFX
   StudioPath: bank:/SFX
-  lastModified: 639323417816498525
+  lastModified: 639323533334727186
   FileSizes:
   - Name: Desktop
     Value: 1053824
   - Name: HTML5
-    Value: 1053824
+    Value: 998464
   Exists: 1
 --- !u!114 &4434930454553322672
 MonoBehaviour:
@@ -1512,10 +1512,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
   m_Name: bank:/Master.bank
   m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorBankRef
-  Path: FMOD/MineDemoAudio/Build/Desktop/Master.bank
+  Path: FMOD/HuntAudio/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639323417805344018
+  lastModified: 639323533334644526
   FileSizes:
   - Name: Desktop
     Value: 1720
@@ -1966,10 +1966,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
   m_Name: bank:/Master.strings.bank
   m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorBankRef
-  Path: FMOD/MineDemoAudio/Build/Desktop/Master.strings.bank
+  Path: FMOD/HuntAudio/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639323417805379475
+  lastModified: 639323533334644526
   FileSizes:
   - Name: Desktop
     Value: 3756
