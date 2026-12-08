@@ -1,5 +1,5 @@
 {
-  "comment": "Game sound events. Same paths in FMOD Studio (FMOD/HuntAudio) and in the Unity fallback (Resources/GameAudioLibrary). clips: files under Assets/_Game/Audio, * = every numbered take (picked at random). volume in dB, pitch = random +- semitones, spatial = 3D at the source, maxDistance in world units. A layer with surface only plays for that Surface value (0 grass, 1 dirt, 2 stone, 3 wood).",
+  "comment": "Danh sách event âm thanh. path trùng tên event trong FMOD Studio (FMOD/HuntAudio). volume tính bằng dB, pitch là độ lệch ngẫu nhiên (nửa cung), spatial = âm 3D, surface: 0 cỏ, 1 đất, 2 đá, 3 gỗ.",
   "events": [
     { "path": "Player/Footstep", "bus": "SFX/Player", "volume": -8, "pitch": 1.5, "layers": [
       { "surface": 0, "clips": ["Player/Footstep/Footstep_Grass_*"] },
@@ -80,6 +80,12 @@
     { "path": "Ambience/Home", "bus": "Ambience", "volume": -11, "loop": true, "layers": [
       { "clips": ["Ambience/Music_Home_Gentle"], "volume": 0 } ] },
     { "path": "Ambience/Opening", "bus": "Ambience", "volume": -8, "loop": true, "layers": [
-      { "clips": ["Ambience/Music_Opening_Memories"], "volume": 0 } ] }
+      { "clips": ["Ambience/Music_Opening_Memories"], "volume": 0 } ] },
+    { "path": "Ambience/MainMenu", "bus": "Ambience", "volume": -6, "loop": true, "layers": [
+      { "clips": ["Ambience/Music_Menu_Campfire"], "volume": 0 },
+      { "clips": ["Ambience/Amb_Menu_Campfire"], "volume": -5 },
+      { "clips": ["Ambience/Amb_Menu_Night"], "volume": -9 } ] },
+    { "path": "Ui/MenuMove", "bus": "SFX/Ui", "volume": -10, "pitch": 1, "layers": [ { "clips": ["Ui/Ui_Menu_Move_*"] } ] },
+    { "path": "Ui/MenuConfirm", "bus": "SFX/Ui", "volume": -6, "layers": [ { "clips": ["Ui/Ui_Menu_Confirm_*"] } ] }
   ]
 }

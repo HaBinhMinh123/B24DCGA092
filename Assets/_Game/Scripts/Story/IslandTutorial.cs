@@ -103,7 +103,8 @@ namespace MineDemo.World
             if (!Session.TutorialActive)
             {
                 if (guide) guide.gameObject.SetActive(false);
-                if (StoryAllowed) { CreateOverlay(); overlay.SetActive(false); }
+                CreateOverlay();
+                overlay.SetActive(false);
                 if (QuestLessonRunning && Where == Area.Hub) { while (SceneTransition.IsLoading) yield return null; yield return null; StartQuestLesson(); }
                 yield break;
             }
@@ -1350,14 +1351,13 @@ namespace MineDemo.World
             }
         }
 
-        bool StoryAllowed => Session.TutorialStep != Step.None || !System.Environment.GetCommandLineArgs().Any(a => a.StartsWith("--") && a.EndsWith("-check"));
         CharacterStatsUI stats;
         bool statsOpened;
         float statsClosedFor;
         public bool LevelLessonRunning { get; private set; }
         bool StoryMoments()
         {
-            if (!StoryAllowed || Session.TutorialStep == Step.Arrival || SceneTransition.IsLoading) return false;
+            if (Session.TutorialStep == Step.Arrival || SceneTransition.IsLoading) return false;
             if (!Session.LevelLessonDone && !busy && Session.Level.UnspentPoints > 0 && !player.GameplayBlocked && !LevelLessonRunning)
             {
                 LevelLessonRunning = true;
@@ -1479,7 +1479,7 @@ namespace MineDemo.World
         {
             AnimateStoryGuest();
             if (storyRunning) return true;
-            if (!StoryAllowed || busy || player == null || player.GameplayBlocked || SceneTransition.IsLoading || LevelLessonRunning) return false;
+            if (busy || player == null || player.GameplayBlocked || SceneTransition.IsLoading || LevelLessonRunning) return false;
             if (Session.TutorialStep == Step.Arrival || QuestLessonRunning) return false;
             bool storyTime = !Session.TutorialActive || Session.TutorialStep == Step.Sleep && Where == Area.Home;
             if (ChapterOne.SoupDue && storyTime && (Where == Area.Home || Where == Area.Restaurant && RestaurantQuiet))
@@ -1787,7 +1787,6 @@ namespace MineDemo.World
 
         void StoryToast(string text)
         {
-            if (!StoryAllowed) return;
             if (overlay == null) CreateOverlay();
             if (panel == null) return;
             if (!Session.TutorialActive)

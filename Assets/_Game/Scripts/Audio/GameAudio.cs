@@ -72,7 +72,7 @@ namespace MineDemo.Audio
         }
 
         public static string AmbienceFor(string scene) =>
-            scene == "HubScene" ? "Ambience/Hub" : scene == "HuntScene" ? "Ambience/Hunt" : scene == "RestaurantScene" ? "Ambience/Restaurant" : scene == "HomeScene" ? "Ambience/Home" : null;
+            scene == "MainMenuScene" ? "Ambience/MainMenu" : scene == "HubScene" ? "Ambience/Hub" : scene == "HuntScene" ? "Ambience/Hunt" : scene == "RestaurantScene" ? "Ambience/Restaurant" : scene == "HomeScene" ? "Ambience/Home" : null;
 
         public static Vector3 ListenerPosition
         {

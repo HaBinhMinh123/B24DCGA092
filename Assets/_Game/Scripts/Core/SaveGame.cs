@@ -51,23 +51,7 @@ namespace MineDemo.Progression
             public bool arrowsGiven;
         }
 
-        public static bool Enabled
-        {
-            get
-            {
-                var args = Environment.GetCommandLineArgs();
-                return args.Any(a => a.StartsWith("--save-path=")) || !args.Any(a => a.StartsWith("--") && a.EndsWith("-check"));
-            }
-        }
-
-        public static string FilePath
-        {
-            get
-            {
-                var custom = Environment.GetCommandLineArgs().FirstOrDefault(a => a.StartsWith("--save-path="));
-                return custom != null ? custom.Substring(12).Trim('"') : Path.Combine(Application.persistentDataPath, "save1.json");
-            }
-        }
+        public static string FilePath => Path.Combine(Application.persistentDataPath, "save1.json");
 
         public static bool IsPlayable(string scene) => Playable.Contains(scene);
         public static event Action Saved;
@@ -116,7 +100,7 @@ namespace MineDemo.Progression
         static Data last;
         public static bool Save()
         {
-            if (!Enabled || !IsPlayable(SceneManager.GetActiveScene().name) || SceneTransition.IsLoading) return false;
+            if (!IsPlayable(SceneManager.GetActiveScene().name) || SceneTransition.IsLoading) return false;
             var data = Capture();
             if (data == null) return false;
             try
@@ -136,7 +120,6 @@ namespace MineDemo.Progression
         public static bool TryRead(out Data data)
         {
             data = null;
-            if (!Enabled) return false;
             try
             {
                 if (!File.Exists(FilePath)) return false;
@@ -208,7 +191,7 @@ namespace MineDemo.Progression
         }
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-        static void Boot() { if (Enabled) Runner.Ensure(); }
+        static void Boot() => Runner.Ensure();
 
         public sealed class Runner : MonoBehaviour
         {

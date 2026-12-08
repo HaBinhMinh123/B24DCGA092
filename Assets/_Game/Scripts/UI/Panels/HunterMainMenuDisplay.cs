@@ -85,6 +85,8 @@ namespace MineDemo.VFX
             quitButton.onClick.AddListener(OpenQuit);
             cancelQuit.onClick.AddListener(CloseQuit);
             closeQuit.onClick.AddListener(CloseQuit);
+            foreach (var button in new[] { play, continueButton, settingsButton, quitButton, confirmQuit, cancelQuit, closeQuit })
+                if (button && !button.GetComponent<MenuButtonSounds>()) button.gameObject.AddComponent<MenuButtonSounds>();
             settings.CloseRequested += FinishSettingsClose;
             GamePreferences.Changed += RefreshSettings;
             bound = true;

@@ -716,6 +716,45 @@ MonoBehaviour:
     - clips: []
       surface: -1
       volumeDb: 0
+  - path: Ambience/MainMenu
+    bus: Ambience
+    volumeDb: -6
+    pitchSemitones: 0
+    spatial: 0
+    loop: 1
+    maxDistance: 15
+    layers:
+    - clips: []
+      surface: -1
+      volumeDb: 0
+    - clips: []
+      surface: -1
+      volumeDb: -5
+    - clips: []
+      surface: -1
+      volumeDb: -9
+  - path: Ui/MenuMove
+    bus: SFX/Ui
+    volumeDb: -10
+    pitchSemitones: 1
+    spatial: 0
+    loop: 0
+    maxDistance: 15
+    layers:
+    - clips: []
+      surface: -1
+      volumeDb: 0
+  - path: Ui/MenuConfirm
+    bus: SFX/Ui
+    volumeDb: -6
+    pitchSemitones: 0
+    spatial: 0
+    loop: 0
+    maxDistance: 15
+    layers:
+    - clips: []
+      surface: -1
+      volumeDb: 0
   tileSurfaces:
   - tile: {fileID: 11400000, guid: dea98ab99c6a7664fa8e681cdbf5ff87, type: 2}
     surface: 1
